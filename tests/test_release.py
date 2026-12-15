@@ -1,6 +1,8 @@
 """Release invariants that require no development repository or private v1 data."""
 import csv
 import json
+import runpy
+import sys
 from collections import Counter
 from pathlib import Path
 
@@ -33,7 +35,13 @@ def test_v2_projection():
     assert not list(ROOT.rglob("privacy_projection.json"))
 
 
-def test_archived_tasks_and_mapping_envelopes(tmp_path):
+def require_linked_gtfs():
+    source = ROOT / "datasets/gtfs_compact/context/04_ontology_documentation.md"
+    if not source.exists() and not source.is_symlink():
+        pytest.skip("Linked GTFS context absent. See docs/REPRODUCTION.md to restore it.")
+
+
+def test_archive_inventory_and_mapping_hashes():
     records = json.loads((REPLAY / "expected.json").read_bytes())
     assert Counter(row["task_id"][:4] for row in records) == {"exp1": 10, "exp2": 5, "exp3": 7}
     assert [(row["task_id"], row["system_id"]) for row in records if row["condition"] == "recovered"] == [
@@ -43,21 +51,60 @@ def test_archived_tasks_and_mapping_envelopes(tmp_path):
     assert sum(len(row["metrics"]) for row in records) == 1509
     for task_file in (REPLAY / "tasks").glob("*.json"):
         task = load_manifest(task_file, TaskManifest)
+        assert task_file.stem == task.task_id
         group = [row for row in records if row["task_id"] == task.task_id]
         assert group
-        directory = tmp_path / task.task_id
-        built = prepare_task(root=ROOT, manifest=group[0]["dataset_manifest"], task_id=task.task_id,
-                             scenario=task.scenario, ontology_set=task.ontology_set,
-                             context=task.context, out_dir=directory)
-        assert built == task
         for row in group:
             assert row["task_sha256"] == task.fingerprint()
             folder = REPLAY / "submissions" / task.task_id / row["system_id"]
             sub = load_manifest(folder / "submission.json", SubmissionManifest)
+            assert (sub.task_id, sub.task_sha256) == (task.task_id, row["task_sha256"])
+            assert sub.system_id == row["system_id"]
             assert sub.local_files() == ["mapping.csv"]
             assert sha256_file(folder / sub.mapping) == row["mapping_sha256"]
-            assert sub.verify(task, directory, folder) == row["submission_sha256"]
     assert {p.stem for p in (REPLAY / "tasks").glob("*.json")} == {r["task_id"] for r in records}
+
+
+@pytest.mark.parametrize("task_id", sorted(p.stem for p in (REPLAY / "tasks").glob("*.json")))
+def test_archived_tasks_and_mapping_envelopes(task_id, tmp_path):
+    if task_id == "exp3-gtfs_madrid_compact-context":
+        require_linked_gtfs()
+    task = load_manifest(REPLAY / "tasks" / f"{task_id}.json", TaskManifest)
+    records = json.loads((REPLAY / "expected.json").read_bytes())
+    group = [row for row in records if row["task_id"] == task_id]
+    directory = tmp_path / task_id
+    built = prepare_task(root=ROOT, manifest=group[0]["dataset_manifest"], task_id=task_id,
+                         scenario=task.scenario, ontology_set=task.ontology_set,
+                         context=task.context, out_dir=directory)
+    assert built == task
+    for row in group:
+        folder = REPLAY / "submissions" / task_id / row["system_id"]
+        sub = load_manifest(folder / "submission.json", SubmissionManifest)
+        assert sub.verify(task, directory, folder) == row["submission_sha256"]
+
+
+def test_replay_checks_every_selected_submission_before_scoring(tmp_path, monkeypatch):
+    from kgc_eval import benchmark_evaluate
+
+    original = SubmissionManifest.verify
+    verified = []
+
+    def mismatch_on_second(sub, *args):
+        digest = original(sub, *args)
+        verified.append(sub.system_id)
+        return digest if len(verified) == 1 else "invalid"
+
+    out = tmp_path / "run"
+    script = REPLAY / "run.py"
+    monkeypatch.setattr(SubmissionManifest, "verify", mismatch_on_second)
+    monkeypatch.setattr(benchmark_evaluate, "evaluate_submission",
+                        lambda **kw: pytest.fail("Scoring started before verification finished"))
+    monkeypatch.setattr(sys, "argv", [str(script), "--task", "exp1-gtfs_madrid_compact-cqs",
+                                      "--out", str(out)])
+    with pytest.raises(ValueError, match="Release fingerprint mismatch"):
+        runpy.run_path(str(script), run_name="__main__")
+    assert len(verified) == 2
+    assert not out.exists()
 
 
 @pytest.mark.integration
@@ -88,11 +135,12 @@ def test_indexed_ppds_answers_against_v2_gold(tmp_path):
         assert cmd[cmd.index("--execution-backend") + 1] == "indexed"
 
 
+@pytest.mark.parametrize("enriched", [False, True], ids=["baseline", "enriched"])
 @pytest.mark.parametrize("dataset,required", [
     ("gtfs_madrid_compact", "datasets/gtfs_compact/sampling_report.json"),
     ("epo_ppds_curated", "datasets/ppds_curated_v2/reference/prefixes.ttl"),
 ])
-def test_isolated_resource_closure(dataset, required, tmp_path):
+def test_isolated_resource_closure(dataset, required, enriched, tmp_path):
     """The experiment must run from its declared files without the developer checkout."""
     import shutil
 
@@ -100,17 +148,19 @@ def test_isolated_resource_closure(dataset, required, tmp_path):
     from kgc_eval.benchmark_evaluate import resource_inventory
     from kgc_eval.benchmark_resources import load_dataset
 
-    for manifest in (f"benchmark_datasets/{dataset}.yaml", f"replay/context/{dataset}.json"):
-        ds = load_dataset(ROOT, manifest)
-        bundle = tmp_path / Path(manifest).stem / Path(manifest).suffix[1:]
-        resources = {f["path"] for f in resource_inventory(ROOT, manifest, ds)}
-        assert required in resources
-        assert required not in ds.candidate_paths()
-        for name in resources.union(ds.candidate_paths()):
-            target = bundle / name
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(ROOT / name, target)
-        assert load_dataset(bundle, manifest) == ds
-        (bundle / required).unlink()
-        with pytest.raises(ContractError, match=Path(required).name):
-            load_dataset(bundle, manifest)
+    if enriched and dataset == "gtfs_madrid_compact":
+        require_linked_gtfs()
+    manifest = f"replay/context/{dataset}.json" if enriched else f"benchmark_datasets/{dataset}.yaml"
+    ds = load_dataset(ROOT, manifest)
+    bundle = tmp_path / Path(manifest).stem / Path(manifest).suffix[1:]
+    resources = {f["path"] for f in resource_inventory(ROOT, manifest, ds)}
+    assert required in resources
+    assert required not in ds.candidate_paths()
+    for name in resources.union(ds.candidate_paths()):
+        target = bundle / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(ROOT / name, target)
+    assert load_dataset(bundle, manifest) == ds
+    (bundle / required).unlink()
+    with pytest.raises(ContractError, match=Path(required).name):
+        load_dataset(bundle, manifest)

@@ -33,18 +33,22 @@ The expected result is `Verified 22 submission bundles`. A changed upstream revi
 
 ## Run tests
 
-After restoring the context, use one of these profiles. The full local profile includes the fast tests.
+A fresh checkout supports the fast and local profiles. Without the Linked GTFS document, pytest reports two skips for the enriched Madrid task. It still checks the mapping hashes and task bindings of all 22 submissions and rebuilds the four available tasks. An incorrect document fails verification.
+
+For a complete release check, [restore the context](#linked-gtfs-context), run `python replay/run.py` and then run the full local profile. Expect 22 verified bundles and 883 local tests with zero skips. The full local profile includes the fast tests.
 
 | Command | Coverage |
 |---|---|
-| `python -m pytest -q` | Fast checks |
+| `python -m pytest -q -rs` | Fast checks |
 | `python -m pytest -q -m integration` | Local integration checks |
-| `python -m pytest -q -m "not external"` | All 875 local tests |
+| `python -m pytest -q -rs -m "not external"` | All local tests |
 | `python -m pytest -q -m external -rs` | 14 Java checks and 4 Transmodel checks with saved runs |
 
 Use JDK 25.0.1, Apache Jena 6.3.0 and ROBOT 1.9.10 to match the Windows validation. Set `JENA_HOME` to the Jena installation directory and both `KGC_ROBOT_JAR` and `KGC_TEST_ROBOT_JAR` to the same ROBOT JAR. After a full replay set `KGC_TRANSMODEL_EVALUATION` to the directory containing the five Experiment 2 system folders. Check the skip summary before claiming external coverage.
 
 ## Score saved mappings
+
+The runner verifies every selected task and submission before creating a scoring directory. If any input is missing or has changed, it stops before scoring. Use `--task` to select an available task when you have only a partial setup.
 
 Supply local tool paths and a new output directory. The full replay can take hours. Add `--task exp1-gtfs_madrid_compact-cqs --system glm52` to score just the example, using a separate output directory.
 

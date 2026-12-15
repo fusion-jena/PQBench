@@ -5,7 +5,7 @@ import math
 import tempfile
 from pathlib import Path
 
-from kgc_eval.benchmark_contracts import SubmissionManifest, TaskManifest, load_manifest, sha256_file
+from kgc_eval.benchmark_contracts import ContractError, SubmissionManifest, TaskManifest, load_manifest, sha256_file
 from kgc_eval.benchmark_evaluate import evaluate_submission
 from kgc_eval.benchmark_resources import prepare_task
 
@@ -55,8 +55,7 @@ def main():
             and (not args.system or r["system_id"] == args.system)]
     if not rows:
         parser.error("No archived submission matches these filters")
-    if args.out:
-        args.out.mkdir(parents=True, exist_ok=False)
+    verified = []
     summary = []
     with tempfile.TemporaryDirectory() as work:
         for row in rows:
@@ -64,9 +63,12 @@ def main():
             archived = load_manifest(BASE / "tasks" / (key + ".json"), TaskManifest)
             directory = Path(work) / archived.task_id
             if not directory.exists():
-                built = prepare_task(root=ROOT, manifest=row["dataset_manifest"], task_id=archived.task_id,
-                    scenario=archived.scenario, ontology_set=archived.ontology_set, context=archived.context,
-                    out_dir=directory)
+                try:
+                    built = prepare_task(root=ROOT, manifest=row["dataset_manifest"], task_id=archived.task_id,
+                        scenario=archived.scenario, ontology_set=archived.ontology_set, context=archived.context,
+                        out_dir=directory)
+                except ContractError as exc:
+                    parser.error(f"{key}: {exc}. See docs/REPRODUCTION.md for task prerequisites.")
                 if built != archived:
                     raise ValueError(f"Archived task mismatch for {key}")
             folder = BASE / "submissions" / key / system
@@ -77,7 +79,14 @@ def main():
                     or sha256_file(folder / sub.mapping) != row["mapping_sha256"]):
                 raise ValueError(f"Release fingerprint mismatch for {key}/{system}")
             print(f"Verified {key}/{system} ({row['condition']})", flush=True)
-            if args.out:
+            verified.append((row, directory, folder))
+
+        # Complete every selected input check before starting any expensive evaluations.
+        if args.out:
+            args.out.mkdir(parents=True, exist_ok=False)
+            for row, directory, folder in verified:
+                key, system = row["task_id"], row["system_id"]
+                print(f"Evaluating {key}/{system}", flush=True)
                 report = evaluate_submission(root=ROOT, dataset_manifest=row["dataset_manifest"],
                     task=directory, submission=folder, out_dir=args.out / key / system,
                     run_id=f"{key}-{system}", robot=str(args.robot.resolve()) if args.robot else None,
