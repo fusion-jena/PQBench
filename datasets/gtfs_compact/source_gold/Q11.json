@@ -1,0 +1,99 @@
+{
+  "id": "Q11",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "Which distinct trips operate on 2017-08-15? Use regular service weekday flags and validity intervals, overridden by date-specific additions and removals.",
+  "parameters": {
+    "query_date": "2017-08-15"
+  },
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "trip"
+    ],
+    "distinct": true
+  },
+  "row_count": 16,
+  "rows": [
+    [
+      [
+        "4_I12-001_2016I12_1_1_4__1___"
+      ]
+    ],
+    [
+      [
+        "4_I12-001_2016I12_2_1_4__1___"
+      ]
+    ],
+    [
+      [
+        "4_I12-002_2016I12_1_1_4__2___"
+      ]
+    ],
+    [
+      [
+        "4_I12-003_2016I12_1_1_4__3___"
+      ]
+    ],
+    [
+      [
+        "4_I12-004_2016I12_1_1_4__4___"
+      ]
+    ],
+    [
+      [
+        "4_I12-005_2016I12_1_1_4__5___"
+      ]
+    ],
+    [
+      [
+        "4_I12-008_2016I12_1_1_4__8___"
+      ]
+    ],
+    [
+      [
+        "4_I12-011_2016I12_1_1_4__11___"
+      ]
+    ],
+    [
+      [
+        "4_I12-061_2016I12_1_1_4__6_1__"
+      ]
+    ],
+    [
+      [
+        "4_I12-071_2016I12_1_1_4__7_A__"
+      ]
+    ],
+    [
+      [
+        "4_I12-091_2016I12_1_1_4__9_A__"
+      ]
+    ],
+    [
+      [
+        "4_I12-101_2016I12_1_1_4__10_A__"
+      ]
+    ],
+    [
+      [
+        "4_I12-121_2016I12_1_1_4__12_1__"
+      ]
+    ],
+    [
+      [
+        "4_I12-ROP_2016I12_1_1_4__R___"
+      ]
+    ],
+    [
+      [
+        "4_I14-001_2016I14_1_1_4__1___"
+      ]
+    ],
+    [
+      [
+        "4_I15-001_2016I15_1_1_4__1___"
+      ]
+    ]
+  ]
+}

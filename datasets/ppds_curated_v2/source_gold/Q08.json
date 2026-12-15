@@ -1,0 +1,219 @@
+{
+  "id": "Q08",
+  "gold_release": "ppds-curated-v2-privacy",
+  "question": "Which procedure-level awarding criteria and weights are recorded for procedures with December 2020 award results, alongside the reported contract identifier and contract nature code?",
+  "parameters": {
+    "start_date": "2020-12-01T00:00:00",
+    "end_date_exclusive": "2021-01-01T00:00:00"
+  },
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "procedure_id",
+      "contract_id",
+      "nature",
+      "description",
+      "weight"
+    ],
+    "distinct": true
+  },
+  "row_count": 28,
+  "rows": [
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 1)",
+      "21",
+      "Precio Productos/Servicios",
+      "30"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 1)",
+      "21",
+      "Mejoras",
+      "15"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 1)",
+      "21",
+      "Descripcion productos a suministrar",
+      "10"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 1)",
+      "21",
+      "Canon",
+      "30"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 1)",
+      "21",
+      "Gestión y Ejecución del Servicio",
+      "15"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 2)",
+      "21",
+      "Precio Productos/Servicios",
+      "30"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 2)",
+      "21",
+      "Mejoras",
+      "15"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 2)",
+      "21",
+      "Descripcion productos a suministrar",
+      "10"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 2)",
+      "21",
+      "Canon",
+      "30"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 2)",
+      "21",
+      "Gestión y Ejecución del Servicio",
+      "15"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219",
+      "21",
+      "Precio Productos/Servicios",
+      "30"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219",
+      "21",
+      "Mejoras",
+      "15"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219",
+      "21",
+      "Descripcion productos a suministrar",
+      "10"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219",
+      "21",
+      "Canon",
+      "30"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219",
+      "21",
+      "Gestión y Ejecución del Servicio",
+      "15"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 4)",
+      "21",
+      "Precio Productos/Servicios",
+      "30"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 4)",
+      "21",
+      "Mejoras",
+      "15"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 4)",
+      "21",
+      "Descripcion productos a suministrar",
+      "10"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 4)",
+      "21",
+      "Canon",
+      "30"
+    ],
+    [
+      "SP13820000219",
+      "SP13820000219 (Lote 4)",
+      "21",
+      "Gestión y Ejecución del Servicio",
+      "15"
+    ],
+    [
+      "DUMMY-BUYER-ID-013-2020/000158-PAA",
+      "158/2020.1",
+      "3",
+      "Aspecto Económico (precio) [1]",
+      "100"
+    ],
+    [
+      "DUMMY-BUYER-ID-013-2020/000158-PAA",
+      "158/2020.2",
+      "3",
+      "Aspecto Económico (precio) [1]",
+      "100"
+    ],
+    [
+      "DUMMY-BUYER-ID-013-2020/000158-PAA",
+      "158/2020.3",
+      "3",
+      "Aspecto Económico (precio) [1]",
+      "100"
+    ],
+    [
+      "DUMMY-BUYER-ID-013-2020/000158-PAA",
+      "158/2020.4",
+      "3",
+      "Aspecto Económico (precio) [1]",
+      "100"
+    ],
+    [
+      "DUMMY-BUYER-ID-013-2020/000158-PAA",
+      "158/2020.5",
+      "3",
+      "Aspecto Económico (precio) [1]",
+      "100"
+    ],
+    [
+      "561770M",
+      "561770M",
+      "1",
+      "Precio mas bajo",
+      "60"
+    ],
+    [
+      "561770M",
+      "561770M",
+      "1",
+      "Mejora antiguedad de los vehiculos",
+      "20"
+    ],
+    [
+      "561770M",
+      "561770M",
+      "1",
+      "Mejora del kilometraje máximo de los vehículos",
+      "20"
+    ]
+  ]
+}

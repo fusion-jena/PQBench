@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "task_id": "exp2-gtfs_madrid_compact-transmodel-cqs",
+  "task_sha256": "bbde5d4b1df2c2772155dfeb357f5c658ae8728a90b8e80cdb5bfc4a42c644cb",
+  "system_id": "glm52",
+  "mapping": "mapping.csv",
+  "prefixes": null,
+  "ontologies": {
+    "source": "benchmark",
+    "ontology_set": "transmodel",
+    "used": [
+      "ontologies/tm-commons.ttl",
+      "ontologies/tm-facilities.ttl",
+      "ontologies/tm-fares.ttl",
+      "ontologies/tm-journeys.ttl",
+      "ontologies/tm-organisations.ttl"
+    ]
+  },
+  "generation_metadata": null,
+  "raw_response": null
+}

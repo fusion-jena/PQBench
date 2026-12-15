@@ -1,0 +1,323 @@
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding
+acc_4_1_1,1,Plaza de Castilla,Paseo de la Castellana 189,40.46682,-3.68918,,http://www.crtm.es,2,est_90_21,,0
+acc_4_1_1040,1,Ascensor,Plaza de Castilla 9,40.46555,-3.68877,,http://www.crtm.es,2,est_90_21,,0
+acc_4_1_1043,1,Intercambiador Superficie,Paseo de la Castellana 191 B,40.46728,-3.68915,,http://www.crtm.es,2,est_90_21,,0
+acc_4_1_1044,1,Ascensor,Paseo de la Castellana 189,40.46702,-3.68918,,http://www.crtm.es,2,est_90_21,,0
+est_4_10,10,TRIBUNAL,,40.42619,-3.7011,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_103,103,CASA DE CAMPO,,40.40324,-3.76101,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_11,11,GRAN VIA,,40.42001,-3.7018,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_114,114,SAINZ DE BARANDA,,40.41507,-3.66951,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_122,122,GUZMAN EL BUENO,,40.44637,-3.71229,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_142,142,GREGORIO MARAÑON,,40.43825,-3.69148,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_156,156,COLOMBIA,,40.45634,-3.67682,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_18,18,PACIFICO,,40.40126,-3.67514,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_205,205,PUERTA DEL SUR,,40.34524,-3.81211,B1,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_263,263,PINAR DE CHAMARTIN,,40.48014,-3.6668,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_28,28,VENTAS,,40.43088,-3.66366,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_29,29,MANUEL BECERRA,,40.4279,-3.66926,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_30,30,GOYA,,40.42455,-3.67591,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_31,31,PRINCIPE DE VERGARA,,40.42294,-3.68012,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_36,36,OPERA,,40.41809,-3.70942,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_39,39,SAN BERNARDO,,40.43001,-3.70557,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_41,41,CANAL,,40.43841,-3.70433,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_43,43,LEGAZPI,,40.39116,-3.69511,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_49,49,CALLAO,,40.42014,-3.70566,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_50,50,PLAZA DE ESPAÑA,,40.42342,-3.7112,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_52,52,ARGÜELLES,,40.43066,-3.71596,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_57,57,ALONSO MARTINEZ,,40.42772,-3.69594,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_6,6,CUATRO CAMINOS,,40.44697,-3.70397,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_63,63,DIEGO DE LEON,,40.43468,-3.67495,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_71,71,MAR DE CRISTAL,,40.46943,-3.63832,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_4_78,78,PUEBLO NUEVO,,40.43569,-3.64282,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_83,83,NUÑEZ DE BALBOA,,40.43278,-3.68258,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_9,9,BILBAO,,40.42906,-3.70218,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_95,95,URGEL,,40.39335,-3.7236,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_96,96,OPORTO,,40.38846,-3.73132,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_97,97,VISTA ALEGRE,,40.38885,-3.73982,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_98,98,CARABANCHEL,,40.38783,-3.74487,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_4_99,99,EUGENIA DE MONTIJO,,40.38439,-3.75121,A,http://www.crtm.es,1,,Europe/Madrid,2
+est_90_1,1,Aluche,Calle de Valmojado 293,40.38563,-3.76085,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_13,13,Méndez Álvaro Estación Sur,Calle del Ombu 16,40.39538,-3.67819,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_14,14,Intercambiador de Moncloa,Plaza de la Moncloa 1,40.43523,-3.71919,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_18,18,Intercambiador de Príncipe Pío,Paseo de la Florida 2,40.42107,-3.72037,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_21,21,Intercambiador de Plaza de Castilla,Paseo de la Castellana 189,40.4669,-3.6892,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_25,25,Chamartín,Calle de Agustín de Foxá 40,40.4721,-3.68269,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_33,33,Aeropuerto T4,Ctra de Alcobendas a Barajas SN,40.49176,-3.59356,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_34,34,Aeropuerto T1 - T2 - T3,Avda de la Hispanidad SN,40.46864,-3.56965,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_36,36,Intercambiador de Plaza Elíptica,Calle  Vía Lusitana 2,40.3846,-3.71848,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_4,4,Intercambiador de Avenida de América,Avda de América 9 A,40.43803,-3.67669,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_54,54,Atocha-Renfe,Avda de la Ciudad de Barcelona 2 B,40.40659,-3.68944,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_58,58,Puerta del Sol,Plaza de la Puerta del Sol 6,40.41688,-3.70331,A,http://www.crtm.es,1,,Europe/Madrid,0
+est_90_71,71,Nuevos Ministerios,Calle de Raimundo Fernández Villaverde 67,40.44662,-3.69246,A,http://www.crtm.es,1,,Europe/Madrid,0
+par_4_1,1,PLAZA DE CASTILLA,,40.4669,-3.68917,A,http://www.crtm.es,0,est_90_21,,0
+par_4_10,10,TRIBUNAL,,40.42619,-3.7011,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_100,100,ALUCHE,,40.38563,-3.7608,A,http://www.crtm.es,0,est_90_1,,2
+par_4_101,101,EMPALME,,40.39057,-3.76535,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_102,102,CAMPAMENTO,,40.39481,-3.76813,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_103,103,CASA DE CAMPO,,40.40324,-3.76101,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_104,104,LAGUNA,,40.39923,-3.74429,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_105,105,CARPETANA,,40.3927,-3.74099,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_106,106,OPORTO,,40.38847,-3.73126,A,http://www.crtm.es,0,est_4_96,,0
+par_4_107,107,OPAÑEL,,40.3869,-3.72313,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_108,108,PLAZA ELIPTICA,,40.3846,-3.71837,A,http://www.crtm.es,0,est_90_36,,2
+par_4_109,109,USERA,,40.3871,-3.7069,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_11,11,GRAN VIA,,40.42001,-3.7018,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_110,110,LEGAZPI,,40.39116,-3.69505,A,http://www.crtm.es,0,est_4_43,,2
+par_4_111,111,MENDEZ ALVARO,,40.39538,-3.67814,A,http://www.crtm.es,0,est_90_13,,0
+par_4_112,112,PACIFICO,,40.40207,-3.67386,A,http://www.crtm.es,0,est_4_18,,0
+par_4_113,113,CONDE DE CASAL,,40.40697,-3.67041,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_114,114,SAINZ DE BARANDA,,40.41507,-3.66951,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_115,115,ODONNELL,,40.42289,-3.6686,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_116,116,MANUEL BECERRA,,40.4279,-3.66921,A,http://www.crtm.es,0,est_4_29,,0
+par_4_117,117,DIEGO DE LEON,,40.43295,-3.67294,A,http://www.crtm.es,0,est_4_63,,0
+par_4_118,118,AVENIDA DE AMERICA,,40.43804,-3.67658,A,http://www.crtm.es,0,est_90_4,,0
+par_4_119,119,REPUBLICA ARGENTINA,,40.44379,-3.68406,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_12,12,SOL,,40.41688,-3.70326,A,http://www.crtm.es,0,est_90_58,,1
+par_4_120,120,NUEVOS MINISTERIOS,,40.44662,-3.69241,A,http://www.crtm.es,0,est_90_71,,2
+par_4_121,121,CUATRO CAMINOS,,40.44697,-3.70387,A,http://www.crtm.es,0,est_4_6,,2
+par_4_122,122,GUZMAN EL BUENO,,40.44637,-3.71229,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_123,123,METROPOLITANO,,40.44644,-3.71943,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_124,124,CIUDAD UNIVERSITARIA,,40.44356,-3.72678,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_125,125,MONCLOA,,40.43497,-3.71945,A,http://www.crtm.es,0,est_90_14,,2
+par_4_126,126,ARGÜELLES,,40.43053,-3.71596,A,http://www.crtm.es,0,est_4_52,,2
+par_4_127,127,PRINCIPE PIO,,40.42107,-3.72032,A,http://www.crtm.es,0,est_90_18,,1
+par_4_128,128,PUERTA DEL ANGEL,,40.4139,-3.72724,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_129,129,ALTO DE EXTREMADURA,,40.40993,-3.73894,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_13,13,TIRSO DE MOLINA,,40.41235,-3.70466,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_130,130,LUCERO,,40.4051,-3.74534,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_132,132,LAS MUSAS,,40.43299,-3.60788,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_133,133,SAN BLAS,,40.42799,-3.61547,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_134,134,SIMANCAS,,40.42799,-3.62572,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_135,135,GARCIA NOBLEJAS,,40.42842,-3.6333,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_136,136,ASCAO,,40.43021,-3.64106,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_137,137,PUEBLO NUEVO,,40.43566,-3.64282,A,http://www.crtm.es,0,est_4_78,,0
+par_4_138,138,BARRIO DE LA CONCEPCION,,40.4391,-3.652,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_139,139,PARQUE DE LAS AVENIDAS,,40.43945,-3.66297,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_14,14,ANTON MARTIN,,40.41246,-3.69937,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_140,140,CARTAGENA,,40.43934,-3.67215,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_141,141,AVENIDA DE AMERICA,,40.43804,-3.67653,A,http://www.crtm.es,0,est_90_4,,0
+par_4_142,142,GREGORIO MARAÑON,,40.43825,-3.69148,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_143,143,ALONSO CANO,,40.43838,-3.69925,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_144,144,CANAL,,40.4387,-3.70489,A,http://www.crtm.es,0,est_4_41,,2
+par_4_145,145,ISLAS FILIPINAS,,40.43907,-3.71373,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_146,146,GUZMAN EL BUENO,,40.44633,-3.71229,A,http://www.crtm.es,0,est_4_122,,2
+par_4_147,147,FRANCOS RODRIGUEZ,,40.45648,-3.71239,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_148,148,VALDEZARZA,,40.46482,-3.71597,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_149,149,ANTONIO MACHADO,,40.47022,-3.71769,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_15,15,ATOCHA,,40.40885,-3.69249,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_150,150,PEÑAGRANDE,,40.47592,-3.71582,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_151,151,AVDA. DE LA ILUSTRACION,,40.4801,-3.7184,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_152,152,LACOMA,,40.48502,-3.72305,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_154,154,PITIS,,40.49511,-3.72589,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_155,155,NUEVOS MINISTERIOS,,40.44655,-3.69241,A,http://www.crtm.es,0,est_90_71,,2
+par_4_156,156,COLOMBIA,,40.45634,-3.67682,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_157,157,MAR DE CRISTAL,,40.46938,-3.63832,A,http://www.crtm.es,0,est_4_71,,2
+par_4_158,158,FERIA DE MADRID,,40.46389,-3.6162,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_159,159,AEROPUERTO T1 T2 T3,,40.46864,-3.56954,A,http://www.crtm.es,0,est_90_34,,2
+par_4_16,16,ATOCHA-RENFE,,40.40659,-3.68938,A,http://www.crtm.es,0,est_90_54,,2
+par_4_160,160,BARAJAS,,40.47577,-3.58253,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_161,161,HERRERA ORIA,,40.48466,-3.70751,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_162,162,BARRIO DEL PILAR,,40.47689,-3.70316,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_163,163,VENTILLA,,40.46944,-3.69588,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_164,164,PLAZA DE CASTILLA,,40.4669,-3.68913,A,http://www.crtm.es,0,est_90_21,,0
+par_4_165,165,DUQUE DE PASTRANA,,40.46763,-3.67917,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_166,166,PIO XII,,40.463,-3.67579,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_167,167,COLOMBIA,,40.45749,-3.67694,A,http://www.crtm.es,0,est_4_156,,2
+par_4_168,168,CONCHA ESPINA,,40.45145,-3.67738,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_169,169,CRUZ DEL RAYO,,40.44427,-3.67821,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_17,17,MENENDEZ PELAYO,,40.40445,-3.68098,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_170,170,AVENIDA DE AMERICA,,40.43804,-3.67647,A,http://www.crtm.es,0,est_90_4,,0
+par_4_171,171,NUÑEZ DE BALBOA,,40.43013,-3.67936,A,http://www.crtm.es,0,est_4_83,,0
+par_4_172,172,PRINCIPE DE VERGARA,,40.42418,-3.68024,A,http://www.crtm.es,0,est_4_31,,0
+par_4_173,173,IBIZA,,40.41839,-3.67858,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_174,174,SAINZ DE BARANDA,,40.41503,-3.66951,A,http://www.crtm.es,0,est_4_114,,0
+par_4_175,175,ESTRELLA,,40.41147,-3.66179,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_176,176,VINATEROS,,40.41024,-3.65273,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_177,177,ARTILLEROS,,40.40522,-3.64181,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_178,178,PAVONES,,40.40051,-3.63512,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_179,179,VALDEBERNARDO,,40.40005,-3.62156,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_18,18,PACIFICO,,40.40126,-3.67514,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_180,180,VICALVARO,,40.40422,-3.60886,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_181,181,SAN CIPRIANO,,40.40381,-3.60239,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_182,182,PUERTA DE ARGANDA,,40.40132,-3.59598,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_183,183,RIVAS URBANIZACIONES,,40.36677,-3.54728,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_184,184,RIVAS VACIAMADRID,,40.32837,-3.5206,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_185,185,LA POVEDA,,40.31902,-3.47745,B3,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_186,186,ARGANDA DEL REY,,40.30367,-3.44752,B3,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_187,187,FUENCARRAL,,40.49509,-3.69283,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_188,188,BEGOÑA,,40.48041,-3.68585,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_189,189,CHAMARTIN,,40.4721,-3.68259,A,http://www.crtm.es,0,est_90_25,,2
+par_4_19,19,PUENTE DE VALLECAS,,40.39819,-3.66906,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_190,190,PLAZA DE CASTILLA,,40.4669,-3.68909,A,http://www.crtm.es,0,est_90_21,,0
+par_4_191,191,CUZCO,,40.45842,-3.68985,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_192,192,SANTIAGO BERNABEU,,40.45159,-3.69038,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_193,193,NUEVOS MINISTERIOS,,40.44659,-3.69241,A,http://www.crtm.es,0,est_90_71,,2
+par_4_194,194,GREGORIO MARAÑON,,40.43753,-3.69127,A,http://www.crtm.es,0,est_4_142,,2
+par_4_195,195,ALONSO MARTINEZ,,40.42853,-3.69643,A,http://www.crtm.es,0,est_4_57,,0
+par_4_196,196,TRIBUNAL,,40.426,-3.70208,A,http://www.crtm.es,0,est_4_10,,0
+par_4_197,197,PLAZA DE ESPAÑA,,40.42409,-3.7097,A,http://www.crtm.es,0,est_4_50,,2
+par_4_198,198,PRINCIPE PIO,,40.42103,-3.72033,A,http://www.crtm.es,0,est_90_18,,1
+par_4_199,199,LAGO,,40.41641,-3.73563,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_2,2,VALDEACEDERAS,,40.46442,-3.69506,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_20,20,NUEVA NUMANCIA,,40.39554,-3.66414,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_200,200,BATAN,,40.40786,-3.75311,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_201,201,CASA DE CAMPO,,40.40321,-3.76101,A,http://www.crtm.es,0,est_4_103,,2
+par_4_202,202,COLONIA JARDIN,,40.39698,-3.77462,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_203,203,CUATRO VIENTOS,,40.37771,-3.79152,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_204,204,JOAQUIN VILUMBRALES,,40.34985,-3.8072,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_205,205,PUERTA DEL SUR,,40.34524,-3.81211,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_206,206,PLAZA ELIPTICA,,40.3846,-3.71825,A,http://www.crtm.es,0,est_90_36,,2
+par_4_207,207,ABRANTES,,40.38083,-3.7279,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_208,208,PAN BENDITO,,40.37587,-3.73417,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_209,209,PUERTA DEL SUR,,40.34543,-3.81249,B1,http://www.crtm.es,0,est_4_205,,2
+par_4_21,21,PORTAZGO,,40.39266,-3.65868,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_210,210,PARQUE LISBOA,,40.34969,-3.8212,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_211,211,ALCORCON CENTRAL,,40.35008,-3.83178,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_212,212,PARQUE OESTE,,40.34589,-3.84934,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_213,213,UNIVERSIDAD REY JUAN CARLOS,,40.33512,-3.87218,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_214,214,MOSTOLES CENTRAL,,40.3285,-3.86354,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_215,215,PRADILLO,,40.32168,-3.86489,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_216,216,HOSPITAL DE MOSTOLES,,40.31652,-3.87471,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_217,217,MANUELA MALASAÑA,,40.30903,-3.86402,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_218,218,LORANCA,,40.29681,-3.83768,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_219,219,HOSPITAL DE FUENLABRADA,,40.28576,-3.81642,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_22,22,BUENOS AIRES,,40.39156,-3.65391,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_220,220,PARQUE EUROPA,,40.28518,-3.80632,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_221,221,FUENLABRADA CENTRAL,,40.28268,-3.79891,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_222,222,PARQUE DE LOS ESTADOS,,40.28684,-3.78697,B2,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_223,223,ARROYO CULEBRO,,40.28874,-3.75682,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_224,224,CONSERVATORIO,,40.29324,-3.74576,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_225,225,ALONSO DE MENDOZA,,40.30081,-3.73664,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_226,226,GETAFE CENTRAL,,40.30993,-3.73403,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_227,227,JUAN DE LA CIERVA,,40.3118,-3.72224,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_228,228,EL CASAR,,40.31862,-3.70985,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_229,229,LOS ESPARTALES,,40.32423,-3.7182,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_23,23,ALTO DEL ARENAL,,40.38977,-3.64522,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_230,230,EL BERCIAL,,40.32907,-3.72963,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_231,231,EL CARRASCAL,,40.33664,-3.74018,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_232,232,JULIAN BESTEIRO,,40.33475,-3.75266,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_233,233,CASA DEL RELOJ,,40.3266,-3.75942,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_234,234,HOSPITAL SEVERO OCHOA,,40.32177,-3.76797,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_235,235,LEGANES CENTRAL,,40.32899,-3.77154,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_236,236,SAN NICASIO,,40.33616,-3.77587,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_237,237,OPERA,,40.41809,-3.70928,A,http://www.crtm.es,0,est_4_36,,0
+par_4_238,238,PRINCIPE PIO,,40.42099,-3.72033,A,http://www.crtm.es,0,est_90_18,,1
+par_4_24,24,MIGUEL HERNANDEZ,,40.38732,-3.63951,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_25,25,SIERRA DE GUADALUPE,,40.38216,-3.62472,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_252,252,ALAMEDA DE OSUNA,,40.45779,-3.58752,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_253,253,EL CAPRICHO,,40.45347,-3.59401,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_254,254,SAN FRANCISCO,,40.3736,-3.7391,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_255,255,CARABANCHEL ALTO,,40.372,-3.75191,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_256,256,LA PESETA,,40.36422,-3.7569,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_257,257,AVIACION ESPAÑOLA,,40.38364,-3.78392,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_258,258,PINAR DEL REY,,40.468,-3.64867,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_259,259,ARGANZUELA-PLANETARIO,,40.3931,-3.68864,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_26,26,VILLA DE VALLECAS,,40.3796,-3.6213,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_260,260,LA ELIPA,,40.42662,-3.65052,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_261,261,CHAMARTIN,,40.47203,-3.68259,A,http://www.crtm.es,0,est_90_25,,2
+par_4_262,262,BAMBU,,40.47682,-3.67637,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_263,263,PINAR DE CHAMARTIN,,40.48014,-3.6668,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_264,264,HORTALEZA,,40.47537,-3.65257,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_265,265,MANOTERAS,,40.47687,-3.6629,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_266,266,PINAR DE CHAMARTIN,,40.48014,-3.66676,A,http://www.crtm.es,0,est_4_263,,2
+par_4_267,267,ALMENDRALES,,40.38409,-3.69788,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_268,268,HOSPITAL 12 DE OCTUBRE,,40.37503,-3.69585,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_269,269,SAN FERMIN-ORCASUR,,40.36999,-3.69418,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_27,27,CONGOSTO,,40.37238,-3.61884,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_270,270,CIUDAD DE LOS ANGELES,,40.35959,-3.69363,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_271,271,VILLAVERDE BAJO-CRUCE,,40.35089,-3.69265,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_272,272,SAN CRISTOBAL,,40.34154,-3.69318,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_273,273,VILLAVERDE ALTO,,40.34123,-3.71199,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_274,274,TRES OLIVOS,,40.5012,-3.6952,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_28,28,VENTAS,,40.43088,-3.66366,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_285,285,AEROPUERTO T4,,40.49177,-3.59325,A,http://www.crtm.es,0,est_90_33,,2
+par_4_286,286,ESTADIO METROPOLITANO,,40.43339,-3.60015,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_29,29,MANUEL BECERRA,,40.4279,-3.66926,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_293,293,LA GAVIA,,40.37019,-3.61346,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_294,294,LAS SUERTES,,40.36323,-3.59953,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_295,295,VALDECARROS,,40.36007,-3.59316,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_3,3,TETUAN,,40.46055,-3.69825,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_30,30,GOYA,,40.42455,-3.67591,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_300,300,RIVAS FUTURA,,40.34134,-3.52479,B1,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_305,305,LA FORTUNA,,40.35795,-3.77783,,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_31,31,PRINCIPE DE VERGARA,,40.42294,-3.68012,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_32,32,RETIRO,,40.42031,-3.68624,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_322,322,LA ALMUDENA,,40.42361,-3.63914,,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_323,323,ALSACIA,,40.41829,-3.62351,,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_324,324,AVENIDA DE GUADALAJARA,,40.42239,-3.61206,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_325,325,LAS ROSAS,,40.42375,-3.60331,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_326,326,MIRASIERRA,,40.4911,-3.71634,,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_33,33,BANCO DE ESPAÑA,,40.41922,-3.69497,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_34,34,SEVILLA,,40.41805,-3.69925,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_345,345,PACO DE LUCIA,,40.49965,-3.70908,,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_35,35,SOL,,40.41685,-3.70326,A,http://www.crtm.es,0,est_90_58,,1
+par_4_36,36,OPERA,,40.41809,-3.70942,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_37,37,SANTO DOMINGO,,40.42132,-3.70796,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_38,38,NOVICIADO,,40.42484,-3.70742,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_39,39,SAN BERNARDO,,40.43001,-3.70557,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_4,4,ESTRECHO,,40.45429,-3.70302,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_40,40,QUEVEDO,,40.43322,-3.70433,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_41,41,CANAL,,40.43841,-3.70433,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_42,42,CUATRO CAMINOS,,40.44697,-3.70392,A,http://www.crtm.es,0,est_4_6,,2
+par_4_43,43,LEGAZPI,,40.39116,-3.69511,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_44,44,DELICIAS,,40.3999,-3.6942,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_45,45,PALOS DE LA FRONTERA,,40.40307,-3.69423,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_46,46,EMBAJADORES,,40.40513,-3.70268,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_47,47,LAVAPIES,,40.40851,-3.7009,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_48,48,SOL,,40.41682,-3.70326,A,http://www.crtm.es,0,est_90_58,,1
+par_4_49,49,CALLAO,,40.42014,-3.70566,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_5,5,ALVARADO,,40.45033,-3.70331,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_50,50,PLAZA DE ESPAÑA,,40.42342,-3.7112,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_51,51,VENTURA RODRIGUEZ,,40.42709,-3.71341,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_52,52,ARGÜELLES,,40.43066,-3.71596,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_53,53,MONCLOA,,40.43502,-3.71945,A,http://www.crtm.es,0,est_90_14,,2
+par_4_54,54,ARGÜELLES,,40.4306,-3.71596,A,http://www.crtm.es,0,est_4_52,,0
+par_4_55,55,SAN BERNARDO,,40.42966,-3.70567,A,http://www.crtm.es,0,est_4_39,,0
+par_4_56,56,BILBAO,,40.42885,-3.70114,A,http://www.crtm.es,0,est_4_9,,0
+par_4_57,57,ALONSO MARTINEZ,,40.42772,-3.69594,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_58,58,COLON,,40.42542,-3.69101,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_59,59,SERRANO,,40.42543,-3.68663,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_6,6,CUATRO CAMINOS,,40.44697,-3.70397,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_60,60,VELAZQUEZ,,40.42503,-3.68292,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_61,61,GOYA,,40.42481,-3.67685,A,http://www.crtm.es,0,est_4_30,,2
+par_4_62,62,LISTA,,40.42917,-3.67541,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_63,63,DIEGO DE LEON,,40.43468,-3.67495,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_64,64,AVENIDA DE AMERICA,,40.43803,-3.67664,A,http://www.crtm.es,0,est_90_4,,0
+par_4_65,65,PROSPERIDAD,,40.44419,-3.67482,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_66,66,ALFONSO XIII,,40.44825,-3.66791,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_67,67,AVENIDA DE LA PAZ,,40.45354,-3.66118,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_68,68,ARTURO SORIA,,40.45583,-3.65618,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_69,69,ESPERANZA,,40.45945,-3.64582,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_7,7,RIOS ROSAS,,40.44198,-3.70133,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_70,70,CANILLAS,,40.46381,-3.6356,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_71,71,MAR DE CRISTAL,,40.46943,-3.63832,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_72,72,SAN LORENZO,,40.47447,-3.63958,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_73,73,PARQUE DE SANTA MARIA,,40.47711,-3.64524,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_74,74,CANILLEJAS,,40.44942,-3.60816,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_75,75,TORRE ARIAS,,40.44374,-3.61699,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_76,76,SUANZES,,40.44085,-3.62684,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_77,77,CIUDAD LINEAL,,40.43805,-3.63816,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_78,78,PUEBLO NUEVO,,40.43569,-3.64282,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_79,79,QUINTANA,,40.43358,-3.64736,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_8,8,IGLESIA,,40.43492,-3.69898,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_80,80,EL CARMEN,,40.43189,-3.65757,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_81,81,VENTAS,,40.43088,-3.66361,A,http://www.crtm.es,0,est_4_28,,0
+par_4_82,82,DIEGO DE LEON,,40.43235,-3.67426,A,http://www.crtm.es,0,est_4_63,,0
+par_4_83,83,NUÑEZ DE BALBOA,,40.43278,-3.68258,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_84,84,RUBEN DARIO,,40.43316,-3.68954,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_85,85,ALONSO MARTINEZ,,40.42828,-3.69502,A,http://www.crtm.es,0,est_4_57,,0
+par_4_86,86,CHUECA,,40.42293,-3.69762,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_87,87,GRAN VIA,,40.41999,-3.7018,A,http://www.crtm.es,0,est_4_11,,0
+par_4_88,88,CALLAO,,40.42008,-3.70566,A,http://www.crtm.es,0,est_4_49,,2
+par_4_89,89,OPERA,,40.41809,-3.70935,A,http://www.crtm.es,0,est_4_36,,0
+par_4_9,9,BILBAO,,40.42906,-3.70218,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_90,90,LA LATINA,,40.41128,-3.70816,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_91,91,PUERTA DE TOLEDO,,40.40704,-3.71105,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_92,92,ACACIAS,,40.40387,-3.70664,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_93,93,PIRAMIDES,,40.4026,-3.71138,A,http://www.crtm.es,0,,Europe/Madrid,2
+par_4_94,94,MARQUES DE VADILLO,,40.39736,-3.71596,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_95,95,URGEL,,40.39335,-3.7236,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_96,96,OPORTO,,40.38846,-3.73132,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_97,97,VISTA ALEGRE,,40.38885,-3.73982,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_98,98,CARABANCHEL,,40.38783,-3.74487,A,http://www.crtm.es,0,,Europe/Madrid,0
+par_4_99,99,EUGENIA DE MONTIJO,,40.38439,-3.75121,A,http://www.crtm.es,0,,Europe/Madrid,2

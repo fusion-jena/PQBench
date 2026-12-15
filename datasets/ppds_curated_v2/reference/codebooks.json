@@ -1,0 +1,51 @@
+{
+  "nature": {
+    "1": "https://example.org/kgc/ppds/codelist/contract-nature/1",
+    "2": "https://example.org/kgc/ppds/codelist/contract-nature/2",
+    "3": "https://example.org/kgc/ppds/codelist/contract-nature/3",
+    "7": "https://example.org/kgc/ppds/codelist/contract-nature/7",
+    "8": "https://example.org/kgc/ppds/codelist/contract-nature/8",
+    "21": "https://example.org/kgc/ppds/codelist/contract-nature/21",
+    "22": "https://example.org/kgc/ppds/codelist/contract-nature/22",
+    "50": "https://example.org/kgc/ppds/codelist/contract-nature/50"
+  },
+  "procedure_type": {
+    "1": "https://example.org/kgc/ppds/codelist/procedure-type/1",
+    "2": "https://example.org/kgc/ppds/codelist/procedure-type/2",
+    "3": "https://example.org/kgc/ppds/codelist/procedure-type/3",
+    "4": "https://example.org/kgc/ppds/codelist/procedure-type/4",
+    "9": "https://example.org/kgc/ppds/codelist/procedure-type/9",
+    "100": "https://example.org/kgc/ppds/codelist/procedure-type/100"
+  },
+  "contracting_system": {
+    "0": "https://example.org/kgc/ppds/codelist/contracting-system/0",
+    "1": "https://example.org/kgc/ppds/codelist/contracting-system/1",
+    "3": "https://example.org/kgc/ppds/codelist/contracting-system/3",
+    "4": "https://example.org/kgc/ppds/codelist/contracting-system/4"
+  },
+  "result_code": {
+    "8": "https://example.org/kgc/ppds/codelist/result/8"
+  },
+  "country": {
+    "ES": "http://publications.europa.eu/resource/authority/country/ESP"
+  },
+  "currency": {
+    "EUR": "http://publications.europa.eu/resource/authority/currency/EUR"
+  },
+  "cpv": {
+    "34113000": "http://data.europa.eu/cpv/cpv/34113000",
+    "34113200": "http://data.europa.eu/cpv/cpv/34113200",
+    "34136000": "http://data.europa.eu/cpv/cpv/34136000",
+    "42933300": "http://data.europa.eu/cpv/cpv/42933300",
+    "44163200": "http://data.europa.eu/cpv/cpv/44163200",
+    "44163230": "http://data.europa.eu/cpv/cpv/44163230",
+    "45000000": "http://data.europa.eu/cpv/cpv/45000000",
+    "63730000": "http://data.europa.eu/cpv/cpv/63730000",
+    "71000000": "http://data.europa.eu/cpv/cpv/71000000",
+    "80110000": "http://data.europa.eu/cpv/cpv/80110000",
+    "85140000": "http://data.europa.eu/cpv/cpv/85140000",
+    "92312000": "http://data.europa.eu/cpv/cpv/92312000",
+    "98321000": "http://data.europa.eu/cpv/cpv/98321000",
+    "03200000": "http://data.europa.eu/cpv/cpv/03200000"
+  }
+}

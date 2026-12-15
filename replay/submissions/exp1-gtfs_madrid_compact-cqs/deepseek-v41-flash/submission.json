@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "task_id": "exp1-gtfs_madrid_compact-cqs",
+  "task_sha256": "0b712a843676233733763a92bfd2f548084cf3ec986a259be95a4b22e20ec457",
+  "system_id": "deepseek-v41-flash",
+  "mapping": "mapping.csv",
+  "prefixes": null,
+  "ontologies": {
+    "source": "benchmark",
+    "ontology_set": "gtfs",
+    "used": [
+      "ontologies/ontology_complete.ttl",
+      "ontologies/skos_complete.ttl"
+    ]
+  },
+  "generation_metadata": null,
+  "raw_response": null
+}

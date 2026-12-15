@@ -1,0 +1,191 @@
+{
+  "id": "Q05",
+  "gold_release": "ppds-curated-v2-privacy",
+  "question": "Which identifier schemes, identifier values, and countries are recorded for each buyer in this snapshot?",
+  "parameters": {},
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "buyer",
+      "buyer_name",
+      "scheme",
+      "identifier_value",
+      "country"
+    ],
+    "distinct": true
+  },
+  "row_count": 19,
+  "rows": [
+    [
+      [
+        "4111755"
+      ],
+      "Alcaldia del Ayuntamiento de San Javier",
+      "DIR3",
+      "DUMMY-BUYER-ID-001",
+      "ES"
+    ],
+    [
+      [
+        "4111755"
+      ],
+      "Alcaldia del Ayuntamiento de San Javier",
+      "NIF",
+      "DUMMY-BUYER-ID-002",
+      "ES"
+    ],
+    [
+      [
+        "4346005"
+      ],
+      "Aena. Consejo de Administración",
+      "NIF",
+      "DUMMY-BUYER-ID-003",
+      "ES"
+    ],
+    [
+      [
+        "5571072"
+      ],
+      "Comité Central de Compras de Navantia S.A., S.M.E.",
+      "DIR3",
+      "DUMMY-BUYER-ID-004",
+      "ES"
+    ],
+    [
+      [
+        "5571072"
+      ],
+      "Comité Central de Compras de Navantia S.A., S.M.E.",
+      "NIF",
+      "DUMMY-BUYER-ID-005",
+      "ES"
+    ],
+    [
+      [
+        "5598386"
+      ],
+      "Área de Gobierno de Obras y Equipamientos",
+      "DIR3",
+      "DUMMY-BUYER-ID-006",
+      "ES"
+    ],
+    [
+      [
+        "5598386"
+      ],
+      "Área de Gobierno de Obras y Equipamientos",
+      "NIF",
+      "DUMMY-BUYER-ID-007",
+      "ES"
+    ],
+    [
+      [
+        "5603437"
+      ],
+      "Gerencia de la Universidad de Castilla-La Mancha",
+      "DIR3",
+      "DUMMY-BUYER-ID-008",
+      "ES"
+    ],
+    [
+      [
+        "5603437"
+      ],
+      "Gerencia de la Universidad de Castilla-La Mancha",
+      "NIF",
+      "DUMMY-BUYER-ID-009",
+      "ES"
+    ],
+    [
+      [
+        "6402932"
+      ],
+      "Alcaldía del Ayuntamiento de Bustillo del Páramo",
+      "DIR3",
+      "DUMMY-BUYER-ID-010",
+      "ES"
+    ],
+    [
+      [
+        "6402932"
+      ],
+      "Alcaldía del Ayuntamiento de Bustillo del Páramo",
+      "NIF",
+      "DUMMY-BUYER-ID-011",
+      "ES"
+    ],
+    [
+      [
+        "6408676"
+      ],
+      "Junta de Gobierno del Ayuntamiento de Lebrija",
+      "DIR3",
+      "DUMMY-BUYER-ID-012",
+      "ES"
+    ],
+    [
+      [
+        "6408676"
+      ],
+      "Junta de Gobierno del Ayuntamiento de Lebrija",
+      "NIF",
+      "DUMMY-BUYER-ID-013",
+      "ES"
+    ],
+    [
+      [
+        "6444663"
+      ],
+      "Alcaldía del Ayuntamiento de Valdepeñas",
+      "DIR3",
+      "DUMMY-BUYER-ID-014",
+      "ES"
+    ],
+    [
+      [
+        "6444663"
+      ],
+      "Alcaldía del Ayuntamiento de Valdepeñas",
+      "NIF",
+      "DUMMY-BUYER-ID-015",
+      "ES"
+    ],
+    [
+      [
+        "6565138"
+      ],
+      "Presidencia de Diputación Provincial de Albacete",
+      "DIR3",
+      "DUMMY-BUYER-ID-016",
+      "ES"
+    ],
+    [
+      [
+        "6565138"
+      ],
+      "Presidencia de Diputación Provincial de Albacete",
+      "NIF",
+      "DUMMY-BUYER-ID-017",
+      "ES"
+    ],
+    [
+      [
+        "6833309"
+      ],
+      "Vicepresidencia del Consejo de Administración de la Entidad Pública Empresarial Instituto de la Cultura y de las Artes de Sevilla (ICAS)",
+      "DIR3",
+      "DUMMY-BUYER-ID-018",
+      "ES"
+    ],
+    [
+      [
+        "6833309"
+      ],
+      "Vicepresidencia del Consejo de Administración de la Entidad Pública Empresarial Instituto de la Cultura y de las Artes de Sevilla (ICAS)",
+      "NIF",
+      "DUMMY-BUYER-ID-019",
+      "ES"
+    ]
+  ]
+}

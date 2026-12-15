@@ -1,0 +1,597 @@
+schema_version: '0.2'
+dataset_id: epo_ppds_curated
+source_base: datasets/ppds_curated_v2/InputData
+annotation_scope: cq_relative
+questions:
+- id: Q01
+  question: What award decision date is recorded for each tender result?
+  interpretation: List the recorded AwardDate for each tender result in the supplied
+    XML entries.
+  status: provisional
+  source:
+    tables:
+      a:
+        file: awards.csv
+        columns:
+        - award_key
+        - award_date
+    joins: []
+    entity_roles:
+      award:
+        source: a
+        identity_columns:
+        - award_key
+    value_bindings:
+      award_date:
+        source: a
+        column: award_date
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - award
+    - award_date
+    distinct: true
+  review:
+    source_answer_procedure: Read cbc:AwardDate and apply documented midnight normalization.
+    open_questions: []
+    source_interpretation_notes:
+    - Use the award decision date rather than the contract issue date or entry update
+      date.
+    - Award-date component adapted from the ePO worked example on winners, company
+      size, and award date.
+    - Calendar date normalized to midnight without timezone; no observed clock time.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q02
+  question: How many tenders were recorded as received for each explicitly linked
+    lot?
+  interpretation: For each result with an explicit lot reference, return the lot identity
+    and the recorded received-tender count.
+  status: provisional
+  source:
+    tables:
+      a:
+        file: awards.csv
+        columns:
+        - lot_key
+        - received_tenders
+      l:
+        file: lots.csv
+        columns:
+        - lot_key
+    joins:
+    - left: a.lot_key
+      right: l.lot_key
+      kind: inner
+    entity_roles:
+      lot:
+        source: l
+        identity_columns:
+        - lot_key
+    value_bindings:
+      received_tenders:
+        source: a
+        column: received_tenders
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - lot
+    - received_tenders
+    distinct: true
+  review:
+    source_answer_procedure: Read cbc:ReceivedTenderQuantity and match the result's
+      explicit lot reference.
+    open_questions: []
+    source_interpretation_notes:
+    - The count is reported for tenders and does not identify distinct bidders.
+    - The scoped question is derived from the ePO overview's example on reporting
+      tender submissions.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q03
+  question: Which recorded tender results explicitly refer to which declared lots?
+  interpretation: Match each explicit result lot reference to a declared lot within
+    the same XML entry.
+  status: provisional
+  source:
+    tables:
+      a:
+        file: awards.csv
+        columns:
+        - award_key
+        - lot_key
+      l:
+        file: lots.csv
+        columns:
+        - lot_key
+    joins:
+    - left: a.lot_key
+      right: l.lot_key
+      kind: inner
+    entity_roles:
+      award:
+        source: a
+        identity_columns:
+        - award_key
+      lot:
+        source: l
+        identity_columns:
+        - lot_key
+    value_bindings: {}
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - award
+    - lot
+    distinct: true
+  review:
+    source_answer_procedure: Match ProcurementProjectLotID to a declared ID_LOTE within
+      the entry.
+    open_questions: []
+    source_interpretation_notes:
+    - Only explicit lot references in the selected release.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q04
+  question: Which procedures have explicitly declared lots, and which lot identifiers
+    do they contain?
+  interpretation: Return the folder identifier and each structured lot identifier
+    in the supplied XML entries.
+  status: provisional
+  source:
+    tables:
+      p:
+        file: procedures.csv
+        columns:
+        - procedure_key
+        - procedure_id
+      l:
+        file: lots.csv
+        columns:
+        - procedure_fk
+        - lot_id
+    joins:
+    - left: l.procedure_fk
+      right: p.procedure_key
+      kind: inner
+    entity_roles:
+      procedure:
+        source: p
+        identity_columns:
+        - procedure_key
+    value_bindings:
+      procedure_id:
+        source: p
+        column: procedure_id
+      lot_id:
+        source: l
+        column: lot_id
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - procedure_id
+    - lot_id
+    distinct: true
+  review:
+    source_answer_procedure: Read each structured ProcurementProjectLot inside its
+      ContractFolderStatus.
+    open_questions: []
+    source_interpretation_notes:
+    - Use structured lot declarations, never folder-label inference.
+    - Reported procedure IDs use the privacy projection if an original buyer identifier was embedded.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q05
+  question: Which identifier schemes, identifier values, and countries are recorded
+    for each buyer in this snapshot?
+  interpretation: Return one row per recorded PartyIdentification of each buyer party,
+    with the country of its postal address.
+  status: provisional
+  source:
+    tables:
+      b:
+        file: buyers.csv
+        columns:
+        - buyer_key
+        - buyer_name
+        - address_fk
+      i:
+        file: buyer_identifiers.csv
+        columns:
+        - buyer_fk
+        - scheme
+        - identifier_value
+      a:
+        file: buyer_addresses.csv
+        columns:
+        - address_key
+        - country
+    joins:
+    - left: i.buyer_fk
+      right: b.buyer_key
+      kind: inner
+    - left: b.address_fk
+      right: a.address_key
+      kind: inner
+    entity_roles:
+      buyer:
+        source: b
+        identity_columns:
+        - buyer_key
+    value_bindings:
+      buyer_name:
+        source: b
+        column: buyer_name
+      scheme:
+        source: i
+        column: scheme
+      identifier_value:
+        source: i
+        column: identifier_value
+      country:
+        source: a
+        column: country
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - buyer
+    - buyer_name
+    - scheme
+    - identifier_value
+    - country
+    distinct: true
+  review:
+    source_answer_procedure: Read schemeName and ID text from each buyer PartyIdentification
+      and read its postal country code. Apply the frozen synthetic buyer identifier projection.
+    open_questions: []
+    source_interpretation_notes:
+    - Identity is the buyer party in the XML entry. Multiple identifiers for that
+      party remain associated with it.
+    - Identifier values are synthetic dummy strings preserving source equality; schemes are retained.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q06
+  question: How many distinct winning parties are explicitly marked as SMEs in the
+    December 2020 award results in this snapshot?
+  interpretation: Count distinct winning-party NIF identities with an explicit true
+    SME award flag and an AwardDate in December 2020.
+  status: provisional
+  source:
+    tables:
+      a:
+        file: awards.csv
+        columns:
+        - winner_fk
+        - award_date
+        - sme_awarded
+      w:
+        file: winners.csv
+        columns:
+        - winner_key
+    joins:
+    - left: a.winner_fk
+      right: w.winner_key
+      kind: inner
+    entity_roles:
+      winner:
+        source: w
+        identity_columns:
+        - winner_key
+    value_bindings:
+      award_date:
+        source: a
+        column: award_date
+      sme_awarded:
+        source: a
+        column: sme_awarded
+  parameters: &id001
+    start_date:
+      description: Inclusive normalized ISO award dateTime
+      default: '2020-12-01T00:00:00'
+    end_date_exclusive:
+      description: Exclusive normalized ISO award dateTime
+      default: '2021-01-01T00:00:00'
+  conditions:
+  - &id002
+    left: a.award_date
+    operator: gte
+    right:
+      parameter: start_date
+  - &id003
+    left: a.award_date
+    operator: lt
+    right:
+      parameter: end_date_exclusive
+  - left: a.sme_awarded
+    operator: eq
+    right:
+      literal: 'true'
+  derivations: []
+  answer:
+    kind: scalar
+    select:
+    - winning_smes
+    aggregate:
+    - name: winning_smes
+      function: count_distinct
+      of: winner
+  review:
+    source_answer_procedure: Select December AwardDate results with an explicit true
+      SMEAwardedIndicator, then deduplicate WinningParty IDs by NIF.
+    open_questions: []
+    source_interpretation_notes:
+    - Distinct source NIF identities, represented by stable opaque winner keys in
+      CSV. Includes natural and legal persons.
+    - SME flag remains result-specific; do not infer a permanent organization classification.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q07
+  question: What payable amount and currency are recorded for each December 2020 award
+    result in this snapshot?
+  interpretation: Give the payable amount and currency attached to each tender result
+    within the December AwardDate window.
+  status: provisional
+  source:
+    tables:
+      a:
+        file: awards.csv
+        columns:
+        - award_key
+        - award_date
+        - payable_amount
+        - currency
+    joins: []
+    entity_roles:
+      award:
+        source: a
+        identity_columns:
+        - award_key
+    value_bindings:
+      award_date:
+        source: a
+        column: award_date
+      payable_amount:
+        source: a
+        column: payable_amount
+      currency:
+        source: a
+        column: currency
+  parameters: *id001
+  conditions:
+  - *id002
+  - *id003
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - award
+    - payable_amount
+    - currency
+    distinct: true
+  review:
+    source_answer_procedure: For each qualifying result, read AwardedTenderedProject/LegalMonetaryTotal/PayableAmount
+      and its currencyID.
+    open_questions: []
+    source_interpretation_notes:
+    - Read the payable amount on the result, at the granularity recorded by XML.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q08
+  question: Which procedure-level awarding criteria and weights are recorded for procedures
+    with December 2020 award results, alongside the reported contract identifier and
+    contract nature code?
+  interpretation: Provide criteria declared on the procedure, with the identifiers
+    and codes reported in that folder. Collapse repeated rows across lot results.
+  status: provisional
+  source:
+    tables:
+      a:
+        file: awards.csv
+        columns:
+        - contract_id
+        - procedure_fk
+        - award_date
+      p:
+        file: procedures.csv
+        columns:
+        - procedure_key
+        - procedure_id
+        - nature
+      c:
+        file: awarding_criteria.csv
+        columns:
+        - procedure_fk
+        - description
+        - weight
+    joins:
+    - left: a.procedure_fk
+      right: p.procedure_key
+      kind: inner
+    - left: c.procedure_fk
+      right: p.procedure_key
+      kind: inner
+    entity_roles:
+      procedure:
+        source: p
+        identity_columns:
+        - procedure_key
+    value_bindings:
+      award_date:
+        source: a
+        column: award_date
+      contract_id:
+        source: a
+        column: contract_id
+      procedure_id:
+        source: p
+        column: procedure_id
+      nature:
+        source: p
+        column: nature
+      description:
+        source: c
+        column: description
+      weight:
+        source: c
+        column: weight
+  parameters: *id001
+  conditions:
+  - *id002
+  - *id003
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - procedure_id
+    - contract_id
+    - nature
+    - description
+    - weight
+    distinct: true
+  review:
+    source_answer_procedure: Join qualifying AwardDate results to their containing
+      folder and read its ProcurementProject TypeCode and AwardingCriteria.
+    open_questions: []
+    source_interpretation_notes:
+    - Descriptions and weights come from the enclosing procedure, with repeated result
+      rows collapsed.
+    - Reported procedure IDs use the privacy projection if an original buyer identifier was embedded.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q09
+  question: What procedure type and contracting system codes are recorded for folders
+    with a tender result in this snapshot?
+  interpretation: Return the source codes for each folder that contains a structured
+    tender result.
+  status: provisional
+  source:
+    tables:
+      a:
+        file: awards.csv
+        columns:
+        - award_key
+        - procedure_fk
+      p:
+        file: procedures.csv
+        columns:
+        - procedure_key
+        - procedure_id
+        - procedure_type
+        - contracting_system
+    joins:
+    - left: a.procedure_fk
+      right: p.procedure_key
+      kind: inner
+    entity_roles:
+      result:
+        source: a
+        identity_columns:
+        - award_key
+    value_bindings:
+      procedure_id:
+        source: p
+        column: procedure_id
+      procedure_type:
+        source: p
+        column: procedure_type
+      contracting_system:
+        source: p
+        column: contracting_system
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - procedure_id
+    - procedure_type
+    - contracting_system
+    distinct: true
+  review:
+    source_answer_procedure: Read the two TenderingProcess codes from each folder
+      with a TenderResult.
+    open_questions: []
+    source_interpretation_notes:
+    - Use the raw procedure type and contracting system codes for folders containing
+      a result.
+    - Reported procedure IDs use the privacy projection if an original buyer identifier was embedded.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html
+- id: Q10
+  question: Which award results explicitly link to a lot directly classified under
+    CPV 34136000, and what are their recorded payable amounts and currencies?
+  interpretation: Use the lot-level CPV code, the explicit result-to-lot reference,
+    and the result-level payable amount.
+  status: provisional
+  source:
+    tables:
+      a:
+        file: awards.csv
+        columns:
+        - award_key
+        - lot_key
+        - payable_amount
+        - currency
+      l:
+        file: lots.csv
+        columns:
+        - lot_key
+      c:
+        file: lot_cpvs.csv
+        columns:
+        - lot_fk
+        - cpv
+    joins:
+    - left: a.lot_key
+      right: l.lot_key
+      kind: inner
+    - left: c.lot_fk
+      right: l.lot_key
+      kind: inner
+    entity_roles:
+      award:
+        source: a
+        identity_columns:
+        - award_key
+      lot:
+        source: l
+        identity_columns:
+        - lot_key
+    value_bindings:
+      cpv:
+        source: c
+        column: cpv
+      payable_amount:
+        source: a
+        column: payable_amount
+      currency:
+        source: a
+        column: currency
+  parameters: {}
+  conditions:
+  - left: c.cpv
+    operator: eq
+    right:
+      literal: '34136000'
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - award
+    - lot
+    - payable_amount
+    - currency
+    distinct: true
+  review:
+    source_answer_procedure: Match each result's explicit lot ID to the lot's declared
+      ItemClassificationCode and read the result's PayableAmount.
+    open_questions: []
+    source_interpretation_notes:
+    - The selected CPV must be declared directly on the linked lot.
+    reference_sparql: https://eprocurementontology.github.io/Competency_questions/SPARQL_examples.html

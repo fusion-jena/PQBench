@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "gtfs_madrid_compact",
+  "dataset_version": "rc1",
+  "relationships": [
+    {
+      "source": "routes.csv",
+      "column": "agency_id",
+      "owner": "route",
+      "target": "agency",
+      "kind": "entity"
+    },
+    {
+      "source": "trips.csv",
+      "column": "route_id",
+      "owner": "trip",
+      "target": "route",
+      "kind": "entity"
+    },
+    {
+      "source": "trips.csv",
+      "column": "service_id",
+      "owner": "trip",
+      "target": "service",
+      "kind": "entity"
+    },
+    {
+      "source": "trips.csv",
+      "column": "shape_id",
+      "owner": "trip",
+      "target": "shape",
+      "kind": "entity"
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "trip_id",
+      "owner": "stop_time",
+      "target": "trip",
+      "kind": "entity"
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "stop_id",
+      "owner": "stop_time",
+      "target": "location",
+      "kind": "entity"
+    },
+    {
+      "source": "frequencies.csv",
+      "column": "trip_id",
+      "owner": "frequency",
+      "target": "trip",
+      "kind": "entity"
+    },
+    {
+      "source": "stops.csv",
+      "column": "parent_station",
+      "owner": "location",
+      "target": "location",
+      "kind": "entity"
+    },
+    {
+      "source": "shapes.csv",
+      "column": "shape_id",
+      "owner": "shape_point",
+      "target": "shape",
+      "kind": "entity"
+    },
+    {
+      "source": "calendar.csv",
+      "column": "service_id",
+      "owner": "calendar_rule",
+      "target": "service",
+      "kind": "entity"
+    },
+    {
+      "source": "calendar_dates.csv",
+      "column": "service_id",
+      "owner": "calendar_date_rule",
+      "target": "service",
+      "kind": "entity"
+    }
+  ],
+  "notes": [
+    "Declared source relationships; a nonempty FK occurrence replaces a value obligation in combined CM2. No reference ontology terms or answer keys.",
+    "Distinct-unit CM2 owner choices follow original record roles (not reference selectors). Explicit numeric fields follow the existing GTFS direct information policy; all other source values are lexical."
+  ],
+  "value_owner_by_table": {
+    "agency.csv": "agency",
+    "routes.csv": "route",
+    "trips.csv": "trip",
+    "calendar.csv": "calendar_rule",
+    "calendar_dates.csv": "calendar_date_rule",
+    "frequencies.csv": "frequency",
+    "stop_times.csv": "stop_time",
+    "stops.csv": "location",
+    "shapes.csv": "shape_point"
+  },
+  "numeric_value_fields": [
+    "shapes.csv.shape_pt_lat",
+    "shapes.csv.shape_pt_lon",
+    "shapes.csv.shape_pt_sequence",
+    "shapes.csv.shape_dist_traveled",
+    "stops.csv.stop_lat",
+    "stops.csv.stop_lon",
+    "stop_times.csv.stop_sequence",
+    "stop_times.csv.shape_dist_traveled",
+    "frequencies.csv.headway_secs"
+  ]
+}

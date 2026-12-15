@@ -1,0 +1,13 @@
+{
+  "release": "gtfs-madrid-compact-rc1",
+  "original_mapping": "datasets/gtfs_compact/MappingTable/gold.csv",
+  "original_mapping_sha256": "03bc6af3aeb3dc161a82d2b2bf74512eacc1988d9ff497a785d2f29192106c75",
+  "executable_mapping_origin": "datasets/gtfs_compact/reference_mapping.csv",
+  "executable_mapping_sha256": "029e61276260e6be06b2495cf9922a5a24e2d5e2d0b1f3c53cabda13a5938d26",
+  "graph_sha256": "ce77479a5c95627cc62c8466995ab2952b5fd12fc2826947ea6e1b811d78e8b8",
+  "triples": 8483,
+  "sampling_report_sha256": "c6022d516ee445d1ad0c82c6c1f2076489a3db6777c34168fc03a3d1577a3190",
+  "source_preparation_sha256": "eb36a88839bcbe8a97c23546927f6e2d1a8f6d97fc88cb0d44d1e73278de9ea8",
+  "status": "operational_reference_pending_compact_review",
+  "limitations": "Maintained BLINKG translation with known omissions and datatype choices. The source mapping is a provisional operational reference."
+}

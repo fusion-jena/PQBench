@@ -1,0 +1,179 @@
+{
+  "protocol": "pq-rc1-provisional",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "gold_root": "datasets/gtfs_compact/source_gold",
+  "annotation_file": "datasets/gtfs_compact/gtfs_cq_annotations_v0_2.yaml",
+  "instance_file": "datasets/gtfs_compact/cq_instances.json",
+  "source": {
+    "root": "datasets/gtfs_compact/InputData",
+    "format": "csv"
+  },
+  "candidate_evaluation": {
+    "default_planner": {
+      "engine": "gtfs",
+      "backend": "sparql"
+    },
+    "planners": {
+      "Q01": {
+        "backend": "indexed"
+      },
+      "Q07": {
+        "backend": "indexed"
+      },
+      "Q16": {
+        "internal_projection": [
+          "change"
+        ]
+      }
+    }
+  },
+  "excluded_cqs": [
+    "Q15"
+  ],
+  "eligible_cqs": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "Q12",
+    "Q13",
+    "Q14",
+    "Q16",
+    "Q17",
+    "Q18"
+  ],
+  "field_semantics": {
+    "Q01": {
+      "latitude": "numeric",
+      "longitude": "numeric",
+      "sequence": "numeric",
+      "shape": "identity",
+      "point": "identity"
+    },
+    "Q02": {
+      "latitude": "numeric",
+      "longitude": "numeric",
+      "stop": "identity"
+    },
+    "Q03": {
+      "location": "identity",
+      "accessibility": "lexical"
+    },
+    "Q04": {
+      "agency": "identity",
+      "route": "identity"
+    },
+    "Q05": {
+      "service": "identity"
+    },
+    "Q06": {
+      "route_count": "numeric"
+    },
+    "Q07": {
+      "stop": "identity"
+    },
+    "Q08": {
+      "route": "identity",
+      "trip": "identity",
+      "service": "identity",
+      "stop": "identity",
+      "stop_time": "identity",
+      "arrival_time": "lexical",
+      "departure_time": "lexical"
+    },
+    "Q09": {
+      "trip": "identity",
+      "shape": "identity"
+    },
+    "Q10": {
+      "trip_count": "numeric"
+    },
+    "Q11": {
+      "trip": "identity"
+    },
+    "Q12": {
+      "route": "identity",
+      "accessible_stop_count": "numeric"
+    },
+    "Q13": {
+      "access": "identity",
+      "station": "identity"
+    },
+    "Q14": {
+      "stop_time": "identity",
+      "trip": "identity",
+      "route": "identity",
+      "stop": "identity",
+      "sequence": "lexical",
+      "arrival": "lexical",
+      "departure": "lexical"
+    },
+    "Q16": {
+      "route": "identity",
+      "service": "identity",
+      "date": "lexical",
+      "change_type": "lexical"
+    },
+    "Q17": {
+      "trip": "identity",
+      "route": "identity",
+      "frequency_start": "lexical",
+      "frequency_end": "lexical",
+      "route_short_name": "lexical",
+      "route_type": "lexical"
+    },
+    "Q18": {
+      "route": "identity"
+    }
+  },
+  "ordering": {
+    "Q01": {
+      "key": [
+        "shape",
+        "sequence"
+      ],
+      "numeric_columns": [
+        "sequence"
+      ],
+      "ties_unordered": false
+    },
+    "Q14": {
+      "key": [
+        "sequence"
+      ],
+      "numeric_columns": [
+        "sequence"
+      ],
+      "blank_sequence_zero": true,
+      "ties_unordered": true
+    }
+  },
+  "admissible_statuses": [
+    "answered",
+    "unresolved",
+    "missing_adjudicated"
+  ],
+  "unresolved_reason_kinds": [
+    "mapping_evidence_insufficient",
+    "planner_unsupported",
+    "planner_ambiguous",
+    "identity_alignment_failed",
+    "query_timeout",
+    "execution_error",
+    "no_candidate_result",
+    "normalization_error",
+    "other"
+  ],
+  "pq6": {
+    "status": "not_applicable",
+    "reason": "no RC1 question is annotated as a hierarchy-alignment ontology-term answer"
+  },
+  "provisional": true
+}

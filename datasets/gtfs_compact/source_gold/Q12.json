@@ -1,0 +1,106 @@
+{
+  "id": "Q12",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "For every route in the source data, count the distinct stops visited by its trips whose wheelchair-boarding code is 1 (accessible). Return its identity and count, including a count of zero when no accessible stop is served.",
+  "parameters": {},
+  "answer_specification": {
+    "kind": "grouped",
+    "include_zero_groups": true,
+    "select": [
+      "route",
+      "accessible_stop_count"
+    ],
+    "group_by": [
+      "route"
+    ],
+    "aggregate": [
+      {
+        "name": "accessible_stop_count",
+        "function": "count_distinct",
+        "of": "stop"
+      }
+    ]
+  },
+  "row_count": 13,
+  "rows": [
+    [
+      [
+        "4__10___"
+      ],
+      "1"
+    ],
+    [
+      [
+        "4__11___"
+      ],
+      "0"
+    ],
+    [
+      [
+        "4__12___"
+      ],
+      "0"
+    ],
+    [
+      [
+        "4__1___"
+      ],
+      "1"
+    ],
+    [
+      [
+        "4__2___"
+      ],
+      "1"
+    ],
+    [
+      [
+        "4__3___"
+      ],
+      "1"
+    ],
+    [
+      [
+        "4__4___"
+      ],
+      "0"
+    ],
+    [
+      [
+        "4__5___"
+      ],
+      "0"
+    ],
+    [
+      [
+        "4__6___"
+      ],
+      "1"
+    ],
+    [
+      [
+        "4__7___"
+      ],
+      "0"
+    ],
+    [
+      [
+        "4__8___"
+      ],
+      "0"
+    ],
+    [
+      [
+        "4__9___"
+      ],
+      "0"
+    ],
+    [
+      [
+        "4__R___"
+      ],
+      "1"
+    ]
+  ]
+}

@@ -1,0 +1,6 @@
+# eProcurement Ontology: business overview
+
+Source: Publications Office of the European Union, *eProcurement Ontology – an Overview for Business Users*, sections 4 and 5.1–5.4. https://docs.ted.europa.eu/epo-home/business.html
+Checked 2026-12-08. Curator paraphrase.
+
+The ePO describes public procurement across its lifecycle. It reuses existing core vocabularies to promote interoperability across authorities and economic operators. Its model has a shared core and additional modules for particular procurement activities. The machine-readable representation distinguishes vocabulary declarations, formal ontology restrictions and SHACL shapes used for application-level validation. The core declares identifiers and definitions; the restrictions express class and property semantics. SHACL shapes express structural requirements on instantiated data. The human-readable conceptual model uses UML diagrams to show concepts, attributes, directed relationships and multiplicities, while glossaries provide textual definitions. These artifacts are complementary representations of the model. The registered target vocabulary determines which terms are available for this task; the business overview is background, not an additional ontology.

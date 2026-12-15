@@ -1,0 +1,30 @@
+{
+  "schema_version": "1.0",
+  "task_id": "exp1-epo_ppds_curated-cqs",
+  "task_sha256": "ebfd0f547f5194ae838efb47323256ab25ee75e3e7420d7c133cf4c28e2d7a2f",
+  "system_id": "qwen38-27b",
+  "mapping": "mapping.csv",
+  "prefixes": null,
+  "ontologies": {
+    "source": "benchmark",
+    "ontology_set": "epo",
+    "used": [
+      "ontologies/ePO_core.ttl",
+      "ontologies/ePO_core_restrictions.ttl",
+      "ontologies/cccev.ttl",
+      "ontologies/person.ttl",
+      "ontologies/locn.ttl",
+      "ontologies/org.ttl",
+      "ontologies/time.ttl",
+      "ontologies/adms.ttl",
+      "ontologies/eli.ttl",
+      "ontologies/dcterms.ttl",
+      "ontologies/skos.ttl",
+      "ontologies/foaf.ttl",
+      "ontologies/ppds_evidence.ttl",
+      "ontologies/code_lists.ttl"
+    ]
+  },
+  "generation_metadata": null,
+  "raw_response": null
+}

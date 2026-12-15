@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "epo_ppds_curated",
+  "dataset_version": "v2",
+  "relationships": [
+    {
+      "source": "awarding_criteria.csv",
+      "column": "procedure_fk",
+      "owner": "criterion",
+      "target": "procedure",
+      "kind": "entity"
+    },
+    {
+      "source": "awards.csv",
+      "column": "lot_key",
+      "owner": "award",
+      "target": "lot",
+      "kind": "entity"
+    },
+    {
+      "source": "awards.csv",
+      "column": "procedure_fk",
+      "owner": "award",
+      "target": "procedure",
+      "kind": "entity"
+    },
+    {
+      "source": "awards.csv",
+      "column": "winner_fk",
+      "owner": "award",
+      "target": "winner",
+      "kind": "entity"
+    },
+    {
+      "source": "buyer_identifiers.csv",
+      "column": "buyer_fk",
+      "owner": "buyer_identifier",
+      "target": "buyer",
+      "kind": "entity"
+    },
+    {
+      "source": "buyers.csv",
+      "column": "address_fk",
+      "owner": "buyer",
+      "target": "address",
+      "kind": "entity"
+    },
+    {
+      "source": "lot_cpvs.csv",
+      "column": "lot_fk",
+      "owner": null,
+      "target": "lot",
+      "kind": "attachment"
+    },
+    {
+      "source": "lots.csv",
+      "column": "procedure_fk",
+      "owner": "lot",
+      "target": "procedure",
+      "kind": "entity"
+    },
+    {
+      "source": "procedures.csv",
+      "column": "buyer_fk",
+      "owner": "procedure",
+      "target": "buyer",
+      "kind": "entity"
+    }
+  ],
+  "notes": [
+    "Declared source relationships; a nonempty FK occurrence replaces a value obligation in combined CM2. No reference ontology terms or answer keys.",
+    "Distinct-unit CM2: contract_id belongs to the contract grouped by procedure_fk and contract_id; other award fields belong to the award. lot_cpvs has no independent primary owner: both cpv and lot_fk are value obligations of the lot selected by lot_fk. lot_fk is a lexical identity value, not an additional entity-to-entity relation in this variant; the occurrence variant retains attachment obligations. No ontology pattern is required."
+  ],
+  "value_owner_by_table": {
+    "awarding_criteria.csv": "criterion",
+    "awards.csv": "award",
+    "buyer_addresses.csv": "address",
+    "buyer_identifiers.csv": "buyer_identifier",
+    "buyers.csv": "buyer",
+    "lots.csv": "lot",
+    "procedures.csv": "procedure",
+    "winners.csv": "winner"
+  },
+  "value_owner_overrides": {
+    "awards.csv.contract_id": "contract"
+  },
+  "numeric_value_fields": [
+    "awarding_criteria.csv.weight",
+    "awards.csv.received_tenders",
+    "awards.csv.payable_amount",
+    "awards.csv.tax_exclusive_amount"
+  ]
+}

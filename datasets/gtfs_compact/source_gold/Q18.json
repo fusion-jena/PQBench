@@ -1,0 +1,22 @@
+{
+  "id": "Q18",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "Which distinct routes have at least one trip whose regular calendar service has Sunday enabled (weekday code 1)? This asks about recurring Sunday service, not a particular calendar date or date-specific exceptions.",
+  "parameters": {},
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "route"
+    ],
+    "distinct": true
+  },
+  "row_count": 1,
+  "rows": [
+    [
+      [
+        "4__1___"
+      ]
+    ]
+  ]
+}

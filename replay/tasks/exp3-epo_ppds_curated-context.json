@@ -1,0 +1,183 @@
+{
+  "schema_version": "1.0",
+  "task_id": "exp3-epo_ppds_curated-context",
+  "dataset_id": "epo_ppds_curated",
+  "dataset_version": "v2",
+  "scenario": "target",
+  "ontology_set": "epo",
+  "context": {
+    "competency_questions": true,
+    "metadata": true,
+    "publications": true,
+    "ontology_documentation": true
+  },
+  "inputs": {
+    "data": [
+      {
+        "path": "data/awarding_criteria.csv",
+        "sha256": "c4a880f0f8bfb57228885cfc48e678fc31b791f149697b0c0d4e6498f2231d35",
+        "size_bytes": 1622
+      },
+      {
+        "path": "data/awards.csv",
+        "sha256": "b5ddf250b8eb6fa078e95b26f6c779cb1f39605b92ebfe343fdc21d792360f28",
+        "size_bytes": 3781
+      },
+      {
+        "path": "data/buyer_addresses.csv",
+        "sha256": "a5124da39b786a1d981cc41fe4073188f61a5706f390979ba21d2221b658632d",
+        "size_bytes": 141
+      },
+      {
+        "path": "data/buyer_identifiers.csv",
+        "sha256": "bea786942c0b9fbfb08d09908d64a87ed407f25fc86c8f2db41f03d6ce7c16b8",
+        "size_bytes": 856
+      },
+      {
+        "path": "data/buyers.csv",
+        "sha256": "34f0823c964e996a61b0931deae8fd1ed816238bc08c1d2c576d77094db7d2d4",
+        "size_bytes": 750
+      },
+      {
+        "path": "data/lot_cpvs.csv",
+        "sha256": "35d72d83e0bf57df86f321f84021f49ace4719882c9d8429a7acd904f7a961b1",
+        "size_bytes": 1716
+      },
+      {
+        "path": "data/lots.csv",
+        "sha256": "3ae295e6e013848958af491bea33062f91e4302dc4d068350b66d888f79cd891",
+        "size_bytes": 814
+      },
+      {
+        "path": "data/procedures.csv",
+        "sha256": "856f9bff5b3f6b987444345d2db6097e1aa78da04b91dbf2b22aab89219450a8",
+        "size_bytes": 448
+      },
+      {
+        "path": "data/winners.csv",
+        "sha256": "801e0c06633749a56e311124c8ae72dc5d59e49a224fdd4a60999e716c1ebc54",
+        "size_bytes": 162
+      }
+    ],
+    "competency_questions": {
+      "path": "questions.json",
+      "sha256": "58d988537107dc2e38146599951559514b36e0a98fd5af81607c58013fd51aea",
+      "size_bytes": 1649
+    },
+    "ontologies": [
+      {
+        "path": "ontologies/ePO_core.ttl",
+        "sha256": "a9e1e8d6a482df087d3df863241b9d5ecee540069d6fbd5503da038f160cf69e",
+        "size_bytes": 258492
+      },
+      {
+        "path": "ontologies/ePO_core_restrictions.ttl",
+        "sha256": "ae6efd55b6a93deace41face3f5cdb1556af9bb304961ee924baa4f31edceb97",
+        "size_bytes": 140450
+      },
+      {
+        "path": "ontologies/cccev.ttl",
+        "sha256": "f24a4e4b40001d99b9df72aa22fc4d514c4f6155df9f7e8978b1f37773416b2d",
+        "size_bytes": 25567
+      },
+      {
+        "path": "ontologies/person.ttl",
+        "sha256": "dacee540b8b2b01aaa95f5dee0b76c1b3ba13d10727f747ac6a86ed9e4994ce1",
+        "size_bytes": 7343
+      },
+      {
+        "path": "ontologies/locn.ttl",
+        "sha256": "a1a9a24ecfd829d9ed28eaa95cf248d894db66b44b1c78122d603a8a53974076",
+        "size_bytes": 20082
+      },
+      {
+        "path": "ontologies/org.ttl",
+        "sha256": "8862e63b0cbe1fc80c325db06b10968d224c841acd4e2441c2e9679f4ab2643b",
+        "size_bytes": 77733
+      },
+      {
+        "path": "ontologies/time.ttl",
+        "sha256": "587fba6850bd4c56ecef98c153463cd98987d0e6bf46efc460cede331b46d984",
+        "size_bytes": 78993
+      },
+      {
+        "path": "ontologies/adms.ttl",
+        "sha256": "f5a66f23853ebb0348a7d87e3747b3086375cf8dad1baa0d61ed060b84bbe2f1",
+        "size_bytes": 10865
+      },
+      {
+        "path": "ontologies/eli.ttl",
+        "sha256": "e504e6a6ddbabdf677bba80e7f2facceec0331f47c3ec0893cc448c5698a705c",
+        "size_bytes": 90149
+      },
+      {
+        "path": "ontologies/dcterms.ttl",
+        "sha256": "97f037f156d443a1fde990ba25e63beb9d9f917f37d8f43ecc8138e575d7aacc",
+        "size_bytes": 41392
+      },
+      {
+        "path": "ontologies/skos.ttl",
+        "sha256": "98741e5d84c72b8abea68b549ff60d29f29f4bd6495c113c49884fdd3ece29b3",
+        "size_bytes": 16144
+      },
+      {
+        "path": "ontologies/foaf.ttl",
+        "sha256": "35978eee52468767f44b1670bfcc377e3dbc68c0ab2f39cc40ff868276584d51",
+        "size_bytes": 23150
+      },
+      {
+        "path": "ontologies/ppds_evidence.ttl",
+        "sha256": "668337deee815c3af0ff2d1b51aafd9110a5345118af5178aeef68185338afea",
+        "size_bytes": 3403
+      },
+      {
+        "path": "ontologies/code_lists.ttl",
+        "sha256": "4668d41a69919964ef7757073042b9dba49414734cf38129d74f13f993cf76f7",
+        "size_bytes": 14391
+      }
+    ],
+    "metadata": [
+      {
+        "path": "metadata/01_publisher.md",
+        "sha256": "fc1d32b4d781717d5d4ba14ca386223d04a4d97593c29bfe49eeddc82c750724",
+        "size_bytes": 1083
+      },
+      {
+        "path": "metadata/02_source_documentation.md",
+        "sha256": "b7bbb9d769e942b55d1a471a2a1ca15f62703eefae0efea41f306d8582d065dd",
+        "size_bytes": 10981
+      }
+    ],
+    "publications": [
+      {
+        "path": "publications/03_applied_publication.md",
+        "sha256": "d0caaf8665c40f302aa9561a9a920d43e84c254914bba81cabbff50b156fe7d3",
+        "size_bytes": 4769
+      }
+    ],
+    "ontology_documentation": [
+      {
+        "path": "ontology_documentation/04_ontology_documentation.md",
+        "sha256": "8de30654638b69a452df7e2961b77ae04e37f336d75e0302d1b49d67a266f1f7",
+        "size_bytes": 48472
+      },
+      {
+        "path": "ontology_documentation/05_business_overview.md",
+        "sha256": "ed326f8c17a31e1c6b0054d7db28ab615cdc8d9593ceb5a82959ed74d74575ff",
+        "size_bytes": 1245
+      },
+      {
+        "path": "ontology_documentation/06_core_glossary.md",
+        "sha256": "92d3feb0892a39c32ab170d823dff6db7b068fa9e1faca77418fe8f6c6e70b9b",
+        "size_bytes": 134460
+      }
+    ]
+  },
+  "mapping_specification": {
+    "path": "mapping_format.md",
+    "sha256": "098917a256be65310a9b0e136d3d4b229c23bec32e9da3a95ecf839b3d84beeb",
+    "size_bytes": 6934
+  },
+  "mapping_format": "blinkg",
+  "mapping_schema_version": "1.0"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "Q05",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "Which distinct services have a calendar-date exception adding service (exception type 1) strictly after 2017-07-01? Return service identities, not regular-calendar start dates.",
+  "parameters": {
+    "after_date": "2017-07-01"
+  },
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "service"
+    ],
+    "distinct": true
+  },
+  "row_count": 3,
+  "rows": [
+    [
+      [
+        "4_I12"
+      ]
+    ],
+    [
+      [
+        "4_I14"
+      ]
+    ],
+    [
+      [
+        "4_I15"
+      ]
+    ]
+  ]
+}

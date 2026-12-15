@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.env*
+out/
+reports/
+
+# Local Linked GTFS context for Experiment 3
+/datasets/gtfs_compact/context/04_ontology_documentation.md

@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "epo_ppds_curated",
+  "dataset_version": "v2",
+  "status": "provisional",
+  "basis_files": [
+    "datasets/ppds_curated_v2/reference/reference_mapping.csv",
+    "datasets/ppds_curated_v2/annotations.yaml"
+  ],
+  "notes": [
+    "Union of existing reference mapping subject, object, join and transformation inputs and all ten eligible CQ-declared source fields.",
+    "classification_key is a synthetic assertion identifier redundant with lot_fk and cpv. Neither the reference nor eligible CQs require it. No credit is required for minting an independent classification entity.",
+    "Evaluator-only; this is field coverage, not materialization or semantic correctness."
+  ],
+  "references": [
+    {
+      "source": "awarding_criteria.csv",
+      "column": "criterion_key",
+      "basis": [
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awarding_criteria.csv",
+      "column": "description",
+      "basis": [
+        "CQ:Q08",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awarding_criteria.csv",
+      "column": "procedure_fk",
+      "basis": [
+        "CQ:Q08",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awarding_criteria.csv",
+      "column": "weight",
+      "basis": [
+        "CQ:Q08",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "award_date",
+      "basis": [
+        "CQ:Q01",
+        "CQ:Q06",
+        "CQ:Q07",
+        "CQ:Q08",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "award_key",
+      "basis": [
+        "CQ:Q01",
+        "CQ:Q03",
+        "CQ:Q07",
+        "CQ:Q09",
+        "CQ:Q10",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "contract_id",
+      "basis": [
+        "CQ:Q08",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "currency",
+      "basis": [
+        "CQ:Q07",
+        "CQ:Q10",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "lot_key",
+      "basis": [
+        "CQ:Q02",
+        "CQ:Q03",
+        "CQ:Q10",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "payable_amount",
+      "basis": [
+        "CQ:Q07",
+        "CQ:Q10",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "procedure_fk",
+      "basis": [
+        "CQ:Q08",
+        "CQ:Q09",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "received_tenders",
+      "basis": [
+        "CQ:Q02",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "result_code",
+      "basis": [
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "sme_awarded",
+      "basis": [
+        "CQ:Q06",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "tax_exclusive_amount",
+      "basis": [
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "tax_exclusive_currency",
+      "basis": [
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "column": "winner_fk",
+      "basis": [
+        "CQ:Q06",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyer_addresses.csv",
+      "column": "address_key",
+      "basis": [
+        "CQ:Q05",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyer_addresses.csv",
+      "column": "country",
+      "basis": [
+        "CQ:Q05",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyer_identifiers.csv",
+      "column": "buyer_fk",
+      "basis": [
+        "CQ:Q05",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyer_identifiers.csv",
+      "column": "identifier_key",
+      "basis": [
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyer_identifiers.csv",
+      "column": "identifier_value",
+      "basis": [
+        "CQ:Q05",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyer_identifiers.csv",
+      "column": "scheme",
+      "basis": [
+        "CQ:Q05",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyers.csv",
+      "column": "address_fk",
+      "basis": [
+        "CQ:Q05",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyers.csv",
+      "column": "buyer_key",
+      "basis": [
+        "CQ:Q05",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "buyers.csv",
+      "column": "buyer_name",
+      "basis": [
+        "CQ:Q05",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "lot_cpvs.csv",
+      "column": "cpv",
+      "basis": [
+        "CQ:Q10",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "lot_cpvs.csv",
+      "column": "lot_fk",
+      "basis": [
+        "CQ:Q10",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "lots.csv",
+      "column": "lot_id",
+      "basis": [
+        "CQ:Q04",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "lots.csv",
+      "column": "lot_key",
+      "basis": [
+        "CQ:Q02",
+        "CQ:Q03",
+        "CQ:Q10",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "lots.csv",
+      "column": "procedure_fk",
+      "basis": [
+        "CQ:Q04",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "column": "buyer_fk",
+      "basis": [
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "column": "contracting_system",
+      "basis": [
+        "CQ:Q09",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "column": "nature",
+      "basis": [
+        "CQ:Q08",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "column": "procedure_id",
+      "basis": [
+        "CQ:Q04",
+        "CQ:Q08",
+        "CQ:Q09",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "column": "procedure_key",
+      "basis": [
+        "CQ:Q04",
+        "CQ:Q08",
+        "CQ:Q09",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "column": "procedure_type",
+      "basis": [
+        "CQ:Q09",
+        "executable_reference"
+      ]
+    },
+    {
+      "source": "winners.csv",
+      "column": "winner_key",
+      "basis": [
+        "CQ:Q06",
+        "executable_reference"
+      ]
+    }
+  ]
+}

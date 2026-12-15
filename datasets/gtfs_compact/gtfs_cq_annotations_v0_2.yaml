@@ -1,0 +1,1166 @@
+# Semantically reviewed GTFS CQ annotations, release candidate RC1.
+# Source gold / candidate revalidation must pass before dataset freeze.
+schema_version: '0.2'
+dataset_id: BLINKG-GTFS-Madrid-Scenario2
+source_base: datasets/gtfs_compact/InputData
+annotation_scope: cq_relative
+questions:
+- id: Q01
+  question: "Return each shape, its constituent shape points, and each point's latitude, longitude, and sequence number. Include shape and point identities. Order the result by shape identity and then by numeric point sequence within each shape."
+  interpretation: "Return each shape, its constituent shape points, and each point's latitude, longitude, and sequence number. Include shape and point identities. Order the result by shape identity and then by numeric point sequence within each shape."
+  status: reviewed
+  source:
+    tables:
+      s:
+        file: shapes.csv
+        columns:
+        - shape_id
+        - shape_pt_sequence
+        - shape_pt_lat
+        - shape_pt_lon
+    joins: []
+    entity_roles:
+      shape:
+        source: s
+        identity_columns:
+        - shape_id
+      point:
+        source: s
+        identity_columns:
+        - shape_id
+        - shape_pt_sequence
+    value_bindings:
+      latitude:
+        source: s
+        column: shape_pt_lat
+      longitude:
+        source: s
+        column: shape_pt_lon
+      sequence:
+        source: s
+        column: shape_pt_sequence
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - shape
+    - point
+    - latitude
+    - longitude
+    - sequence
+    distinct: false
+    order_by:
+    - by: shape
+      direction: asc
+    - by: sequence
+      direction: asc
+  review:
+    source_answer_procedure: Read shapes.csv. Group records by shape_id. For each record, associate its (shape_id,
+      shape_pt_sequence) identity with shape_pt_lat, shape_pt_lon, and shape_pt_sequence. Return the Shape
+      and ShapePoint identities with their coordinates and sequence, ordered within each Shape by shape_pt_sequence
+    open_questions: []
+    source_interpretation_notes:
+    - Source rows with the same shape_id represent one answer-level Shape; each (shape_id, shape_pt_sequence)
+      identifies an answer-level point.
+    - Ordering is an answer-level requirement in the curated wording; the upstream SPARQL does not ORDER BY.
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q1.rq
+- id: Q02
+  question: "Which stops have latitude greater than 40.45 and longitude greater than -3.70? Return each distinct stop's identity, latitude, and longitude."
+  interpretation: "Which stops have latitude greater than 40.45 and longitude greater than -3.70? Return each distinct stop's identity, latitude, and longitude."
+  status: reviewed
+  source:
+    tables:
+      st:
+        file: stops.csv
+        columns:
+        - stop_id
+        - stop_lat
+        - stop_lon
+    joins: []
+    entity_roles:
+      stop:
+        source: st
+        identity_columns:
+        - stop_id
+    value_bindings:
+      latitude:
+        source: st
+        column: stop_lat
+      longitude:
+        source: st
+        column: stop_lon
+  parameters:
+    latitude_threshold:
+      description: Threshold for latitude (if both coordinates are intended)
+    longitude_threshold:
+      description: Threshold for longitude (if both coordinates are intended)
+  conditions:
+  - operator: gt
+    left: st.stop_lat
+    right:
+      parameter: latitude_threshold
+  - operator: gt
+    left: st.stop_lon
+    right:
+      parameter: longitude_threshold
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - stop
+    - latitude
+    - longitude
+    distinct: true
+  review:
+    source_answer_procedure: Read stops.csv, read coordinates per stop, filter stops by comparing coordinates
+      to what the question requires.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q2.rq
+- id: Q03
+  question: "For every station (GTFS location type 1), return its identity and wheelchair-boarding source code if present. Preserve code 0 as unknown; do not infer a value from its parent."
+  interpretation: "For every station (GTFS location type 1), return its identity and wheelchair-boarding source code if present. Preserve code 0 as unknown; do not infer a value from its parent."
+  status: reviewed
+  source:
+    tables:
+      st:
+        file: stops.csv
+        columns:
+        - stop_id
+        - location_type
+        - wheelchair_boarding
+        - stop_name
+        - stop_desc
+        - stop_lat
+        - stop_lon
+    joins: []
+    entity_roles:
+      location:
+        source: st
+        identity_columns:
+        - stop_id
+    value_bindings:
+      accessibility:
+        source: st
+        column: wheelchair_boarding
+      location_type:
+        source: st
+        column: location_type
+  parameters:
+    location_type_code:
+      description: 1=station; 2=entrance/exit
+      default: 1
+  conditions:
+  - operator: eq
+    left: st.location_type
+    right:
+      parameter: location_type_code
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - location
+    - accessibility
+    distinct: true
+    optional:
+    - accessibility
+  review:
+    source_answer_procedure: Read stops.csv, read location types and filter for stations, read accessibility
+      information
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q3.rq
+- id: Q04
+  question: "Return every transit agency and each of its routes. Include agencies without routes, with the route field missing for those agencies."
+  interpretation: "Return every transit agency and each of its routes. Include agencies without routes, with the route field missing for those agencies."
+  status: reviewed
+  source:
+    tables:
+      a:
+        file: agency.csv
+        columns:
+        - agency_id
+        - agency_name
+        - agency_url
+        - agency_phone
+      r:
+        file: routes.csv
+        columns:
+        - route_id
+        - agency_id
+        - route_short_name
+        - route_long_name
+        - route_desc
+    joins:
+    - left: a.agency_id
+      right: r.agency_id
+      kind: left
+    entity_roles:
+      agency:
+        source: a
+        identity_columns:
+        - agency_id
+      route:
+        source: r
+        identity_columns:
+        - route_id
+    value_bindings: {}
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - agency
+    - route
+    distinct: true
+    optional:
+    - route
+  review:
+    source_answer_procedure: Read agency.csv and routes.csv. Left join agencies and routes via routes.csv agency_id
+    open_questions: []
+    source_interpretation_notes:
+    - Join means an answer-level agency–route association, not a required direct RDF edge.
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q4.rq
+- id: Q05
+  question: "Which distinct services have a calendar-date exception adding service (exception type 1) strictly after 2017-07-01? Return service identities, not regular-calendar start dates."
+  interpretation: "Which distinct services have a calendar-date exception adding service (exception type 1) strictly after 2017-07-01? Return service identities, not regular-calendar start dates."
+  status: reviewed
+  source:
+    tables:
+      c:
+        file: calendar_dates.csv
+        columns:
+        - service_id
+        - date
+        - exception_type
+    joins: []
+    entity_roles:
+      service:
+        source: c
+        identity_columns:
+        - service_id
+      exception:
+        source: c
+        identity_columns:
+        - service_id
+        - date
+        note: Exception identity only if this distinction is needed; validate uniqueness.
+    value_bindings:
+      date:
+        source: c
+        column: date
+      exception_type:
+        source: c
+        column: exception_type
+  parameters:
+    after_date:
+      description: Return added-service exceptions strictly after this date
+  conditions:
+  - operator: eq
+    left: c.exception_type
+    right:
+      literal: 1
+  - operator: gt
+    left: c.date
+    right:
+      parameter: after_date
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - service
+    distinct: true
+  review:
+    source_answer_procedure: Read calendar_dates.csv, apply both filters, and return the distinct matching
+      service_id values
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q5.rq
+- id: Q06
+  question: "How many distinct routes are assigned to agency CRTM? Return one count, including zero if there are no matching routes."
+  interpretation: "How many distinct routes are assigned to agency CRTM? Return one count, including zero if there are no matching routes."
+  status: reviewed
+  source:
+    tables:
+      r:
+        file: routes.csv
+        columns:
+        - route_id
+        - agency_id
+    joins: []
+    entity_roles:
+      route:
+        source: r
+        identity_columns:
+        - route_id
+    value_bindings:
+      agency_id:
+        source: r
+        column: agency_id
+  parameters:
+    agency_id:
+      description: Agency identifier to filter
+  conditions:
+  - operator: eq
+    left: r.agency_id
+    right:
+      parameter: agency_id
+  derivations: []
+  answer:
+    kind: scalar
+    select:
+    - route_count
+    aggregate:
+    - name: route_count
+      function: count_distinct
+      of: route
+  review:
+    source_answer_procedure: Read routes.csv. Filter by the specified agency_id and count distinct route_id
+      values.
+    open_questions: []
+    source_interpretation_notes:
+    - Agency source table is not needed when the identifier is a parameter.
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q6.rq
+- id: Q07
+  question: "Which distinct stops served by trips on route 4__1___ have wheelchair-boarding code 1 (accessible)? Return each matching stop identity once."
+  interpretation: "Which distinct stops served by trips on route 4__1___ have wheelchair-boarding code 1 (accessible)? Return each matching stop identity once."
+  status: reviewed
+  source:
+    tables:
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - route_id
+      st:
+        file: stop_times.csv
+        columns:
+        - trip_id
+        - stop_id
+      s:
+        file: stops.csv
+        columns:
+        - stop_id
+        - wheelchair_boarding
+    joins:
+    - left: t.trip_id
+      right: st.trip_id
+      kind: inner
+    - left: st.stop_id
+      right: s.stop_id
+      kind: inner
+    entity_roles:
+      route:
+        source: t
+        identity_columns:
+        - route_id
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      stop:
+        source: s
+        identity_columns:
+        - stop_id
+    value_bindings:
+      accessibility:
+        source: s
+        column: wheelchair_boarding
+  parameters:
+    route_id:
+      description: Route to inspect
+  conditions:
+  - operator: eq
+    left: t.route_id
+    right:
+      parameter: route_id
+  - operator: eq
+    left: s.wheelchair_boarding
+    right:
+      literal: 1
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - stop
+    distinct: true
+  review:
+    source_answer_procedure: Join trips.csv, stop_times.csv, and stops.csv on their identifiers; apply the
+      two filters; return distinct stop_id values
+    open_questions: []
+    source_interpretation_notes:
+    - A stop visited by multiple trips on the route should appear only once.
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q7.rq
+- id: Q08
+  question: "For every route-linked trip and its recorded stop-time events, return the route, trip, service, stop, and stop-time identities plus arrival and departure times. Preserve one answer per joined source event; do not require the service to be active on a particular date."
+  interpretation: "For every route-linked trip and its recorded stop-time events, return the route, trip, service, stop, and stop-time identities plus arrival and departure times. Preserve one answer per joined source event; do not require the service to be active on a particular date."
+  status: reviewed
+  source:
+    tables:
+      r:
+        file: routes.csv
+        columns:
+        - route_id
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - route_id
+        - service_id
+      st:
+        file: stop_times.csv
+        columns:
+        - trip_id
+        - stop_id
+        - stop_sequence
+        - arrival_time
+        - departure_time
+      s:
+        file: stops.csv
+        columns:
+        - stop_id
+    joins:
+    - left: r.route_id
+      right: t.route_id
+      kind: inner
+    - left: t.trip_id
+      right: st.trip_id
+      kind: inner
+    - left: st.stop_id
+      right: s.stop_id
+      kind: inner
+    entity_roles:
+      route:
+        source: r
+        identity_columns:
+        - route_id
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      service:
+        source: t
+        identity_columns:
+        - service_id
+      stop:
+        source: s
+        identity_columns:
+        - stop_id
+      stop_time:
+        source: st
+        identity_columns:
+        - trip_id
+        - stop_sequence
+    value_bindings:
+      arrival_time:
+        source: st
+        column: arrival_time
+      departure_time:
+        source: st
+        column: departure_time
+      stop_sequence:
+        source: st
+        column: stop_sequence
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - route
+    - trip
+    - service
+    - stop
+    - stop_time
+    - arrival_time
+    - departure_time
+    distinct: false
+  review:
+    source_answer_procedure: Read the four source tables. Join routes to trips on route_id, trips to stop times
+      on trip_id, and stop times to stops on stop_id. Return the identities and associated stop-time information.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q8.rq
+- id: Q09
+  question: "Which distinct Trip-Shape pairs are linked by the source data where the shape has at least one point with latitude greater than 40.45? Return the Trip and Shape identities; do not use average latitude."
+  interpretation: "Which distinct Trip-Shape pairs are linked by the source data where the shape has at least one point with latitude greater than 40.45? Return the Trip and Shape identities; do not use average latitude."
+  status: reviewed
+  source:
+    tables:
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - shape_id
+      s:
+        file: shapes.csv
+        columns:
+        - shape_id
+        - shape_pt_sequence
+        - shape_pt_lat
+    joins:
+    - left: t.shape_id
+      right: s.shape_id
+      kind: inner
+    entity_roles:
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      shape:
+        source: s
+        identity_columns:
+        - shape_id
+      point:
+        source: s
+        identity_columns:
+        - shape_id
+        - shape_pt_sequence
+    value_bindings:
+      latitude:
+        source: s
+        column: shape_pt_lat
+  parameters:
+    latitude_threshold:
+      description: Latitude threshold; original description refers to average
+  conditions:
+  - operator: gt
+    left: s.shape_pt_lat
+    right:
+      parameter: latitude_threshold
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - trip
+    - shape
+    distinct: true
+  review:
+    source_answer_procedure: Read trips.csv and shapes.csv. Join on shape_id. Filter records where shape_pt_lat
+      exceeds the selected threshold. Return distinct qualifying (trip_id, shape_id) pairs, if the CQ asks
+      only for trips and shapes.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q9.rq
+- id: Q10
+  question: "How many distinct trips last strictly more than 30 minutes, measured from their first departure to their last arrival? Interpret GTFS times beyond 24:00 as elapsed time after midnight."
+  interpretation: "How many distinct trips last strictly more than 30 minutes, measured from their first departure to their last arrival? Interpret GTFS times beyond 24:00 as elapsed time after midnight."
+  status: reviewed
+  source:
+    tables:
+      st:
+        file: stop_times.csv
+        columns:
+        - trip_id
+        - stop_sequence
+        - departure_time
+        - arrival_time
+    joins: []
+    entity_roles:
+      trip:
+        source: st
+        identity_columns:
+        - trip_id
+      stop_time:
+        source: st
+        identity_columns:
+        - trip_id
+        - stop_sequence
+    value_bindings:
+      arrival_time:
+        source: st
+        column: arrival_time
+      departure_time:
+        source: st
+        column: departure_time
+      stop_sequence:
+        source: st
+        column: stop_sequence
+  parameters: {}
+  conditions:
+  - operator: gt
+    left: trip_duration_seconds
+    right:
+      literal: 1800
+  derivations:
+  - name: trip_duration_seconds
+    method: first_departure_to_last_arrival
+    inputs:
+    - st.trip_id
+    - st.stop_sequence
+    - st.departure_time
+    - st.arrival_time
+    notes: Group by trip_id; select first and last by stop_sequence; parse GTFS >24h times as elapsed seconds.
+  answer:
+    kind: scalar
+    select:
+    - trip_count
+    aggregate:
+    - name: trip_count
+      function: count_distinct
+      of: trip
+  review:
+    source_answer_procedure: Read stop_times.csv; group by trip_id; choose the smallest stop_sequence's departure_time
+      and largest stop_sequence's arrival_time; convert GTFS times to elapsed seconds; compute duration and
+      count distinct trips with duration > 1800 seconds.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q10.rq
+- id: Q11
+  question: "Which distinct trips operate on 2017-08-15? Use regular service weekday flags and validity intervals, overridden by date-specific additions and removals."
+  interpretation: "Which distinct trips operate on 2017-08-15? Use regular service weekday flags and validity intervals, overridden by date-specific additions and removals."
+  status: reviewed
+  source:
+    tables:
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - service_id
+      c:
+        file: calendar.csv
+        columns:
+        - service_id
+        - start_date
+        - end_date
+        - monday
+        - tuesday
+        - wednesday
+        - thursday
+        - friday
+        - saturday
+        - sunday
+      e:
+        file: calendar_dates.csv
+        columns:
+        - service_id
+        - date
+        - exception_type
+    joins:
+    - left: t.service_id
+      right: c.service_id
+      kind: left
+    - left: t.service_id
+      right: e.service_id
+      kind: left
+    entity_roles:
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      service:
+        source: t
+        identity_columns:
+        - service_id
+    value_bindings: {}
+  parameters:
+    query_date:
+      description: Date on which the trip must be available
+  conditions:
+  - operator: eq
+    left: service_active
+    right:
+      literal: true
+  derivations:
+  - name: service_active
+    method: gtfs_service_active_on_date
+    inputs:
+    - t.service_id
+    - c.start_date
+    - c.end_date
+    - c.monday
+    - c.tuesday
+    - c.wednesday
+    - c.thursday
+    - c.friday
+    - c.saturday
+    - c.sunday
+    - e.date
+    - e.exception_type
+    notes: Use inclusive calendar date bounds and weekday flags; exception_type 1 overrides to active, 2 to
+      inactive; match exception on query_date.
+  answer:
+    kind: rows
+    select:
+    - trip
+    distinct: true
+  review:
+    source_answer_procedure: Read trips.csv; for each service_id determine activity on query date using calendar.csv
+      weekday/start/end and calendar_dates.csv additions/removals; join active services to trips.csv and return
+      distinct trip_id values.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q11.rq
+- id: Q12
+  question: "For every route in the source data, count the distinct stops visited by its trips whose wheelchair-boarding code is 1 (accessible). Return its identity and count, including a count of zero when no accessible stop is served."
+  interpretation: "For every route in the source data, count the distinct stops visited by its trips whose wheelchair-boarding code is 1 (accessible). Return its identity and count, including a count of zero when no accessible stop is served."
+  status: reviewed
+  source:
+    tables:
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - route_id
+      st:
+        file: stop_times.csv
+        columns:
+        - trip_id
+        - stop_id
+      s:
+        file: stops.csv
+        columns:
+        - stop_id
+        - wheelchair_boarding
+      r:
+        file: routes.csv
+        columns:
+        - route_id
+        - route_long_name
+    joins:
+    - left: t.trip_id
+      right: st.trip_id
+      kind: inner
+    - left: st.stop_id
+      right: s.stop_id
+      kind: inner
+    - left: t.route_id
+      right: r.route_id
+      kind: left
+    entity_roles:
+      route:
+        source: r
+        identity_columns:
+        - route_id
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      stop:
+        source: s
+        identity_columns:
+        - stop_id
+    value_bindings:
+      route_name:
+        source: r
+        column: route_long_name
+      accessibility:
+        source: s
+        column: wheelchair_boarding
+  parameters: {}
+  conditions:
+  - operator: eq
+    left: s.wheelchair_boarding
+    right:
+      literal: 1
+  derivations: []
+  answer:
+    kind: grouped
+    include_zero_groups: true
+    select:
+    - route
+    - accessible_stop_count
+    group_by:
+    - route
+    aggregate:
+    - name: accessible_stop_count
+      function: count_distinct
+      of: stop
+  review:
+    source_answer_procedure: Start with all route_id values in routes.csv. Left join associated trips and their stop visits, count distinct stop_id with wheelchair_boarding=1 per route, and report zero for routes without qualifying stops.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q12.rq
+- id: Q13
+  question: "Return the identities of all access points (GTFS location type 2) and their existing parent stations (location type 1), joined using the parent_station source field. Exclude accesses without a valid parent station."
+  interpretation: "Return the identities of all access points (GTFS location type 2) and their existing parent stations (location type 1), joined using the parent_station source field. Exclude accesses without a valid parent station."
+  status: reviewed
+  source:
+    tables:
+      access:
+        file: stops.csv
+        columns:
+        - stop_id
+        - parent_station
+        - location_type
+        - stop_name
+      parent:
+        file: stops.csv
+        columns:
+        - stop_id
+        - location_type
+        - stop_name
+    joins:
+    - left: access.parent_station
+      right: parent.stop_id
+      kind: inner
+    entity_roles:
+      access:
+        source: access
+        identity_columns:
+        - stop_id
+      station:
+        source: parent
+        identity_columns:
+        - stop_id
+    value_bindings:
+      access_name:
+        source: access
+        column: stop_name
+      station_name:
+        source: parent
+        column: stop_name
+  parameters: {}
+  conditions:
+  - operator: eq
+    left: access.location_type
+    right:
+      literal: 2
+  - operator: eq
+    left: parent.location_type
+    right:
+      literal: 1
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - access
+    - station
+    distinct: true
+  review:
+    source_answer_procedure: Self-join stops.csv access.parent_station to parent.stop_id, requiring access.location_type=2 and parent.location_type=1. Exclude unmatched or non-station parents, and return distinct access and parent identities.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q13.rq
+- id: Q14
+  question: "Return every stop-time record with its stop-time, trip, route, and stop identities, stop sequence, arrival time, and departure time. Sort globally by numeric stop sequence ascending only; ties may appear in any order. Retain blank initial sequences in the answer and sort them as zero."
+  interpretation: "Return every stop-time record with its stop-time, trip, route, and stop identities, stop sequence, arrival time, and departure time. Sort globally by numeric stop sequence ascending only; ties may appear in any order. Retain blank initial sequences in the answer and sort them as zero."
+  status: reviewed
+  source:
+    tables:
+      st:
+        file: stop_times.csv
+        columns:
+        - trip_id
+        - stop_id
+        - stop_sequence
+        - arrival_time
+        - departure_time
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - route_id
+      s:
+        file: stops.csv
+        columns:
+        - stop_id
+        - stop_name
+    joins:
+    - left: st.trip_id
+      right: t.trip_id
+      kind: inner
+    - left: st.stop_id
+      right: s.stop_id
+      kind: inner
+    entity_roles:
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      route:
+        source: t
+        identity_columns:
+        - route_id
+      stop:
+        source: s
+        identity_columns:
+        - stop_id
+      stop_time:
+        source: st
+        identity_columns:
+        - trip_id
+        - stop_sequence
+    value_bindings:
+      sequence:
+        source: st
+        column: stop_sequence
+      arrival:
+        source: st
+        column: arrival_time
+      departure:
+        source: st
+        column: departure_time
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - stop_time
+    - trip
+    - route
+    - stop
+    - sequence
+    - arrival
+    - departure
+    distinct: false
+    order_by:
+    - by: sequence
+      direction: asc
+    ties_unordered: true
+  review:
+    source_answer_procedure: Join original stop-time, trip, and stop sources; return each source-aligned record, globally ordered by numeric stop_sequence ascending only. Preserve blank initial sequences as original values but use verified zero solely for sorting. Treat equal numeric sequence values as unordered ties.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q14.rq
+- id: Q15
+  question: "Find candidate RDF statements whose subject is a stop and whose object text contains the substring Madrid, regardless of predicate. This is a representation-dependent diagnostic and is not part of the main score."
+  interpretation: "Find candidate RDF statements whose subject is a stop and whose object text contains the substring Madrid, regardless of predicate. This is a representation-dependent diagnostic and is not part of the main score."
+  status: not_source_groundable
+  source:
+    tables: {}
+    joins: []
+    entity_roles: {}
+    value_bindings: {}
+  parameters:
+    substring:
+      description: Substring or regular expression used in candidate RDF object search
+  conditions: []
+  derivations: []
+  answer:
+    kind: representation_dependent
+    select: []
+  review:
+    source_answer_procedure: NOT SOURCE-GROUNDABLE AS WRITTEN. A gold answer can be computed from each candidate
+      KG for a graph-internal diagnostic, but not independently from the original CSV without specifying which
+      source fields are searched and how to normalize them.
+    open_questions:
+    - 'CRITICAL: As stated, this CQ depends on arbitrary candidate RDF predicates and objects, and cannot have
+      a schema-independent gold answer sourced only from CSV.'
+    - Exclude from source-grounded PQ until reformulated with explicit source fields, search semantics, and
+      normalization.
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q15.rq
+- id: Q16
+  question: "Which distinct route, service, exception-date, and change-type combinations are affected by calendar-date exceptions during August 2017? Include both service additions (type 1) and removals (type 2)."
+  interpretation: "Which distinct route, service, exception-date, and change-type combinations are affected by calendar-date exceptions during August 2017? Include both service additions (type 1) and removals (type 2)."
+  status: reviewed
+  source:
+    tables:
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - route_id
+        - service_id
+      e:
+        file: calendar_dates.csv
+        columns:
+        - service_id
+        - date
+        - exception_type
+    joins:
+    - left: t.service_id
+      right: e.service_id
+      kind: inner
+    entity_roles:
+      route:
+        source: t
+        identity_columns:
+        - route_id
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      service:
+        source: t
+        identity_columns:
+        - service_id
+      change:
+        source: e
+        identity_columns:
+        - service_id
+        - date
+        note: Only unique if one exception per service/day.
+    value_bindings:
+      date:
+        source: e
+        column: date
+      change_type:
+        source: e
+        column: exception_type
+  parameters:
+    month:
+      description: Month of calendar changes
+  conditions:
+  - operator: eq
+    left: month_match
+    right:
+      literal: true
+  derivations:
+  - name: month_match
+    method: date_in_month
+    inputs:
+    - e.date
+    - month
+    notes: Inclusive bounds for requested month.
+  answer:
+    kind: rows
+    select:
+    - route
+    - service
+    - date
+    - change_type
+    distinct: true
+  review:
+    source_answer_procedure: Read calendar_dates.csv; select dates from first through last day of the specified
+      month; join to trips.csv on service_id; produce distinct (route_id, service_id, date, exception_type)
+      changes and optionally trip_id if requested.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q16.rq
+- id: Q17
+  question: "For each recorded frequency window, return its associated trip and route identities, the window start and end times, and the route's original short name and type code. Preserve source-record multiplicity; do not expand windows into individual departures."
+  interpretation: "For each recorded frequency window, return its associated trip and route identities, the window start and end times, and the route's original short name and type code. Preserve source-record multiplicity; do not expand windows into individual departures."
+  status: reviewed
+  source:
+    tables:
+      f:
+        file: frequencies.csv
+        columns:
+        - trip_id
+        - start_time
+        - end_time
+        - headway_secs
+        - exact_times
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - route_id
+      r:
+        file: routes.csv
+        columns:
+        - route_id
+        - route_short_name
+        - route_type
+    joins:
+    - left: f.trip_id
+      right: t.trip_id
+      kind: inner
+    - left: t.route_id
+      right: r.route_id
+      kind: inner
+    entity_roles:
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      route:
+        source: r
+        identity_columns:
+        - route_id
+    value_bindings:
+      frequency_start:
+        source: f
+        column: start_time
+      frequency_end:
+        source: f
+        column: end_time
+      route_short_name:
+        source: r
+        column: route_short_name
+      route_type:
+        source: r
+        column: route_type
+  parameters: {}
+  conditions: []
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - trip
+    - route
+    - frequency_start
+    - frequency_end
+    - route_short_name
+    - route_type
+    distinct: false
+  review:
+    source_answer_procedure: Read frequencies.csv; join trips.csv on trip_id and routes.csv on route_id; return
+      (trip_id, route_id, route_short_name, route_type, start_time, end_time) per frequency row, without collapsing
+      multiple windows per trip.
+    open_questions: []
+    source_interpretation_notes:
+    - Multiple frequency records for one trip must remain distinguishable, but do not prescribe an RDF Frequency
+      resource.
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q17.rq
+- id: Q18
+  question: "Which distinct routes have at least one trip whose regular calendar service has Sunday enabled (weekday code 1)? This asks about recurring Sunday service, not a particular calendar date or date-specific exceptions."
+  interpretation: "Which distinct routes have at least one trip whose regular calendar service has Sunday enabled (weekday code 1)? This asks about recurring Sunday service, not a particular calendar date or date-specific exceptions."
+  status: reviewed
+  source:
+    tables:
+      t:
+        file: trips.csv
+        columns:
+        - trip_id
+        - route_id
+        - service_id
+      c:
+        file: calendar.csv
+        columns:
+        - service_id
+        - sunday
+        - start_date
+        - end_date
+      r:
+        file: routes.csv
+        columns:
+        - route_id
+        - route_short_name
+        - route_long_name
+    joins:
+    - left: t.service_id
+      right: c.service_id
+      kind: inner
+    - left: t.route_id
+      right: r.route_id
+      kind: left
+    entity_roles:
+      route:
+        source: t
+        identity_columns:
+        - route_id
+      trip:
+        source: t
+        identity_columns:
+        - trip_id
+      service:
+        source: t
+        identity_columns:
+        - service_id
+    value_bindings: {}
+  parameters: {}
+  conditions:
+  - operator: eq
+    left: c.sunday
+    right:
+      literal: 1
+  derivations: []
+  answer:
+    kind: rows
+    select:
+    - route
+    distinct: true
+  review:
+    source_answer_procedure: Read trips.csv and calendar.csv; join on service_id, filter sunday = 1, and return
+      distinct route_id values; join routes.csv for names if needed. A date-specific interpretation additionally
+      applies additions/removals for that Sunday.
+    open_questions: []
+    source_interpretation_notes: []
+    reference_sparql: https://github.com/oeg-upm/gtfs-bench/blob/master/queries/q18.rq

@@ -1,0 +1,172 @@
+{
+  "release": "gtfs-madrid-compact-rc1",
+  "annotation_file": "datasets/gtfs_compact/gtfs_cq_annotations_v0_2.yaml",
+  "authority": "source-grounded CQ information needs",
+  "gold_status": "compact_source_gold_pending_validation",
+  "evaluation_protocol_status": "provisional",
+  "questions": [
+    {
+      "id": "Q01",
+      "template": "Return each shape, its constituent shape points, and each point's latitude, longitude, and sequence number. Include shape and point identities. Order the result by shape identity and then by numeric point sequence within each shape.",
+      "question": "Return each shape, its constituent shape points, and each point's latitude, longitude, and sequence number. Include shape and point identities. Order the result by shape identity and then by numeric point sequence within each shape.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q02",
+      "template": "Which stops have latitude greater than {latitude_threshold} and longitude greater than {longitude_threshold}? Return each distinct stop's identity, latitude, and longitude.",
+      "question": "Which stops have latitude greater than 40.45 and longitude greater than -3.70? Return each distinct stop's identity, latitude, and longitude.",
+      "primary_parameters": {
+        "latitude_threshold": "40.45",
+        "longitude_threshold": "-3.70"
+      },
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q03",
+      "template": "For every station (GTFS location type {location_type_code}), return its identity and wheelchair-boarding source code if present. Preserve the original code, including 0 for unknown, without inheriting values from other locations.",
+      "question": "For every station (GTFS location type 1), return its identity and wheelchair-boarding source code if present. Preserve code 0 as unknown; do not infer a value from its parent.",
+      "primary_parameters": {
+        "location_type_code": "1"
+      },
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q04",
+      "template": "Return every transit agency and each of its routes. Include agencies without any routes, with the route field missing for those agencies.",
+      "question": "Return every transit agency and each of its routes. Include agencies without routes, with the route field missing for those agencies.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q05",
+      "template": "Which distinct services have a calendar-date exception adding service (exception type 1) strictly after {after_date}? Return their service identities; this is not a query about regular-calendar start dates.",
+      "question": "Which distinct services have a calendar-date exception adding service (exception type 1) strictly after 2017-07-01? Return service identities, not regular-calendar start dates.",
+      "primary_parameters": {
+        "after_date": "2017-07-01"
+      },
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q06",
+      "template": "How many distinct routes are assigned to agency {agency_id}? Return one count, including zero if the agency has no matching routes.",
+      "question": "How many distinct routes are assigned to agency CRTM? Return one count, including zero if there are no matching routes.",
+      "primary_parameters": {
+        "agency_id": "CRTM"
+      },
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q07",
+      "template": "Which distinct stops served by trips on route {route_id} have wheelchair-boarding code 1 (accessible)? Return each matching stop identity once.",
+      "question": "Which distinct stops served by trips on route 4__1___ have wheelchair-boarding code 1 (accessible)? Return each matching stop identity once.",
+      "primary_parameters": {
+        "route_id": "4__1___"
+      },
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q08",
+      "template": "For every route-linked trip and its recorded stop-time events, return the route, trip, service, stop, and stop-time identities plus arrival and departure times. Preserve one answer per joined source event; do not require the service to be active on a particular date.",
+      "question": "For every route-linked trip and its recorded stop-time events, return the route, trip, service, stop, and stop-time identities plus arrival and departure times. Preserve one answer per joined source event; do not require the service to be active on a particular date.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q09",
+      "template": "Which distinct Trip-Shape pairs are linked by the source data where the shape has at least one point with latitude greater than {latitude_threshold}? Return the Trip and Shape identities; do not use average shape-point latitude.",
+      "question": "Which distinct Trip-Shape pairs are linked by the source data where the shape has at least one point with latitude greater than 40.45? Return the Trip and Shape identities; do not use average latitude.",
+      "primary_parameters": {
+        "latitude_threshold": "40.45"
+      },
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q10",
+      "template": "How many distinct trips last strictly more than 30 minutes, measured from the first departure to the last arrival of their stop-time records? Interpret GTFS times beyond 24:00 as elapsed time after midnight.",
+      "question": "How many distinct trips last strictly more than 30 minutes, measured from their first departure to their last arrival? Interpret GTFS times beyond 24:00 as elapsed time after midnight.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q11",
+      "template": "Which distinct trips operate on {query_date}? Use regular service weekday flags and validity intervals, overridden by date-specific service additions and removals.",
+      "question": "Which distinct trips operate on 2017-08-15? Use regular service weekday flags and validity intervals, overridden by date-specific additions and removals.",
+      "primary_parameters": {
+        "query_date": "2017-08-15"
+      },
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q12",
+      "template": "For every route in the source data, count the distinct stops visited by its trips whose wheelchair-boarding code is 1 (accessible). Return its identity and count, including a count of zero when no accessible stop is served.",
+      "question": "For every route in the source data, count the distinct stops visited by its trips whose wheelchair-boarding code is 1 (accessible). Return its identity and count, including a count of zero when no accessible stop is served.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q13",
+      "template": "Return the identities of all access points (GTFS location type 2) and their existing parent stations (location type 1), joined using the parent_station source field. Exclude accesses without a valid parent station.",
+      "question": "Return the identities of all access points (GTFS location type 2) and their existing parent stations (location type 1), joined using the parent_station source field. Exclude accesses without a valid parent station.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q14",
+      "template": "Return every stop-time record with its stop-time, trip, route, and stop identities, numeric stop sequence, arrival time, and departure time. Order the entire result only by numeric stop sequence ascending, not by trip. Rows with equal sequence numbers may appear in any order. Preserve original blank initial sequences in the answer, treating their position as numeric zero for ordering only.",
+      "question": "Return every stop-time record with its stop-time, trip, route, and stop identities, stop sequence, arrival time, and departure time. Sort globally by numeric stop sequence ascending only; ties may appear in any order. Retain blank initial sequences in the answer and sort them as zero.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q15",
+      "template": "Find candidate RDF statements whose subject is a stop and whose object text contains the substring {substring}, regardless of predicate. This is a representation-dependent diagnostic and is not scored against source-grounded gold.",
+      "question": "Find candidate RDF statements whose subject is a stop and whose object text contains the substring Madrid, regardless of predicate. This is a representation-dependent diagnostic and is not part of the main score.",
+      "primary_parameters": {
+        "substring": "Madrid"
+      },
+      "evaluation_scope": "representation_dependent_diagnostic_only",
+      "semantic_status": "excluded_from_primary_score"
+    },
+    {
+      "id": "Q16",
+      "template": "Which distinct route, service, exception-date, and change-type combinations are affected by calendar-date exceptions during {month}? Include both service additions (type 1) and removals (type 2).",
+      "question": "Which distinct route, service, exception-date, and change-type combinations are affected by calendar-date exceptions during August 2017? Include both service additions (type 1) and removals (type 2).",
+      "primary_parameters": {
+        "month": "2017-08"
+      },
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q17",
+      "template": "For each recorded frequency window, return its associated trip and route identities, the window start and end times, and the route's original short name and type code. Preserve source-record multiplicity; do not expand windows into individual departures.",
+      "question": "For each recorded frequency window, return its associated trip and route identities, the window start and end times, and the route's original short name and type code. Preserve source-record multiplicity; do not expand windows into individual departures.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    },
+    {
+      "id": "Q18",
+      "template": "Which distinct routes have at least one trip whose regular calendar service has Sunday enabled (weekday code 1)? This asks about recurring Sunday service, not a particular calendar date or date-specific exceptions.",
+      "question": "Which distinct routes have at least one trip whose regular calendar service has Sunday enabled (weekday code 1)? This asks about recurring Sunday service, not a particular calendar date or date-specific exceptions.",
+      "primary_parameters": {},
+      "evaluation_scope": "source_grounded_pragmatic_quality",
+      "semantic_status": "reviewed_pending_gold_validation"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "release": "gtfs-madrid-compact-rc1",
+  "selection_policy": "deterministic CQ-guided, not statistically representative",
+  "input_sha256": {
+    "datasets/BLINKG/scenario2/complete/InputData/agency.csv": "8152aadcf60b7590ed0523a1dd7268294ac9fb112f62ebdd132530e2bd0a5be1",
+    "datasets/BLINKG/scenario2/complete/InputData/routes.csv": "98e97d17e97bac6532ed3efb9b87ee0bf8d2676f78784f3204ac876612bf9983",
+    "datasets/BLINKG/scenario2/complete/InputData/calendar.csv": "a7122c588f63055abecd1caccc66b14338a062a75e4c9c341d22ddabe7307003",
+    "datasets/BLINKG/scenario2/complete/InputData/calendar_dates.csv": "cf8d90769ce98d8d8ceb45308050dc4bda0190496ba52c9baf2d08769e8c76a7",
+    "datasets/BLINKG/scenario2/complete/InputData/feed_info.csv": "a9360d21febae6b28894c4359113bd0902f7fbf922df9469ea89d02cb05ff75d",
+    "datasets/BLINKG/scenario2/complete/InputData/trips.csv": "2eff91329b4965672f55dd0972e0e3506729ceba8a891dc28a4c26db733e2a61",
+    "datasets/BLINKG/scenario2/complete/InputData/stop_times.csv": "1cbd8b1d5d1b916d003feb77900de972160b24ab1d62f097c40d6995aa4486eb",
+    "datasets/BLINKG/scenario2/complete/InputData/stops.csv": "3a03f7c433a8676c2289ed802cbf1e736f06505c76a8d6792cf6216244aefe8e",
+    "datasets/BLINKG/scenario2/complete/InputData/shapes.csv": "b7b47af7ea804303d2860d29fd5799caf74cffb53f80b91c3ccde6043238fc1d",
+    "datasets/BLINKG/scenario2/complete/InputData/frequencies.csv": "bd3a4ad707ed259a1755e85edcf072ee65fcd757ae2efb8c34f7820227c1eb97",
+    "datasets/BLINKG/scenario2/d1/InputData/agency.csv": "8152aadcf60b7590ed0523a1dd7268294ac9fb112f62ebdd132530e2bd0a5be1",
+    "datasets/BLINKG/scenario2/d1/InputData/routes.csv": "98e97d17e97bac6532ed3efb9b87ee0bf8d2676f78784f3204ac876612bf9983",
+    "datasets/BLINKG/scenario2/d2/InputData/shapes.csv": "aa90797509e84aedc8b3aaa43f7ff1f47619040c48347b5314f3cf7573314b34",
+    "datasets/BLINKG/scenario2/d3/InputData/stops.csv": "57c4a30ee3b15194e0fb5038e7b842c3790fca9b56ad9680b7dcf13a213a5229",
+    "datasets/BLINKG/scenario2/d4/InputData/calendar.csv": "a7122c588f63055abecd1caccc66b14338a062a75e4c9c341d22ddabe7307003",
+    "datasets/BLINKG/scenario2/d4/InputData/calendar_dates.csv": "0b3c09821477dc737876b2dff6eb08fc692dde24beb06c88732b851255419277",
+    "datasets/BLINKG/scenario2/d5/InputData/frequencies.csv": "bd3a4ad707ed259a1755e85edcf072ee65fcd757ae2efb8c34f7820227c1eb97",
+    "datasets/BLINKG/scenario2/d5/InputData/trips.csv": "2eff91329b4965672f55dd0972e0e3506729ceba8a891dc28a4c26db733e2a61",
+    "datasets/BLINKG/scenario2/d6/InputData/stop_times.csv": "678cd32be40b2d25f5475ed75bb04414666c06afda262c28a7cdfe21a71508ad",
+    "datasets/BLINKG/scenario2/d6/InputData/stops.csv": "8fc604404fb3d607e8ac14064638c203c6dd09ff22e0be16fe596c91f418c99f",
+    "datasets/BLINKG/scenario2/d6/InputData/trips.csv": "f3fdaad58a8e4d74b456d466a7e60066ea00218f50043d1c2f7c1330be7ceb26"
+  },
+  "tables": {
+    "agency": {
+      "complete_rows": 1,
+      "selected_rows": 1,
+      "seed_distinct_rows_retained": 1
+    },
+    "routes": {
+      "complete_rows": 13,
+      "selected_rows": 13,
+      "seed_distinct_rows_retained": 13
+    },
+    "calendar": {
+      "complete_rows": 5,
+      "selected_rows": 5,
+      "seed_distinct_rows_retained": 5
+    },
+    "calendar_dates": {
+      "complete_rows": 70,
+      "selected_rows": 70,
+      "seed_distinct_rows_retained": 28
+    },
+    "feed_info": {
+      "complete_rows": 1,
+      "selected_rows": 1,
+      "seed_distinct_rows_retained": 0
+    },
+    "trips": {
+      "complete_rows": 130,
+      "selected_rows": 18,
+      "seed_distinct_rows_retained": 18
+    },
+    "stop_times": {
+      "complete_rows": 2364,
+      "selected_rows": 407,
+      "seed_distinct_rows_retained": 20
+    },
+    "stops": {
+      "complete_rows": 1262,
+      "selected_rows": 322,
+      "seed_distinct_rows_retained": 52
+    },
+    "shapes": {
+      "complete_rows": 58540,
+      "selected_rows": 74,
+      "seed_distinct_rows_retained": 19
+    },
+    "frequencies": {
+      "complete_rows": 855,
+      "selected_rows": 116,
+      "seed_distinct_rows_retained": 116
+    }
+  },
+  "selected_trips": {
+    "4_I12-001_2016I12_1_1_4__1___": [
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "BLINKG d6 stop-time seed",
+      "route:4__1___",
+      "service:4_I12",
+      "direction:0",
+      "Q07 accessible on fixed route",
+      "Q10 duration above threshold",
+      "Q09 shape above latitude threshold",
+      "Q17 multiple windows",
+      "Q17 service-day time >=24h"
+    ],
+    "4_I12-001_2016I12_2_1_4__1___": [
+      "direction:1"
+    ],
+    "4_I12-002_2016I12_1_1_4__2___": [
+      "route:4__2___",
+      "Q09 shape not above latitude threshold"
+    ],
+    "4_I12-003_2016I12_1_1_4__3___": [
+      "route:4__3___"
+    ],
+    "4_I12-004_2016I12_1_1_4__4___": [
+      "route:4__4___"
+    ],
+    "4_I12-005_2016I12_1_1_4__5___": [
+      "route:4__5___"
+    ],
+    "4_I12-008_2016I12_1_1_4__8___": [
+      "route:4__8___",
+      "Q10 duration at or below threshold"
+    ],
+    "4_I12-011_2016I12_1_1_4__11___": [
+      "route:4__11___"
+    ],
+    "4_I12-061_2016I12_1_1_4__6_1__": [
+      "route:4__6___"
+    ],
+    "4_I12-071_2016I12_1_1_4__7_A__": [
+      "route:4__7___"
+    ],
+    "4_I12-091_2016I12_1_1_4__9_A__": [
+      "route:4__9___"
+    ],
+    "4_I12-101_2016I12_1_1_4__10_A__": [
+      "route:4__10___"
+    ],
+    "4_I12-121_2016I12_1_1_4__12_1__": [
+      "route:4__12___"
+    ],
+    "4_I12-ROP_2016I12_1_1_4__R___": [
+      "route:4__R___"
+    ],
+    "4_I13-001_2016I13_1_1_4__1___": [
+      "service:4_I13"
+    ],
+    "4_I14-001_2016I14_1_1_4__1___": [
+      "service:4_I14"
+    ],
+    "4_I15-001_2016I15_1_1_4__1___": [
+      "service:4_I15"
+    ],
+    "4_I16-092_2016I16_1_1_4__9_B__": [
+      "service:4_I16"
+    ]
+  },
+  "complete_selected_trip_stop_times": true,
+  "complete_selected_trip_frequency_windows": true,
+  "shape_policy": "retain d2 points plus first/middle/last/min/max latitude per selected shape; not complete geometries",
+  "selected_shape_count": 15,
+  "duration_above_30min": 14,
+  "duration_at_or_below_30min": 4,
+  "blank_initial_sequences": 18,
+  "note": "All retained cells are original source values. All metrics use the same subset.",
+  "source_bytes": 73188,
+  "selected_sha256": {
+    "agency.csv": "40a6d908522c090e6485a6dab692c0227cddc65166314af85919798a9e32a3bd",
+    "calendar.csv": "bd4e9aa5ea0b7a4c47300ebf47132ff00ae0c36ef3964d003838bae27a87208a",
+    "calendar_dates.csv": "705d64aac559a16299460c9c10c9ed181beed3e397ffb0fa60e134111c3f19ca",
+    "feed_info.csv": "4ca179bdfcc046bfc0f93e5c53ded310c89667b591884c3dae2e6bfe0bc24dcd",
+    "frequencies.csv": "877ba325d53e7b44752427ed84eaf449d0b1220af632b7d12ec9ea56d61dc50b",
+    "routes.csv": "f76e9396c24af6644beab0130fec7c977e33b4da46a49dfb1db2da247407bafd",
+    "shapes.csv": "36de7ccb7355fa775890be06278f947ec08dc3d6b608cf6192c610cd323b2170",
+    "stop_times.csv": "1ae46049700996f190655f4df8133eda225c3b31a21451d5c9e3c6364fb133ec",
+    "stops.csv": "58f92ef97a8792b12489495172d5583bdd7e19ed0a71240d7b8821cf18a4294e",
+    "trips.csv": "fa6cfd6133b0627f19cb21c46240c708422997ee9a578d5953bf80289ae458ef"
+  }
+}

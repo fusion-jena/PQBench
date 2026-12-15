@@ -1,0 +1,78 @@
+{
+  "release": "ppds-curated-v2-privacy",
+  "questions": [
+    {
+      "id": "Q01",
+      "gold": "Q01.json",
+      "sha256": "3dee75d1e8d06cba21835f33ff525dacb5b747ba34c97a9ba145078f05c81c46",
+      "row_count": 37
+    },
+    {
+      "id": "Q02",
+      "gold": "Q02.json",
+      "sha256": "7ad255d889bdbf26eb944cb45e5b93b8d13e03ecc1f897a6a758a61e27d84635",
+      "row_count": 37
+    },
+    {
+      "id": "Q03",
+      "gold": "Q03.json",
+      "sha256": "f15a415479c2362b6e1f086ebbf909810cf880a01d66c802d4ea70c65297079e",
+      "row_count": 37
+    },
+    {
+      "id": "Q04",
+      "gold": "Q04.json",
+      "sha256": "6fe02b73b3c57b514fb6fcf1413158a439fe0ecf42e64ca0a0e4251ee9333032",
+      "row_count": 37
+    },
+    {
+      "id": "Q05",
+      "gold": "Q05.json",
+      "sha256": "e0f654f33eae841df2526b09b368f60894d1dc38b88afb4e928edbab59dfbff5",
+      "row_count": 19
+    },
+    {
+      "id": "Q06",
+      "gold": "Q06.json",
+      "sha256": "345c0083c3d43dc8ca5d4a2235595e08d2ebcd6a38124f2dc2d0a9744241f64e",
+      "row_count": 1
+    },
+    {
+      "id": "Q07",
+      "gold": "Q07.json",
+      "sha256": "98e62d1415dbf04ea7258666af9c749722a9ec2ed8169049e2e7e18dcd93bb21",
+      "row_count": 19
+    },
+    {
+      "id": "Q08",
+      "gold": "Q08.json",
+      "sha256": "2ba70a93b86abd2d52df3be8f6957767e7a37aa30aa4cb00305a2d75cdc8140d",
+      "row_count": 28
+    },
+    {
+      "id": "Q09",
+      "gold": "Q09.json",
+      "sha256": "5b4ad6d7270a1a72f3dfb8a5d13dbca38971ce7d5ed17a3463430fc946b4ff41",
+      "row_count": 10
+    },
+    {
+      "id": "Q10",
+      "gold": "Q10.json",
+      "sha256": "6b5a2098a7bc934ff31ab9afef5161a0c05827c3ee6d2e66c9cbed73a6a39467",
+      "row_count": 3
+    }
+  ],
+  "upstream_input_sha256": {
+    "0001.xml": "077a8ef6707adabd20c88c5b3559b94aef004355c3876df5560690cc9be5cdb6",
+    "0002.xml": "df032ed007362d2b2206df2401a051ae269f90966268bbbf854dbde56dae1f8a",
+    "0003.xml": "489c2c086ed45c2463c2832fb3b78614e13e761176554b8a79d6c978ec4945e3",
+    "0004.xml": "454ba2538605b6910cca28dd9ad2f36d8342e06db9502999de186c42fec7c1fc",
+    "0005.xml": "0f1eecb3ef026401c0bb2a755a56a4d8f6a56a1ae7f2c3caa3784ddb528fbad8",
+    "0006.xml": "3f814707be3d8986e91f61e83428d703374a2deddc842f327652268c6391b188",
+    "0007.xml": "d36b7419de23ed7d1e8dd88e0fc9f28840c9a7096466266bfe95fe33efc723d1",
+    "0008.xml": "c6bc1ddfbbe9c687c86edf9e46d15481e99975d45fa9f5fc6d61f6617a61f3db",
+    "0009.xml": "32896d1878dbded23dc3b33697c9b57d8b3c863c52a26a2c9bf89e0e0f8407b7",
+    "0010.xml": "edbd39c2df43a34c8ccd47b5afb109477204d2ea8240f358d9377a140cd78e03"
+  },
+  "privacy_projection": "Only lexical substitutions applied to independently XML-derived v1 gold; no RDF-derived answers."
+}

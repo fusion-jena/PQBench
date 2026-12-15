@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "task_id": "exp3-gtfs_madrid_compact-context",
+  "dataset_id": "gtfs_madrid_compact",
+  "dataset_version": "rc1",
+  "scenario": "target",
+  "ontology_set": "gtfs",
+  "context": {
+    "competency_questions": true,
+    "metadata": true,
+    "publications": true,
+    "ontology_documentation": true
+  },
+  "inputs": {
+    "data": [
+      {
+        "path": "data/agency.csv",
+        "sha256": "40a6d908522c090e6485a6dab692c0227cddc65166314af85919798a9e32a3bd",
+        "size_bytes": 218
+      },
+      {
+        "path": "data/routes.csv",
+        "sha256": "f76e9396c24af6644beab0130fec7c977e33b4da46a49dfb1db2da247407bafd",
+        "size_bytes": 1745
+      },
+      {
+        "path": "data/calendar.csv",
+        "sha256": "bd4e9aa5ea0b7a4c47300ebf47132ff00ae0c36ef3964d003838bae27a87208a",
+        "size_bytes": 298
+      },
+      {
+        "path": "data/calendar_dates.csv",
+        "sha256": "705d64aac559a16299460c9c10c9ed181beed3e397ffb0fa60e134111c3f19ca",
+        "size_bytes": 1361
+      },
+      {
+        "path": "data/feed_info.csv",
+        "sha256": "4ca179bdfcc046bfc0f93e5c53ded310c89667b591884c3dae2e6bfe0bc24dcd",
+        "size_bytes": 169
+      },
+      {
+        "path": "data/trips.csv",
+        "sha256": "fa6cfd6133b0627f19cb21c46240c708422997ee9a578d5953bf80289ae458ef",
+        "size_bytes": 2070
+      },
+      {
+        "path": "data/stop_times.csv",
+        "sha256": "1ae46049700996f190655f4df8133eda225c3b31a21451d5c9e3c6364fb133ec",
+        "size_bytes": 27921
+      },
+      {
+        "path": "data/stops.csv",
+        "sha256": "58f92ef97a8792b12489495172d5583bdd7e19ed0a71240d7b8821cf18a4294e",
+        "size_bytes": 27771
+      },
+      {
+        "path": "data/shapes.csv",
+        "sha256": "36de7ccb7355fa775890be06278f947ec08dc3d6b608cf6192c610cd323b2170",
+        "size_bytes": 5391
+      },
+      {
+        "path": "data/frequencies.csv",
+        "sha256": "877ba325d53e7b44752427ed84eaf449d0b1220af632b7d12ec9ea56d61dc50b",
+        "size_bytes": 6244
+      }
+    ],
+    "competency_questions": {
+      "path": "questions.json",
+      "sha256": "23951685d1888cbba424a5143637fc0869fda15130a089aadd6d7a53b9d9d73f",
+      "size_bytes": 4307
+    },
+    "ontologies": [
+      {
+        "path": "ontologies/ontology_complete.ttl",
+        "sha256": "b875950297ac179f42640ac3f9b8f32e715e0de046147c2abef2cc313a6ca63c",
+        "size_bytes": 57274
+      },
+      {
+        "path": "ontologies/skos_complete.ttl",
+        "sha256": "34a68b2a17624976e11fc767c595d3b10a139b668fea0f26c7ce865b93403dea",
+        "size_bytes": 15792
+      }
+    ],
+    "metadata": [
+      {
+        "path": "metadata/01_publisher.md",
+        "sha256": "248431a274a3560079879b9d749097da000ebde71efa8a737df3941fa291dd6c",
+        "size_bytes": 707
+      },
+      {
+        "path": "metadata/02_source_documentation.md",
+        "sha256": "64ea9fd964d16416e30a7772cbe6b41711f9deb52654de271f8966be4bc1c934",
+        "size_bytes": 44946
+      }
+    ],
+    "publications": [
+      {
+        "path": "publications/03_applied_publication.md",
+        "sha256": "5a88cee461b0cdedc79b4b8e07a61f58826fbe1b3160bc4f9c1236b562cad3ea",
+        "size_bytes": 2991
+      }
+    ],
+    "ontology_documentation": [
+      {
+        "path": "ontology_documentation/04_ontology_documentation.md",
+        "sha256": "56cf19126c88da358c9b5f53a7acf55c727f19a5de9f5e8916f17f408415ac4f",
+        "size_bytes": 17604
+      }
+    ]
+  },
+  "mapping_specification": {
+    "path": "mapping_format.md",
+    "sha256": "098917a256be65310a9b0e136d3d4b229c23bec32e9da3a95ecf839b3d84beeb",
+    "size_bytes": 6934
+  },
+  "mapping_format": "blinkg",
+  "mapping_schema_version": "1.0"
+}

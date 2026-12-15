@@ -1,0 +1,79 @@
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix ppds: <https://example.org/kgc/ppds/evidence/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Native CODICE concept IRIs are benchmark-minted; labels/code/version from publisher lists.
+
+<https://example.org/kgc/ppds/codelist/contract-nature> a skos:ConceptScheme ; dcterms:hasVersion "2.08" ; rdfs:label "CODICE contract-nature 2.08"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/1> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "1" ; skos:prefLabel "Suministros"@es ; skos:prefLabel "Goods"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/2> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "2" ; skos:prefLabel "Servicios"@es ; skos:prefLabel "Services"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/3> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "3" ; skos:prefLabel "Obras"@es ; skos:prefLabel "Works"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/21> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "21" ; skos:prefLabel "Gestión de Servicios Públicos"@es ; skos:prefLabel "Public services management"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/22> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "22" ; skos:prefLabel "Concesión de Servicios"@es ; skos:prefLabel "Services concession"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/31> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "31" ; skos:prefLabel "Concesión de Obras Públicas"@es ; skos:prefLabel "Public works concession"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/32> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "32" ; skos:prefLabel "Concesión de Obras"@es ; skos:prefLabel "Works concession"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/40> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "40" ; skos:prefLabel "Colaboración entre el sector público y sector privado"@es ; skos:prefLabel "Public and private sector collaboration"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/7> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "7" ; skos:prefLabel "Administrativo especial"@es ; skos:prefLabel "Special Administrative"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/8> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "8" ; skos:prefLabel "Privado"@es ; skos:prefLabel "Private"@en .
+<https://example.org/kgc/ppds/codelist/contract-nature/50> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contract-nature> ; skos:notation "50" ; skos:prefLabel "Patrimonial"@es ; skos:prefLabel "Patrimonial"@en .
+
+<https://example.org/kgc/ppds/codelist/procedure-type> a skos:ConceptScheme ; dcterms:hasVersion "2.07" ; rdfs:label "CODICE procedure-type 2.07"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/1> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "1" ; skos:prefLabel "Abierto"@es ; skos:prefLabel "Open"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/2> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "2" ; skos:prefLabel "Restringido"@es ; skos:prefLabel "Restricted"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/3> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "3" ; skos:prefLabel "Negociado sin publicidad"@es ; skos:prefLabel "Negotiated without publicity"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/4> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "4" ; skos:prefLabel "Negociado con publicidad"@es ; skos:prefLabel "Negotiated with publicity"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/5> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "5" ; skos:prefLabel "Diálogo competitivo"@es ; skos:prefLabel "Competitive dialogue"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/6> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "6" ; skos:prefLabel "Contrato menor"@es ; skos:prefLabel "Minor contract"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/7> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "7" ; skos:prefLabel "Derivado de acuerdo marco"@es ; skos:prefLabel "Contract based on a framework agreement"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/100> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "100" ; skos:prefLabel "Normas internas"@es ; skos:prefLabel "Autodefined"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/999> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "999" ; skos:prefLabel "Otros"@es ; skos:prefLabel "Other"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/8> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "8" ; skos:prefLabel "Concurso de proyectos"@es ; skos:prefLabel "Design contest"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/9> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "9" ; skos:prefLabel "Abierto simplificado"@es ; skos:prefLabel "Simplified open"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/10> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "10" ; skos:prefLabel "Asociación para la innovación"@es ; skos:prefLabel "Association for innovation"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/11> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "11" ; skos:prefLabel "Derivado de asociación para la innovación"@es ; skos:prefLabel "Based on association for innovation"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/12> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "12" ; skos:prefLabel "Basado en un sistema dinámico de adquisición"@es ; skos:prefLabel "Based on a dynamic purchasing system"@en .
+<https://example.org/kgc/ppds/codelist/procedure-type/13> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/procedure-type> ; skos:notation "13" ; skos:prefLabel "Licitación con negociación"@es ; skos:prefLabel "Tender with negotiation"@en .
+
+<https://example.org/kgc/ppds/codelist/contracting-system> a skos:ConceptScheme ; dcterms:hasVersion "2.08" ; rdfs:label "CODICE contracting-system 2.08"@en .
+<https://example.org/kgc/ppds/codelist/contracting-system/0> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contracting-system> ; skos:notation "0" ; skos:prefLabel "No aplica"@es .
+<https://example.org/kgc/ppds/codelist/contracting-system/1> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contracting-system> ; skos:notation "1" ; skos:prefLabel "Establecimiento del Acuerdo Marco"@es .
+<https://example.org/kgc/ppds/codelist/contracting-system/2> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contracting-system> ; skos:notation "2" ; skos:prefLabel "Establecimiento del Sistema Dinámico de Adquisición"@es .
+<https://example.org/kgc/ppds/codelist/contracting-system/3> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contracting-system> ; skos:notation "3" ; skos:prefLabel "Contrato basado en un Acuerdo Marco"@es .
+<https://example.org/kgc/ppds/codelist/contracting-system/4> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/contracting-system> ; skos:notation "4" ; skos:prefLabel "Contrato basado en un Sistema Dinámico de Adquisición"@es .
+
+<https://example.org/kgc/ppds/codelist/result> a skos:ConceptScheme ; dcterms:hasVersion "2.02" ; rdfs:label "CODICE result 2.02"@en .
+<https://example.org/kgc/ppds/codelist/result/1> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "1" ; skos:prefLabel "Adjudicado Provisionalmente"@es ; skos:prefLabel "Provisionally Awarded"@en .
+<https://example.org/kgc/ppds/codelist/result/2> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "2" ; skos:prefLabel "Adjudicado Definitivamente"@es ; skos:prefLabel "Finally Awarded"@en .
+<https://example.org/kgc/ppds/codelist/result/3> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "3" ; skos:prefLabel "Desierto"@es ; skos:prefLabel "Void"@en .
+<https://example.org/kgc/ppds/codelist/result/4> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "4" ; skos:prefLabel "Desistimiento"@es ; skos:prefLabel "Abandoned"@en .
+<https://example.org/kgc/ppds/codelist/result/5> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "5" ; skos:prefLabel "Renuncia"@es ; skos:prefLabel "Revoked"@en .
+<https://example.org/kgc/ppds/codelist/result/6> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "6" ; skos:prefLabel "Desierto Provisionalmente"@es ; skos:prefLabel "Provisionally Void"@en .
+<https://example.org/kgc/ppds/codelist/result/7> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "7" ; skos:prefLabel "Desierto Definitivamente"@es ; skos:prefLabel "Finally Void"@en .
+<https://example.org/kgc/ppds/codelist/result/8> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "8" ; skos:prefLabel "Adjudicado"@es ; skos:prefLabel "Awarded"@en .
+<https://example.org/kgc/ppds/codelist/result/9> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "9" ; skos:prefLabel "Formalizado"@es ; skos:prefLabel "Formalized"@en .
+<https://example.org/kgc/ppds/codelist/result/10> a skos:Concept ; skos:inScheme <https://example.org/kgc/ppds/codelist/result> ; skos:notation "10" ; skos:prefLabel "Licitador mejor valorado:Requerimiento de documentacion"@es ; skos:prefLabel "Highest Rated"@en .
+<http://publications.europa.eu/resource/authority/country/ESP> a skos:Concept ; skos:notation "ESP" ; skos:prefLabel "Spain"@en ; skos:prefLabel "España"@es .
+<http://publications.europa.eu/resource/authority/currency/EUR> a skos:Concept ; skos:notation "EUR" ; skos:prefLabel "Euro"@en ; skos:prefLabel "Euro"@es .
+<http://data.europa.eu/cpv/cpv/34113000> a skos:Concept ; skos:notation "34113000" ; skos:prefLabel "4-wheel-drive vehicles"@en ; skos:prefLabel "Vehículos con tracción a las cuatro ruedas"@es .
+<http://data.europa.eu/cpv/cpv/34113200> a skos:Concept ; skos:notation "34113200" ; skos:prefLabel "All-terrain vehicles"@en ; skos:prefLabel "Vehículos todoterreno"@es .
+<http://data.europa.eu/cpv/cpv/34136000> a skos:Concept ; skos:notation "34136000" ; skos:prefLabel "Vans"@en ; skos:prefLabel "Camionetas"@es .
+<http://data.europa.eu/cpv/cpv/42933300> a skos:Concept ; skos:notation "42933300" ; skos:prefLabel "Automatic goods-vending machines"@en ; skos:prefLabel "Máquinas automáticas distribuidoras de productos"@es .
+<http://data.europa.eu/cpv/cpv/44163200> a skos:Concept ; skos:notation "44163200" ; skos:prefLabel "Pipe fittings"@en ; skos:prefLabel "Accesorios para tubería"@es .
+<http://data.europa.eu/cpv/cpv/44163230> a skos:Concept ; skos:notation "44163230" ; skos:prefLabel "Pipe connectors"@en ; skos:prefLabel "Racores para tuberías"@es .
+<http://data.europa.eu/cpv/cpv/45000000> a skos:Concept ; skos:notation "45000000" ; skos:prefLabel "Construction work"@en ; skos:prefLabel "Trabajos de construcción"@es .
+<http://data.europa.eu/cpv/cpv/63730000> a skos:Concept ; skos:notation "63730000" ; skos:prefLabel "Support services for air transport"@en ; skos:prefLabel "Servicios complementarios para el transporte aéreo"@es .
+<http://data.europa.eu/cpv/cpv/71000000> a skos:Concept ; skos:notation "71000000" ; skos:prefLabel "Architectural, construction, engineering and inspection services"@en ; skos:prefLabel "Servicios de arquitectura, construcción, ingeniería e inspección"@es .
+<http://data.europa.eu/cpv/cpv/80110000> a skos:Concept ; skos:notation "80110000" ; skos:prefLabel "Pre-school education services"@en ; skos:prefLabel "Servicios de enseñanza preescolar"@es .
+<http://data.europa.eu/cpv/cpv/85140000> a skos:Concept ; skos:notation "85140000" ; skos:prefLabel "Miscellaneous health services"@en ; skos:prefLabel "Servicios varios de salud"@es .
+<http://data.europa.eu/cpv/cpv/92312000> a skos:Concept ; skos:notation "92312000" ; skos:prefLabel "Artistic services"@en ; skos:prefLabel "Servicios artísticos"@es .
+<http://data.europa.eu/cpv/cpv/98321000> a skos:Concept ; skos:notation "98321000" ; skos:prefLabel "Hairdressing services"@en ; skos:prefLabel "Servicios de peluquería"@es .
+<http://data.europa.eu/cpv/cpv/03200000> a skos:Concept ; skos:notation "03200000" ; skos:prefLabel "Cereals, potatoes, vegetables, fruits and nuts"@en ; skos:prefLabel "Cereales, patatas, hortalizas, frutas y frutos de cáscara"@es .

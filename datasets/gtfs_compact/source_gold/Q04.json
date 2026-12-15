@@ -1,0 +1,125 @@
+{
+  "id": "Q04",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "Return every transit agency and each of its routes. Include agencies without routes, with the route field missing for those agencies.",
+  "parameters": {},
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "agency",
+      "route"
+    ],
+    "distinct": true,
+    "optional": [
+      "route"
+    ]
+  },
+  "row_count": 13,
+  "rows": [
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__10___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__11___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__12___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__1___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__2___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__3___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__4___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__5___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__6___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__7___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__8___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__9___"
+      ]
+    ],
+    [
+      [
+        "CRTM"
+      ],
+      [
+        "4__R___"
+      ]
+    ]
+  ]
+}

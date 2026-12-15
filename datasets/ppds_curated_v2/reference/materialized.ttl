@@ -1,0 +1,2304 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://data.europa.eu/a4g/ontology#> .
+@prefix ns2: <https://example.org/kgc/ppds/evidence/> .
+@prefix ns3: <http://www.w3.org/ns/adms#> .
+@prefix ns4: <http://www.w3.org/ns/locn#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/kgc/ppds/resource/decision/4111755-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/4111755-1> ;
+    ns1:hasAwardDecisionDate "2020-11-12T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/4111755-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/4111755-2> ;
+    ns1:hasAwardDecisionDate "2020-11-12T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/4111755-3> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/4111755-3> ;
+    ns1:hasAwardDecisionDate "2020-11-12T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/4111755-4> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/4111755-4> ;
+    ns1:hasAwardDecisionDate "2020-11-12T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/4346005-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/4346005-1> ;
+    ns1:hasAwardDecisionDate "2020-12-01T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5571072-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-1> ;
+    ns1:hasAwardDecisionDate "2020-12-21T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5571072-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-2> ;
+    ns1:hasAwardDecisionDate "2020-12-21T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5571072-3> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-3> ;
+    ns1:hasAwardDecisionDate "2020-12-21T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5571072-4> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-4> ;
+    ns1:hasAwardDecisionDate "2020-12-21T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5571072-5> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-5> ;
+    ns1:hasAwardDecisionDate "2020-12-21T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5598386-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5598386-1> ;
+    ns1:hasAwardDecisionDate "2020-11-13T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5598386-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5598386-2> ;
+    ns1:hasAwardDecisionDate "2020-11-13T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5598386-3> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5598386-3> ;
+    ns1:hasAwardDecisionDate "2020-11-13T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5598386-4> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5598386-4> ;
+    ns1:hasAwardDecisionDate "2020-11-13T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5603437-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5603437-1> ;
+    ns1:hasAwardDecisionDate "2020-12-03T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5603437-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5603437-2> ;
+    ns1:hasAwardDecisionDate "2020-12-03T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5603437-3> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5603437-3> ;
+    ns1:hasAwardDecisionDate "2020-12-03T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/5603437-4> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/5603437-4> ;
+    ns1:hasAwardDecisionDate "2020-12-03T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6402932-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-1> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6402932-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-2> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6402932-3> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-3> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6402932-4> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-4> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6402932-5> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-5> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6402932-6> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-6> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6408676-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-1> ;
+    ns1:hasAwardDecisionDate "2020-12-01T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6408676-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-2> ;
+    ns1:hasAwardDecisionDate "2020-12-01T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6408676-3> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-3> ;
+    ns1:hasAwardDecisionDate "2020-12-01T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6408676-4> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-4> ;
+    ns1:hasAwardDecisionDate "2020-12-01T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6408676-5> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-5> ;
+    ns1:hasAwardDecisionDate "2020-12-01T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6444663-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6444663-1> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6444663-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6444663-2> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6565138-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6565138-1> ;
+    ns1:hasAwardDecisionDate "2020-12-28T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6565138-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6565138-2> ;
+    ns1:hasAwardDecisionDate "2020-12-28T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6565138-3> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6565138-3> ;
+    ns1:hasAwardDecisionDate "2020-12-28T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6565138-4> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6565138-4> ;
+    ns1:hasAwardDecisionDate "2020-12-28T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6833309-1> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6833309-1> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/decision/6833309-2> a ns1:AwardDecision ;
+    ns1:comprisesAwardOutcome <https://example.org/kgc/ppds/resource/award/6833309-2> ;
+    ns1:hasAwardDecisionDate "2020-11-19T00:00:00"^^xsd:dateTime .
+
+<https://example.org/kgc/ppds/resource/procedure/4111755> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/4111755> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/2> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/4111755-11>,
+        <https://example.org/kgc/ppds/resource/lot/4111755-12>,
+        <https://example.org/kgc/ppds/resource/lot/4111755-21>,
+        <https://example.org/kgc/ppds/resource/lot/4111755-22> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/4111755> ;
+    dcterms:identifier "4111755" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/4111755> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/0> .
+
+<https://example.org/kgc/ppds/resource/procedure/4346005> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/4346005> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/4> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/4346005-1> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/4346005> ;
+    dcterms:identifier "4346005" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/4346005> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/0> .
+
+<https://example.org/kgc/ppds/resource/procedure/5571072> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/5571072> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/100> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/5571072-1>,
+        <https://example.org/kgc/ppds/resource/lot/5571072-2>,
+        <https://example.org/kgc/ppds/resource/lot/5571072-3>,
+        <https://example.org/kgc/ppds/resource/lot/5571072-4>,
+        <https://example.org/kgc/ppds/resource/lot/5571072-5> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/5571072> ;
+    dcterms:identifier "5571072" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/5571072> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/3> .
+
+<https://example.org/kgc/ppds/resource/procedure/5598386> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/5598386> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/1> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/5598386-1>,
+        <https://example.org/kgc/ppds/resource/lot/5598386-2>,
+        <https://example.org/kgc/ppds/resource/lot/5598386-3>,
+        <https://example.org/kgc/ppds/resource/lot/5598386-4> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/5598386> ;
+    ns1:specifiesProcurementCriterion <https://example.org/kgc/ppds/resource/criterion/5598386-1>,
+        <https://example.org/kgc/ppds/resource/criterion/5598386-2>,
+        <https://example.org/kgc/ppds/resource/criterion/5598386-3>,
+        <https://example.org/kgc/ppds/resource/criterion/5598386-4>,
+        <https://example.org/kgc/ppds/resource/criterion/5598386-5>,
+        <https://example.org/kgc/ppds/resource/criterion/5598386-6>,
+        <https://example.org/kgc/ppds/resource/criterion/5598386-7> ;
+    dcterms:identifier "5598386" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/5598386> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/1> .
+
+<https://example.org/kgc/ppds/resource/procedure/5603437> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/5603437> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/1> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/5603437-1>,
+        <https://example.org/kgc/ppds/resource/lot/5603437-2>,
+        <https://example.org/kgc/ppds/resource/lot/5603437-3>,
+        <https://example.org/kgc/ppds/resource/lot/5603437-4> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/5603437> ;
+    ns1:specifiesProcurementCriterion <https://example.org/kgc/ppds/resource/criterion/5603437-1>,
+        <https://example.org/kgc/ppds/resource/criterion/5603437-2>,
+        <https://example.org/kgc/ppds/resource/criterion/5603437-3>,
+        <https://example.org/kgc/ppds/resource/criterion/5603437-4>,
+        <https://example.org/kgc/ppds/resource/criterion/5603437-5> ;
+    dcterms:identifier "5603437" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/5603437> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/0> .
+
+<https://example.org/kgc/ppds/resource/procedure/6402932> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/6402932> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/1> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/6402932-1>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-2>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-3>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-4>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-5>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-6> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/6402932> ;
+    dcterms:identifier "6402932" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/6402932> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/0> .
+
+<https://example.org/kgc/ppds/resource/procedure/6408676> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/6408676> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/9> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/6408676-1>,
+        <https://example.org/kgc/ppds/resource/lot/6408676-2>,
+        <https://example.org/kgc/ppds/resource/lot/6408676-3>,
+        <https://example.org/kgc/ppds/resource/lot/6408676-4>,
+        <https://example.org/kgc/ppds/resource/lot/6408676-5> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/6408676> ;
+    ns1:specifiesProcurementCriterion <https://example.org/kgc/ppds/resource/criterion/6408676-1> ;
+    dcterms:identifier "6408676" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/6408676> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/4> .
+
+<https://example.org/kgc/ppds/resource/procedure/6444663> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/6444663> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/1> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/6444663-1>,
+        <https://example.org/kgc/ppds/resource/lot/6444663-2> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/6444663> ;
+    ns1:specifiesProcurementCriterion <https://example.org/kgc/ppds/resource/criterion/6444663-1> ;
+    dcterms:identifier "6444663" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/6444663> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/0> .
+
+<https://example.org/kgc/ppds/resource/procedure/6565138> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/6565138> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/9> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/6565138-1>,
+        <https://example.org/kgc/ppds/resource/lot/6565138-2>,
+        <https://example.org/kgc/ppds/resource/lot/6565138-3>,
+        <https://example.org/kgc/ppds/resource/lot/6565138-4> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/6565138> ;
+    ns1:specifiesProcurementCriterion <https://example.org/kgc/ppds/resource/criterion/6565138-1>,
+        <https://example.org/kgc/ppds/resource/criterion/6565138-2>,
+        <https://example.org/kgc/ppds/resource/criterion/6565138-3> ;
+    dcterms:identifier "6565138" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/6565138> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/0> .
+
+<https://example.org/kgc/ppds/resource/procedure/6833309> a ns1:Procedure ;
+    ns1:foreseesTerm <https://example.org/kgc/ppds/resource/contract-term/6833309> ;
+    ns1:hasProcedureType <https://example.org/kgc/ppds/codelist/procedure-type/3> ;
+    ns1:hasProcurementScopeDividedIntoLot <https://example.org/kgc/ppds/resource/lot/6833309-1>,
+        <https://example.org/kgc/ppds/resource/lot/6833309-2> ;
+    ns1:involvesBuyer <https://example.org/kgc/ppds/resource/buyer-role/6833309> ;
+    dcterms:identifier "6833309" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/procedure-identifier/6833309> ;
+    ns2:reportedContractingSystem <https://example.org/kgc/ppds/codelist/contracting-system/0> .
+
+<https://example.org/kgc/ppds/resource/statistics/4111755-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 6 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/4111755-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/4111755-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 6 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/4111755-2> .
+
+<https://example.org/kgc/ppds/resource/statistics/4111755-3> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 6 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/4111755-3> .
+
+<https://example.org/kgc/ppds/resource/statistics/4111755-4> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 6 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/4111755-4> .
+
+<https://example.org/kgc/ppds/resource/statistics/4346005-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 3 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/4346005-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/5571072-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 4 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/5571072-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 3 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-2> .
+
+<https://example.org/kgc/ppds/resource/statistics/5571072-3> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 3 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-3> .
+
+<https://example.org/kgc/ppds/resource/statistics/5571072-4> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 3 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-4> .
+
+<https://example.org/kgc/ppds/resource/statistics/5571072-5> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 3 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5571072-5> .
+
+<https://example.org/kgc/ppds/resource/statistics/5598386-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 5 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5598386-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/5598386-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 5 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5598386-2> .
+
+<https://example.org/kgc/ppds/resource/statistics/5598386-3> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 5 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5598386-3> .
+
+<https://example.org/kgc/ppds/resource/statistics/5598386-4> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 5 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5598386-4> .
+
+<https://example.org/kgc/ppds/resource/statistics/5603437-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 3 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5603437-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/5603437-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 2 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5603437-2> .
+
+<https://example.org/kgc/ppds/resource/statistics/5603437-3> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 1 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5603437-3> .
+
+<https://example.org/kgc/ppds/resource/statistics/5603437-4> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 2 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/5603437-4> .
+
+<https://example.org/kgc/ppds/resource/statistics/6402932-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 2 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/6402932-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 2 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-2> .
+
+<https://example.org/kgc/ppds/resource/statistics/6402932-3> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 4 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-3> .
+
+<https://example.org/kgc/ppds/resource/statistics/6402932-4> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 4 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-4> .
+
+<https://example.org/kgc/ppds/resource/statistics/6402932-5> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 3 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-5> .
+
+<https://example.org/kgc/ppds/resource/statistics/6402932-6> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 2 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6402932-6> .
+
+<https://example.org/kgc/ppds/resource/statistics/6408676-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 19 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/6408676-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 19 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-2> .
+
+<https://example.org/kgc/ppds/resource/statistics/6408676-3> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 19 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-3> .
+
+<https://example.org/kgc/ppds/resource/statistics/6408676-4> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 19 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-4> .
+
+<https://example.org/kgc/ppds/resource/statistics/6408676-5> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 19 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6408676-5> .
+
+<https://example.org/kgc/ppds/resource/statistics/6444663-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 1 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6444663-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/6444663-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 1 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6444663-2> .
+
+<https://example.org/kgc/ppds/resource/statistics/6565138-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 1 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6565138-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/6565138-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 1 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6565138-2> .
+
+<https://example.org/kgc/ppds/resource/statistics/6565138-3> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 2 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6565138-3> .
+
+<https://example.org/kgc/ppds/resource/statistics/6565138-4> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 2 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6565138-4> .
+
+<https://example.org/kgc/ppds/resource/statistics/6833309-1> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 1 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6833309-1> .
+
+<https://example.org/kgc/ppds/resource/statistics/6833309-2> a ns1:SubmissionStatisticalInformation ;
+    ns1:hasReceivedTenders 1 ;
+    ns1:summarisesInformationForAwardOutcome <https://example.org/kgc/ppds/resource/award/6833309-2> .
+
+<https://example.org/kgc/ppds/resource/address/4111755> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/4346005> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/5571072> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/5598386> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/5603437> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/6402932> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/6408676> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/6444663> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/6565138> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/address/6833309> a ns4:Address ;
+    ns1:hasCountryCode <http://publications.europa.eu/resource/authority/country/ESP> .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/4111755-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-001" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/4111755-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-002" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/4346005-1> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-003" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/5571072-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-004" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/5571072-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-005" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/5598386-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-006" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/5598386-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-007" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/5603437-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-008" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/5603437-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-009" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6402932-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-010" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6402932-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-011" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6408676-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-012" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6408676-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-013" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6444663-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-014" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6444663-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-015" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6565138-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-016" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6565138-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-017" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6833309-1> a ns3:Identifier ;
+    ns1:hasScheme "DIR3" ;
+    skos:notation "DUMMY-BUYER-ID-018" .
+
+<https://example.org/kgc/ppds/resource/buyer-identifier/6833309-2> a ns3:Identifier ;
+    ns1:hasScheme "NIF" ;
+    skos:notation "DUMMY-BUYER-ID-019" .
+
+<https://example.org/kgc/ppds/resource/buyer-role/4111755> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/4111755> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/4346005> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/4346005> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/5571072> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/5571072> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/5598386> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/5598386> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/5603437> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/5603437> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/6402932> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/6402932> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/6408676> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/6408676> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/6444663> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/6444663> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/6565138> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/6565138> .
+
+<https://example.org/kgc/ppds/resource/buyer-role/6833309> a ns1:Buyer ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/buyer/6833309> .
+
+<https://example.org/kgc/ppds/resource/buyer/4111755> a org:Organization ;
+    dcterms:identifier "4111755" ;
+    skos:prefLabel "Alcaldia del Ayuntamiento de San Javier" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/4111755-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/4111755-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/4111755> .
+
+<https://example.org/kgc/ppds/resource/buyer/4346005> a org:Organization ;
+    dcterms:identifier "4346005" ;
+    skos:prefLabel "Aena. Consejo de Administración" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/4346005-1> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/4346005> .
+
+<https://example.org/kgc/ppds/resource/buyer/5571072> a org:Organization ;
+    dcterms:identifier "5571072" ;
+    skos:prefLabel "Comité Central de Compras de Navantia S.A., S.M.E." ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/5571072-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/5571072-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/5571072> .
+
+<https://example.org/kgc/ppds/resource/buyer/5598386> a org:Organization ;
+    dcterms:identifier "5598386" ;
+    skos:prefLabel "Área de Gobierno de Obras y Equipamientos" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/5598386-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/5598386-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/5598386> .
+
+<https://example.org/kgc/ppds/resource/buyer/5603437> a org:Organization ;
+    dcterms:identifier "5603437" ;
+    skos:prefLabel "Gerencia de la Universidad de Castilla-La Mancha" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/5603437-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/5603437-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/5603437> .
+
+<https://example.org/kgc/ppds/resource/buyer/6402932> a org:Organization ;
+    dcterms:identifier "6402932" ;
+    skos:prefLabel "Alcaldía del Ayuntamiento de Bustillo del Páramo" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/6402932-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/6402932-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/6402932> .
+
+<https://example.org/kgc/ppds/resource/buyer/6408676> a org:Organization ;
+    dcterms:identifier "6408676" ;
+    skos:prefLabel "Junta de Gobierno del Ayuntamiento de Lebrija" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/6408676-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/6408676-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/6408676> .
+
+<https://example.org/kgc/ppds/resource/buyer/6444663> a org:Organization ;
+    dcterms:identifier "6444663" ;
+    skos:prefLabel "Alcaldía del Ayuntamiento de Valdepeñas" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/6444663-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/6444663-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/6444663> .
+
+<https://example.org/kgc/ppds/resource/buyer/6565138> a org:Organization ;
+    dcterms:identifier "6565138" ;
+    skos:prefLabel "Presidencia de Diputación Provincial de Albacete" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/6565138-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/6565138-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/6565138> .
+
+<https://example.org/kgc/ppds/resource/buyer/6833309> a org:Organization ;
+    dcterms:identifier "6833309" ;
+    skos:prefLabel "Vicepresidencia del Consejo de Administración de la Entidad Pública Empresarial Instituto de la Cultura y de las Artes de Sevilla (ICAS)" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/buyer-identifier/6833309-1>,
+        <https://example.org/kgc/ppds/resource/buyer-identifier/6833309-2> ;
+    ns4:address <https://example.org/kgc/ppds/resource/address/6833309> .
+
+<https://example.org/kgc/ppds/resource/contract-term/4111755> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/22> .
+
+<https://example.org/kgc/ppds/resource/contract-term/4346005> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/2> .
+
+<https://example.org/kgc/ppds/resource/contract-term/5571072> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/1> .
+
+<https://example.org/kgc/ppds/resource/contract-term/5598386> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/2> .
+
+<https://example.org/kgc/ppds/resource/contract-term/5603437> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/21> .
+
+<https://example.org/kgc/ppds/resource/contract-term/6402932> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/50> .
+
+<https://example.org/kgc/ppds/resource/contract-term/6408676> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/3> .
+
+<https://example.org/kgc/ppds/resource/contract-term/6444663> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/7> .
+
+<https://example.org/kgc/ppds/resource/contract-term/6565138> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/1> .
+
+<https://example.org/kgc/ppds/resource/contract-term/6833309> a ns1:ContractTerm ;
+    ns1:hasContractNatureType <https://example.org/kgc/ppds/codelist/contract-nature/8> .
+
+<https://example.org/kgc/ppds/resource/contract/4111755/701%2F2020> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/4111755-11> ;
+    dcterms:identifier "701/2020" .
+
+<https://example.org/kgc/ppds/resource/contract/4111755/702%2F2020> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/4111755-12> ;
+    dcterms:identifier "702/2020" .
+
+<https://example.org/kgc/ppds/resource/contract/4111755/704> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/4111755-21> ;
+    dcterms:identifier "704" .
+
+<https://example.org/kgc/ppds/resource/contract/4111755/705> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/4111755-22> ;
+    dcterms:identifier "705" .
+
+<https://example.org/kgc/ppds/resource/contract/4346005/DEA-544%2F2019> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/4346005-1> ;
+    dcterms:identifier "DEA-544/2019" .
+
+<https://example.org/kgc/ppds/resource/contract/5571072/AF40000213> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5571072-1> ;
+    dcterms:identifier "AF40000213" .
+
+<https://example.org/kgc/ppds/resource/contract/5571072/AF40000215> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5571072-2> ;
+    dcterms:identifier "AF40000215" .
+
+<https://example.org/kgc/ppds/resource/contract/5598386/300.2020.00209%20Lote%201> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5598386-1> ;
+    dcterms:identifier "300.2020.00209 Lote 1" .
+
+<https://example.org/kgc/ppds/resource/contract/5598386/300.2020.00209%20Lote%202> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5598386-2> ;
+    dcterms:identifier "300.2020.00209 Lote 2" .
+
+<https://example.org/kgc/ppds/resource/contract/5598386/300.2020.00209%20Lote%203> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5598386-3> ;
+    dcterms:identifier "300.2020.00209 Lote 3" .
+
+<https://example.org/kgc/ppds/resource/contract/5598386/300.2020.00209%20Lote%204> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5598386-4> ;
+    dcterms:identifier "300.2020.00209 Lote 4" .
+
+<https://example.org/kgc/ppds/resource/contract/5603437/SP13820000219> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5603437-3> ;
+    dcterms:identifier "SP13820000219" .
+
+<https://example.org/kgc/ppds/resource/contract/5603437/SP13820000219%20%28Lote%201%29> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5603437-1> ;
+    dcterms:identifier "SP13820000219 (Lote 1)" .
+
+<https://example.org/kgc/ppds/resource/contract/5603437/SP13820000219%20%28Lote%202%29> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5603437-2> ;
+    dcterms:identifier "SP13820000219 (Lote 2)" .
+
+<https://example.org/kgc/ppds/resource/contract/5603437/SP13820000219%20%28Lote%204%29> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5603437-4> ;
+    dcterms:identifier "SP13820000219 (Lote 4)" .
+
+<https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.1> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6408676-1> ;
+    dcterms:identifier "158/2020.1" .
+
+<https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.2> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6408676-2> ;
+    dcterms:identifier "158/2020.2" .
+
+<https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.3> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6408676-3> ;
+    dcterms:identifier "158/2020.3" .
+
+<https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.4> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6408676-4> ;
+    dcterms:identifier "158/2020.4" .
+
+<https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.5> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6408676-5> ;
+    dcterms:identifier "158/2020.5" .
+
+<https://example.org/kgc/ppds/resource/contract/6444663/2020CON00276%2F1> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6444663-1> ;
+    dcterms:identifier "2020CON00276/1" .
+
+<https://example.org/kgc/ppds/resource/contract/6444663/2020CON00276%2F2> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6444663-2> ;
+    dcterms:identifier "2020CON00276/2" .
+
+<https://example.org/kgc/ppds/resource/contract/6833309/449%2FL1> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6833309-1> ;
+    dcterms:identifier "449/L1" .
+
+<https://example.org/kgc/ppds/resource/contract/6833309/449%2Fl2> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6833309-2> ;
+    dcterms:identifier "449/l2" .
+
+<https://example.org/kgc/ppds/resource/criterion/5598386-1> a ns1:AwardCriterion ;
+    dcterms:description "Memoria descriptiva del procedimiento a seguir en relación con la localización de servicios afectados (metro, infraestructuras, gas, teléfono, etc)" ;
+    ns2:reportedNumericWeight 10.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5598386-2> a ns1:AwardCriterion ;
+    dcterms:description "Oferta económica" ;
+    ns2:reportedNumericWeight 49.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5598386-3> a ns1:AwardCriterion ;
+    dcterms:description "Memoria descriptiva del procedimiento a seguir en relación con la aparición de imprevistos en el inicio de la ejecución de las obras" ;
+    ns2:reportedNumericWeight 5.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5598386-4> a ns1:AwardCriterion ;
+    dcterms:description "Compromiso de destinar a la ejecución del acuerdo marco 1 Ingeniero Industrial con más de 5 años de experiencia en trabajos similares al objeto del acuerdo marco" ;
+    ns2:reportedNumericWeight 8.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5598386-5> a ns1:AwardCriterion ;
+    dcterms:description "Compromiso de destinar a la ejecución del acuerdo marco 1 Arqueólogo con más de 5 años de experiencia en trabajos similares al objeto del acuerdo marco" ;
+    ns2:reportedNumericWeight 9.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5598386-6> a ns1:AwardCriterion ;
+    dcterms:description "Memoria descriptiva en relación con  edificios o vallados en la misma parcela o colindantes afectados durante el movimiento de tierras del proyecto." ;
+    ns2:reportedNumericWeight 10.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5598386-7> a ns1:AwardCriterion ;
+    dcterms:description "Compromiso de destinar a la ejecución del acuerdo marco 1 Paleontólogo con más de 5 años de experiencia en trabajos similares al objeto del acuerdo marco" ;
+    ns2:reportedNumericWeight 9.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5603437-1> a ns1:AwardCriterion ;
+    dcterms:description "Precio Productos/Servicios" ;
+    ns2:reportedNumericWeight 30.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5603437-2> a ns1:AwardCriterion ;
+    dcterms:description "Mejoras" ;
+    ns2:reportedNumericWeight 15.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5603437-3> a ns1:AwardCriterion ;
+    dcterms:description "Descripcion productos a suministrar" ;
+    ns2:reportedNumericWeight 10.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5603437-4> a ns1:AwardCriterion ;
+    dcterms:description "Canon" ;
+    ns2:reportedNumericWeight 30.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/5603437-5> a ns1:AwardCriterion ;
+    dcterms:description "Gestión y Ejecución del Servicio" ;
+    ns2:reportedNumericWeight 15.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/6408676-1> a ns1:AwardCriterion ;
+    dcterms:description "Aspecto Económico (precio) [1]" ;
+    ns2:reportedNumericWeight 100.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/6444663-1> a ns1:AwardCriterion ;
+    dcterms:description "Mejora del canon al alza" ;
+    ns2:reportedNumericWeight 0.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/6565138-1> a ns1:AwardCriterion ;
+    dcterms:description "Precio mas bajo" ;
+    ns2:reportedNumericWeight 60.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/6565138-2> a ns1:AwardCriterion ;
+    dcterms:description "Mejora antiguedad de los vehiculos" ;
+    ns2:reportedNumericWeight 20.0 .
+
+<https://example.org/kgc/ppds/resource/criterion/6565138-3> a ns1:AwardCriterion ;
+    dcterms:description "Mejora del kilometraje máximo de los vehículos" ;
+    ns2:reportedNumericWeight 20.0 .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/4111755-11> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "11" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/4111755-12> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "12" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/4111755-21> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "21" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/4111755-22> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "22" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/4346005-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5571072-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5571072-2> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "2" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5571072-3> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "3" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5571072-4> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "4" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5571072-5> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "5" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5598386-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5598386-2> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "2" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5598386-3> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "3" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5598386-4> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "4" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5603437-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5603437-2> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "2" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5603437-3> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "3" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/5603437-4> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "4" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6402932-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6402932-2> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "2" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6402932-3> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "3" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6402932-4> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "4" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6402932-5> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "5" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6402932-6> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "6" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6408676-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6408676-2> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "2" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6408676-3> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "3" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6408676-4> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "4" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6408676-5> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "5" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6444663-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6444663-2> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "2" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6565138-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6565138-2> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "2" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6565138-3> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "3" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6565138-4> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "4" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6833309-1> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "1" .
+
+<https://example.org/kgc/ppds/resource/lot-identifier/6833309-2> a ns3:Identifier ;
+    ns1:hasScheme "ID_LOTE" ;
+    skos:notation "2" .
+
+<https://example.org/kgc/ppds/resource/payable/4111755-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 161937.69 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/4111755-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 65300.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/4111755-3> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 94900.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/4111755-4> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 113000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/4346005-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 14881314.47 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5571072-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 205592.67 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5571072-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 6995.01 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5571072-3> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 18461.27 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5571072-4> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 14401.71 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5571072-5> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 72979.59 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5598386-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 32.88 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5598386-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 284000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5598386-3> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 284000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5598386-4> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 284000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5603437-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 66066.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5603437-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 57717.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5603437-3> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 18275.84 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/5603437-4> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 48400.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6402932-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 702.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6402932-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 142.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6402932-3> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 373.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6402932-4> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 856.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6402932-5> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 489.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6402932-6> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 231.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6408676-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 4876.3 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6408676-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 17177.16 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6408676-3> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 29069.04 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6408676-4> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 21009.44 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6408676-5> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 12235.28 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6444663-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 85.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6444663-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 58.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6565138-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 7390.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6565138-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 13990.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6565138-3> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 15125.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6565138-4> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 16990.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6833309-1> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 15500.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/payable/6833309-2> a ns2:ReportedPayableValue ;
+    ns1:hasAmountValue 15500.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/4111755> a ns3:Identifier ;
+    skos:notation "30/19" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/4346005> a ns3:Identifier ;
+    skos:notation "DEA-544/2019" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/5571072> a ns3:Identifier ;
+    skos:notation "5000008427" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/5598386> a ns3:Identifier ;
+    skos:notation "300/2020/00209" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/5603437> a ns3:Identifier ;
+    skos:notation "SP13820000219" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/6402932> a ns3:Identifier ;
+    skos:notation "Conpat1/2020" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/6408676> a ns3:Identifier ;
+    skos:notation "DUMMY-BUYER-ID-013-2020/000158-PAA" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/6444663> a ns3:Identifier ;
+    skos:notation "2020CON00276" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/6565138> a ns3:Identifier ;
+    skos:notation "561770M" .
+
+<https://example.org/kgc/ppds/resource/procedure-identifier/6833309> a ns3:Identifier ;
+    skos:notation "449/20" .
+
+<https://example.org/kgc/ppds/resource/purpose/4111755-11> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/80110000> .
+
+<https://example.org/kgc/ppds/resource/purpose/4111755-12> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/80110000> .
+
+<https://example.org/kgc/ppds/resource/purpose/4111755-21> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/80110000> .
+
+<https://example.org/kgc/ppds/resource/purpose/4111755-22> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/80110000> .
+
+<https://example.org/kgc/ppds/resource/purpose/4346005-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/63730000> .
+
+<https://example.org/kgc/ppds/resource/purpose/5571072-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/44163200>,
+        <http://data.europa.eu/cpv/cpv/44163230> .
+
+<https://example.org/kgc/ppds/resource/purpose/5571072-2> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/44163200>,
+        <http://data.europa.eu/cpv/cpv/44163230> .
+
+<https://example.org/kgc/ppds/resource/purpose/5571072-3> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/44163200>,
+        <http://data.europa.eu/cpv/cpv/44163230> .
+
+<https://example.org/kgc/ppds/resource/purpose/5571072-4> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/44163200>,
+        <http://data.europa.eu/cpv/cpv/44163230> .
+
+<https://example.org/kgc/ppds/resource/purpose/5571072-5> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/44163200>,
+        <http://data.europa.eu/cpv/cpv/44163230> .
+
+<https://example.org/kgc/ppds/resource/purpose/5598386-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/71000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/5598386-2> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/71000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/5598386-3> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/71000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/5598386-4> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/71000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/5603437-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/42933300> .
+
+<https://example.org/kgc/ppds/resource/purpose/5603437-2> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/42933300> .
+
+<https://example.org/kgc/ppds/resource/purpose/5603437-3> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/42933300> .
+
+<https://example.org/kgc/ppds/resource/purpose/5603437-4> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/42933300> .
+
+<https://example.org/kgc/ppds/resource/purpose/6402932-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/03200000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6402932-2> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/03200000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6402932-3> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/03200000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6402932-4> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/03200000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6402932-5> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/03200000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6402932-6> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/03200000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6408676-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/45000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6408676-2> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/45000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6408676-3> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/45000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6408676-4> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/45000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6408676-5> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/45000000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6444663-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/98321000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6444663-2> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/85140000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6565138-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/34136000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6565138-2> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/34136000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6565138-3> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/34136000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6565138-4> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/34113000>,
+        <http://data.europa.eu/cpv/cpv/34113200> .
+
+<https://example.org/kgc/ppds/resource/purpose/6833309-1> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/92312000> .
+
+<https://example.org/kgc/ppds/resource/purpose/6833309-2> a ns1:Purpose ;
+    ns2:reportedCPVClassification <http://data.europa.eu/cpv/cpv/92312000> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/4111755-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 161937.69 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/4111755-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 65300.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/4111755-3> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 94900.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/4111755-4> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 113000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/4346005-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 12298607.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5571072-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 169911.3 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5571072-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 5781.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5571072-3> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 15257.25 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5571072-4> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 11902.24 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5571072-5> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 60313.71 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5598386-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 32.88 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5598386-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 284000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5598386-3> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 284000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5598386-4> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 284000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5603437-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 54600.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5603437-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 47700.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5603437-3> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 15104.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/5603437-4> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 40000.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6402932-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 702.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6402932-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 142.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6402932-3> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 373.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6402932-4> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 856.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6402932-5> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 489.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6402932-6> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 231.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6408676-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 4030.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6408676-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 14196.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6408676-3> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 24024.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6408676-4> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 17363.17 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6408676-5> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 10111.8 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6444663-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 85.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6444663-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 58.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6565138-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 6107.44 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6565138-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 11561.98 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6565138-3> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 12500.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6565138-4> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 14041.32 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6833309-1> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 15500.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tax-exclusive/6833309-2> a ns2:ReportedTaxExclusiveValue ;
+    ns1:hasAmountValue 15500.0 ;
+    ns1:hasCurrency <http://publications.europa.eu/resource/authority/currency/EUR> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/4111755-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/4111755-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/4111755-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/4111755-2> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/4111755-3> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/4111755-3> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/4111755-4> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/4111755-4> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/4346005-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/4346005-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5571072-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5571072-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5571072-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5571072-2> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5571072-3> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5571072-3> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5571072-4> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5571072-4> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5571072-5> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5571072-5> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5598386-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5598386-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5598386-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5598386-2> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5598386-3> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5598386-3> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5598386-4> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5598386-4> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5603437-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5603437-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5603437-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5603437-2> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5603437-3> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5603437-3> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/5603437-4> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/5603437-4> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6402932-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6402932-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6402932-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6402932-2> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6402932-3> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6402932-3> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6402932-4> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6402932-4> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6402932-5> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6402932-5> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6402932-6> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6402932-6> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6408676-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6408676-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6408676-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6408676-2> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6408676-3> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6408676-3> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6408676-4> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6408676-4> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6408676-5> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6408676-5> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6444663-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6444663-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6444663-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6444663-2> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6565138-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6565138-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6565138-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6565138-2> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6565138-3> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6565138-3> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6565138-4> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6565138-4> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6833309-1> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6833309-1> .
+
+<https://example.org/kgc/ppds/resource/tender-outcome/6833309-2> a ns1:TenderAwardOutcome ;
+    ns1:indicatesAwardToWinner <https://example.org/kgc/ppds/resource/winner-role/6833309-2> .
+
+<https://example.org/kgc/ppds/resource/winner-role/4111755-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W021> .
+
+<https://example.org/kgc/ppds/resource/winner-role/4111755-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W021> .
+
+<https://example.org/kgc/ppds/resource/winner-role/4111755-3> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W019> .
+
+<https://example.org/kgc/ppds/resource/winner-role/4111755-4> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W019> .
+
+<https://example.org/kgc/ppds/resource/winner-role/4346005-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W009> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5571072-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W018> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5571072-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W023> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5571072-3> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W022> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5571072-4> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W022> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5571072-5> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W022> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5598386-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W011> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5598386-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W025> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5598386-3> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W010> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5598386-4> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W012> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5603437-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W017> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5603437-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W015> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5603437-3> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W016> .
+
+<https://example.org/kgc/ppds/resource/winner-role/5603437-4> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W024> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6402932-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W001> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6402932-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W002> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6402932-3> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W001> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6402932-4> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W001> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6402932-5> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W001> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6402932-6> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W002> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6408676-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W003> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6408676-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W014> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6408676-3> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W014> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6408676-4> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W014> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6408676-5> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W005> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6444663-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W006> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6444663-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W007> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6565138-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W020> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6565138-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W020> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6565138-3> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W013> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6565138-4> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W020> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6833309-1> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W008> .
+
+<https://example.org/kgc/ppds/resource/winner-role/6833309-2> a ns1:Winner ;
+    ns1:playedBy <https://example.org/kgc/ppds/resource/winner/W004> .
+
+<https://example.org/kgc/ppds/resource/winner/W003> a foaf:Agent ;
+    dcterms:identifier "W003" .
+
+<https://example.org/kgc/ppds/resource/winner/W004> a foaf:Agent ;
+    dcterms:identifier "W004" .
+
+<https://example.org/kgc/ppds/resource/winner/W005> a foaf:Agent ;
+    dcterms:identifier "W005" .
+
+<https://example.org/kgc/ppds/resource/winner/W006> a foaf:Agent ;
+    dcterms:identifier "W006" .
+
+<https://example.org/kgc/ppds/resource/winner/W007> a foaf:Agent ;
+    dcterms:identifier "W007" .
+
+<https://example.org/kgc/ppds/resource/winner/W008> a foaf:Agent ;
+    dcterms:identifier "W008" .
+
+<https://example.org/kgc/ppds/resource/winner/W009> a foaf:Agent ;
+    dcterms:identifier "W009" .
+
+<https://example.org/kgc/ppds/resource/winner/W010> a foaf:Agent ;
+    dcterms:identifier "W010" .
+
+<https://example.org/kgc/ppds/resource/winner/W011> a foaf:Agent ;
+    dcterms:identifier "W011" .
+
+<https://example.org/kgc/ppds/resource/winner/W012> a foaf:Agent ;
+    dcterms:identifier "W012" .
+
+<https://example.org/kgc/ppds/resource/winner/W013> a foaf:Agent ;
+    dcterms:identifier "W013" .
+
+<https://example.org/kgc/ppds/resource/winner/W015> a foaf:Agent ;
+    dcterms:identifier "W015" .
+
+<https://example.org/kgc/ppds/resource/winner/W016> a foaf:Agent ;
+    dcterms:identifier "W016" .
+
+<https://example.org/kgc/ppds/resource/winner/W017> a foaf:Agent ;
+    dcterms:identifier "W017" .
+
+<https://example.org/kgc/ppds/resource/winner/W018> a foaf:Agent ;
+    dcterms:identifier "W018" .
+
+<https://example.org/kgc/ppds/resource/winner/W023> a foaf:Agent ;
+    dcterms:identifier "W023" .
+
+<https://example.org/kgc/ppds/resource/winner/W024> a foaf:Agent ;
+    dcterms:identifier "W024" .
+
+<https://example.org/kgc/ppds/resource/winner/W025> a foaf:Agent ;
+    dcterms:identifier "W025" .
+
+<https://example.org/kgc/ppds/resource/award/4111755-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/4111755-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/4111755-11> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "4111755-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/4111755/701%2F2020> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/4111755-1> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/4111755-1> .
+
+<https://example.org/kgc/ppds/resource/award/4111755-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/4111755-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/4111755-12> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "4111755-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/4111755/702%2F2020> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/4111755-2> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/4111755-2> .
+
+<https://example.org/kgc/ppds/resource/award/4111755-3> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/4111755-3> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/4111755-21> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "4111755-3" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/4111755/704> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/4111755-3> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/4111755-3> .
+
+<https://example.org/kgc/ppds/resource/award/4111755-4> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/4111755-4> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/4111755-22> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "4111755-4" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/4111755/705> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/4111755-4> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/4111755-4> .
+
+<https://example.org/kgc/ppds/resource/award/4346005-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/4346005-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/4346005-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "4346005-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/4346005/DEA-544%2F2019> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/4346005-1> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/4346005-1> .
+
+<https://example.org/kgc/ppds/resource/award/5571072-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5571072-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5571072-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5571072-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5571072/AF40000213> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5571072-1> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5571072-1> .
+
+<https://example.org/kgc/ppds/resource/award/5571072-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5571072-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5571072-2> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5571072-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5571072/AF40000215> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5571072-2> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5571072-2> .
+
+<https://example.org/kgc/ppds/resource/award/5571072-3> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5571072-3> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5571072-3> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5571072-3" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5571072/AF40000216> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5571072-3> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5571072-3> .
+
+<https://example.org/kgc/ppds/resource/award/5571072-4> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5571072-4> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5571072-4> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5571072-4" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5571072/AF40000216> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5571072-4> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5571072-4> .
+
+<https://example.org/kgc/ppds/resource/award/5571072-5> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5571072-5> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5571072-5> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5571072-5" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5571072/AF40000216> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5571072-5> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5571072-5> .
+
+<https://example.org/kgc/ppds/resource/award/5598386-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5598386-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5598386-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5598386-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5598386/300.2020.00209%20Lote%201> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5598386-1> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5598386-1> .
+
+<https://example.org/kgc/ppds/resource/award/5598386-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5598386-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5598386-2> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5598386-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5598386/300.2020.00209%20Lote%202> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5598386-2> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5598386-2> .
+
+<https://example.org/kgc/ppds/resource/award/5598386-3> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5598386-3> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5598386-3> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5598386-3" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5598386/300.2020.00209%20Lote%203> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5598386-3> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5598386-3> .
+
+<https://example.org/kgc/ppds/resource/award/5598386-4> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5598386-4> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5598386-4> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5598386-4" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5598386/300.2020.00209%20Lote%204> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5598386-4> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5598386-4> .
+
+<https://example.org/kgc/ppds/resource/award/5603437-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5603437-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5603437-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5603437-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5603437/SP13820000219%20%28Lote%201%29> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5603437-1> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5603437-1> .
+
+<https://example.org/kgc/ppds/resource/award/5603437-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5603437-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5603437-2> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5603437-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5603437/SP13820000219%20%28Lote%202%29> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5603437-2> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5603437-2> .
+
+<https://example.org/kgc/ppds/resource/award/5603437-3> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5603437-3> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5603437-3> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5603437-3" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5603437/SP13820000219> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5603437-3> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5603437-3> .
+
+<https://example.org/kgc/ppds/resource/award/5603437-4> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/5603437-4> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/5603437-4> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "5603437-4" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/5603437/SP13820000219%20%28Lote%204%29> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/5603437-4> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/5603437-4> .
+
+<https://example.org/kgc/ppds/resource/award/6402932-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6402932-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6402932-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6402932-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6402932/CONPAT1%2F2020> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6402932-1> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6402932-1> .
+
+<https://example.org/kgc/ppds/resource/award/6402932-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6402932-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6402932-2> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6402932-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6402932/CONPAT1%2F2020> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6402932-2> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6402932-2> .
+
+<https://example.org/kgc/ppds/resource/award/6402932-3> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6402932-3> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6402932-3> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6402932-3" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6402932/CONPAT1%2F2020> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6402932-3> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6402932-3> .
+
+<https://example.org/kgc/ppds/resource/award/6402932-4> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6402932-4> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6402932-4> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6402932-4" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6402932/CONPAT1%2F2020> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6402932-4> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6402932-4> .
+
+<https://example.org/kgc/ppds/resource/award/6402932-5> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6402932-5> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6402932-5> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6402932-5" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6402932/CONPAT1%2F2020> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6402932-5> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6402932-5> .
+
+<https://example.org/kgc/ppds/resource/award/6402932-6> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6402932-6> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6402932-6> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6402932-6" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6402932/CONPAT1%2F2020> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6402932-6> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6402932-6> .
+
+<https://example.org/kgc/ppds/resource/award/6408676-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6408676-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6408676-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6408676-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.1> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6408676-1> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6408676-1> .
+
+<https://example.org/kgc/ppds/resource/award/6408676-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6408676-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6408676-2> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6408676-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.2> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6408676-2> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6408676-2> .
+
+<https://example.org/kgc/ppds/resource/award/6408676-3> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6408676-3> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6408676-3> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6408676-3" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.3> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6408676-3> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6408676-3> .
+
+<https://example.org/kgc/ppds/resource/award/6408676-4> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6408676-4> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6408676-4> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6408676-4" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.4> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6408676-4> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6408676-4> .
+
+<https://example.org/kgc/ppds/resource/award/6408676-5> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6408676-5> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6408676-5> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6408676-5" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6408676/158%2F2020.5> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6408676-5> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6408676-5> .
+
+<https://example.org/kgc/ppds/resource/award/6444663-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6444663-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6444663-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6444663-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6444663/2020CON00276%2F1> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6444663-1> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6444663-1> .
+
+<https://example.org/kgc/ppds/resource/award/6444663-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6444663-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6444663-2> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6444663-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6444663/2020CON00276%2F2> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6444663-2> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6444663-2> .
+
+<https://example.org/kgc/ppds/resource/award/6565138-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6565138-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6565138-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6565138-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6565138/561770M> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6565138-1> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6565138-1> .
+
+<https://example.org/kgc/ppds/resource/award/6565138-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6565138-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6565138-2> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6565138-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6565138/561770M> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6565138-2> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6565138-2> .
+
+<https://example.org/kgc/ppds/resource/award/6565138-3> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6565138-3> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6565138-3> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6565138-3" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6565138/561770M> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6565138-3> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6565138-3> .
+
+<https://example.org/kgc/ppds/resource/award/6565138-4> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6565138-4> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6565138-4> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6565138-4" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6565138/561770M> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6565138-4> ;
+    ns2:reportedSMEAward true ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6565138-4> .
+
+<https://example.org/kgc/ppds/resource/award/6833309-1> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6833309-1> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6833309-1> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6833309-1" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6833309/449%2FL1> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6833309-1> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6833309-1> .
+
+<https://example.org/kgc/ppds/resource/award/6833309-2> a ns1:LotAwardOutcome ;
+    ns1:comprisesTenderAwardOutcome <https://example.org/kgc/ppds/resource/tender-outcome/6833309-2> ;
+    ns1:concernsLot <https://example.org/kgc/ppds/resource/lot/6833309-2> ;
+    ns1:hasAwardStatus <https://example.org/kgc/ppds/codelist/result/8> ;
+    dcterms:identifier "6833309-2" ;
+    ns2:reportedContract <https://example.org/kgc/ppds/resource/contract/6833309/449%2Fl2> ;
+    ns2:reportedPayableValue <https://example.org/kgc/ppds/resource/payable/6833309-2> ;
+    ns2:reportedSMEAward false ;
+    ns2:reportedTaxExclusiveValue <https://example.org/kgc/ppds/resource/tax-exclusive/6833309-2> .
+
+<https://example.org/kgc/ppds/resource/winner/W002> a foaf:Agent ;
+    dcterms:identifier "W002" .
+
+<https://example.org/kgc/ppds/resource/winner/W019> a foaf:Agent ;
+    dcterms:identifier "W019" .
+
+<https://example.org/kgc/ppds/resource/winner/W021> a foaf:Agent ;
+    dcterms:identifier "W021" .
+
+<https://example.org/kgc/ppds/resource/contract/5571072/AF40000216> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/5571072-3>,
+        <https://example.org/kgc/ppds/resource/lot/5571072-4>,
+        <https://example.org/kgc/ppds/resource/lot/5571072-5> ;
+    dcterms:identifier "AF40000216" .
+
+<https://example.org/kgc/ppds/resource/lot/4111755-11> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/4111755-11> ;
+    dcterms:identifier "4111755-11" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/4111755-11> .
+
+<https://example.org/kgc/ppds/resource/lot/4111755-12> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/4111755-12> ;
+    dcterms:identifier "4111755-12" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/4111755-12> .
+
+<https://example.org/kgc/ppds/resource/lot/4111755-21> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/4111755-21> ;
+    dcterms:identifier "4111755-21" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/4111755-21> .
+
+<https://example.org/kgc/ppds/resource/lot/4111755-22> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/4111755-22> ;
+    dcterms:identifier "4111755-22" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/4111755-22> .
+
+<https://example.org/kgc/ppds/resource/lot/4346005-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/4346005-1> ;
+    dcterms:identifier "4346005-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/4346005-1> .
+
+<https://example.org/kgc/ppds/resource/lot/5571072-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5571072-1> ;
+    dcterms:identifier "5571072-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5571072-1> .
+
+<https://example.org/kgc/ppds/resource/lot/5571072-2> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5571072-2> ;
+    dcterms:identifier "5571072-2" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5571072-2> .
+
+<https://example.org/kgc/ppds/resource/lot/5571072-3> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5571072-3> ;
+    dcterms:identifier "5571072-3" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5571072-3> .
+
+<https://example.org/kgc/ppds/resource/lot/5571072-4> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5571072-4> ;
+    dcterms:identifier "5571072-4" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5571072-4> .
+
+<https://example.org/kgc/ppds/resource/lot/5571072-5> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5571072-5> ;
+    dcterms:identifier "5571072-5" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5571072-5> .
+
+<https://example.org/kgc/ppds/resource/lot/5598386-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5598386-1> ;
+    dcterms:identifier "5598386-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5598386-1> .
+
+<https://example.org/kgc/ppds/resource/lot/5598386-2> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5598386-2> ;
+    dcterms:identifier "5598386-2" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5598386-2> .
+
+<https://example.org/kgc/ppds/resource/lot/5598386-3> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5598386-3> ;
+    dcterms:identifier "5598386-3" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5598386-3> .
+
+<https://example.org/kgc/ppds/resource/lot/5598386-4> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5598386-4> ;
+    dcterms:identifier "5598386-4" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5598386-4> .
+
+<https://example.org/kgc/ppds/resource/lot/5603437-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5603437-1> ;
+    dcterms:identifier "5603437-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5603437-1> .
+
+<https://example.org/kgc/ppds/resource/lot/5603437-2> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5603437-2> ;
+    dcterms:identifier "5603437-2" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5603437-2> .
+
+<https://example.org/kgc/ppds/resource/lot/5603437-3> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5603437-3> ;
+    dcterms:identifier "5603437-3" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5603437-3> .
+
+<https://example.org/kgc/ppds/resource/lot/5603437-4> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/5603437-4> ;
+    dcterms:identifier "5603437-4" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/5603437-4> .
+
+<https://example.org/kgc/ppds/resource/lot/6402932-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6402932-1> ;
+    dcterms:identifier "6402932-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6402932-1> .
+
+<https://example.org/kgc/ppds/resource/lot/6402932-2> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6402932-2> ;
+    dcterms:identifier "6402932-2" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6402932-2> .
+
+<https://example.org/kgc/ppds/resource/lot/6402932-3> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6402932-3> ;
+    dcterms:identifier "6402932-3" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6402932-3> .
+
+<https://example.org/kgc/ppds/resource/lot/6402932-4> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6402932-4> ;
+    dcterms:identifier "6402932-4" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6402932-4> .
+
+<https://example.org/kgc/ppds/resource/lot/6402932-5> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6402932-5> ;
+    dcterms:identifier "6402932-5" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6402932-5> .
+
+<https://example.org/kgc/ppds/resource/lot/6402932-6> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6402932-6> ;
+    dcterms:identifier "6402932-6" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6402932-6> .
+
+<https://example.org/kgc/ppds/resource/lot/6408676-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6408676-1> ;
+    dcterms:identifier "6408676-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6408676-1> .
+
+<https://example.org/kgc/ppds/resource/lot/6408676-2> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6408676-2> ;
+    dcterms:identifier "6408676-2" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6408676-2> .
+
+<https://example.org/kgc/ppds/resource/lot/6408676-3> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6408676-3> ;
+    dcterms:identifier "6408676-3" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6408676-3> .
+
+<https://example.org/kgc/ppds/resource/lot/6408676-4> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6408676-4> ;
+    dcterms:identifier "6408676-4" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6408676-4> .
+
+<https://example.org/kgc/ppds/resource/lot/6408676-5> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6408676-5> ;
+    dcterms:identifier "6408676-5" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6408676-5> .
+
+<https://example.org/kgc/ppds/resource/lot/6444663-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6444663-1> ;
+    dcterms:identifier "6444663-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6444663-1> .
+
+<https://example.org/kgc/ppds/resource/lot/6444663-2> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6444663-2> ;
+    dcterms:identifier "6444663-2" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6444663-2> .
+
+<https://example.org/kgc/ppds/resource/lot/6565138-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6565138-1> ;
+    dcterms:identifier "6565138-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6565138-1> .
+
+<https://example.org/kgc/ppds/resource/lot/6565138-2> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6565138-2> ;
+    dcterms:identifier "6565138-2" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6565138-2> .
+
+<https://example.org/kgc/ppds/resource/lot/6565138-3> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6565138-3> ;
+    dcterms:identifier "6565138-3" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6565138-3> .
+
+<https://example.org/kgc/ppds/resource/lot/6565138-4> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6565138-4> ;
+    dcterms:identifier "6565138-4" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6565138-4> .
+
+<https://example.org/kgc/ppds/resource/lot/6833309-1> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6833309-1> ;
+    dcterms:identifier "6833309-1" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6833309-1> .
+
+<https://example.org/kgc/ppds/resource/lot/6833309-2> a ns1:Lot ;
+    ns1:hasPurpose <https://example.org/kgc/ppds/resource/purpose/6833309-2> ;
+    dcterms:identifier "6833309-2" ;
+    ns3:identifier <https://example.org/kgc/ppds/resource/lot-identifier/6833309-2> .
+
+<https://example.org/kgc/ppds/resource/winner/W014> a foaf:Agent ;
+    dcterms:identifier "W014" .
+
+<https://example.org/kgc/ppds/resource/winner/W020> a foaf:Agent ;
+    dcterms:identifier "W020" .
+
+<https://example.org/kgc/ppds/resource/winner/W022> a foaf:Agent ;
+    dcterms:identifier "W022" .
+
+<https://example.org/kgc/ppds/resource/contract/6565138/561770M> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6565138-1>,
+        <https://example.org/kgc/ppds/resource/lot/6565138-2>,
+        <https://example.org/kgc/ppds/resource/lot/6565138-3>,
+        <https://example.org/kgc/ppds/resource/lot/6565138-4> ;
+    dcterms:identifier "561770M" .
+
+<https://example.org/kgc/ppds/resource/winner/W001> a foaf:Agent ;
+    dcterms:identifier "W001" .
+
+<https://example.org/kgc/ppds/resource/contract/6402932/CONPAT1%2F2020> a ns1:Contract ;
+    ns1:hasLotReference <https://example.org/kgc/ppds/resource/lot/6402932-1>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-2>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-3>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-4>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-5>,
+        <https://example.org/kgc/ppds/resource/lot/6402932-6> ;
+    dcterms:identifier "CONPAT1/2020" .
+

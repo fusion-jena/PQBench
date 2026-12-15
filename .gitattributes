@@ -1,0 +1,4 @@
+* text=auto eol=lf
+datasets/** -text
+replay/** -text
+LICENSES/** -text

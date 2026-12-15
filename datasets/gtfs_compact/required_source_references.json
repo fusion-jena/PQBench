@@ -1,0 +1,668 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "gtfs_madrid_compact",
+  "dataset_version": "rc1",
+  "status": "provisional",
+  "basis_files": [
+    "datasets/gtfs_compact/MappingTable/gold.csv",
+    "datasets/gtfs_compact/reference_mapping.csv",
+    "datasets/gtfs_compact/gtfs_cq_annotations_v0_2.yaml",
+    "datasets/gtfs_compact/source_preparation.json"
+  ],
+  "notes": [
+    "Required references are the union of original and executable reference mapping source fields, identity template variables and qualified join fields, plus eligible CQ-declared source columns. Prepared reference fields are traced to original inputs.",
+    "CQ column declarations can include contextual fields; review minimal necessity before final freeze. Q15 is excluded. Feed information is not required by either reference or eligible CQ annotations.",
+    "This inventory is ontology-scenario and CQ-context independent. It is evaluator-only. It does not claim that every original source column is required."
+  ],
+  "references": [
+    {
+      "source": "agency.csv",
+      "column": "agency_fare_url",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "agency.csv",
+      "column": "agency_id",
+      "basis": [
+        "CQ:Q04",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "agency.csv",
+      "column": "agency_lang",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "agency.csv",
+      "column": "agency_name",
+      "basis": [
+        "CQ:Q04",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "agency.csv",
+      "column": "agency_phone",
+      "basis": [
+        "CQ:Q04",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "agency.csv",
+      "column": "agency_timezone",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "agency.csv",
+      "column": "agency_url",
+      "basis": [
+        "CQ:Q04",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar_dates.csv",
+      "column": "date",
+      "basis": [
+        "CQ:Q05",
+        "CQ:Q11",
+        "CQ:Q16",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar_dates.csv",
+      "column": "exception_type",
+      "basis": [
+        "CQ:Q05",
+        "CQ:Q11",
+        "CQ:Q16",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar_dates.csv",
+      "column": "service_id",
+      "basis": [
+        "CQ:Q05",
+        "CQ:Q11",
+        "CQ:Q16",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "end_date",
+      "basis": [
+        "CQ:Q11",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "friday",
+      "basis": [
+        "CQ:Q11",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "monday",
+      "basis": [
+        "CQ:Q11",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "saturday",
+      "basis": [
+        "CQ:Q11",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "service_id",
+      "basis": [
+        "CQ:Q11",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "start_date",
+      "basis": [
+        "CQ:Q11",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "sunday",
+      "basis": [
+        "CQ:Q11",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "thursday",
+      "basis": [
+        "CQ:Q11",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "tuesday",
+      "basis": [
+        "CQ:Q11",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "calendar.csv",
+      "column": "wednesday",
+      "basis": [
+        "CQ:Q11",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "frequencies.csv",
+      "column": "end_time",
+      "basis": [
+        "CQ:Q17",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "frequencies.csv",
+      "column": "exact_times",
+      "basis": [
+        "CQ:Q17",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "frequencies.csv",
+      "column": "headway_secs",
+      "basis": [
+        "CQ:Q17",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "frequencies.csv",
+      "column": "start_time",
+      "basis": [
+        "CQ:Q17",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "frequencies.csv",
+      "column": "trip_id",
+      "basis": [
+        "CQ:Q17",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "agency_id",
+      "basis": [
+        "CQ:Q04",
+        "CQ:Q06",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "route_color",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "route_desc",
+      "basis": [
+        "CQ:Q04",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "route_id",
+      "basis": [
+        "CQ:Q04",
+        "CQ:Q06",
+        "CQ:Q08",
+        "CQ:Q12",
+        "CQ:Q17",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "route_long_name",
+      "basis": [
+        "CQ:Q04",
+        "CQ:Q12",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "route_short_name",
+      "basis": [
+        "CQ:Q04",
+        "CQ:Q17",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "route_text_color",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "route_type",
+      "basis": [
+        "CQ:Q17",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "routes.csv",
+      "column": "route_url",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "shapes.csv",
+      "column": "shape_dist_traveled",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "shapes.csv",
+      "column": "shape_id",
+      "basis": [
+        "CQ:Q01",
+        "CQ:Q09",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "shapes.csv",
+      "column": "shape_pt_lat",
+      "basis": [
+        "CQ:Q01",
+        "CQ:Q09",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "shapes.csv",
+      "column": "shape_pt_lon",
+      "basis": [
+        "CQ:Q01",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "shapes.csv",
+      "column": "shape_pt_sequence",
+      "basis": [
+        "CQ:Q01",
+        "CQ:Q09",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "arrival_time",
+      "basis": [
+        "CQ:Q08",
+        "CQ:Q10",
+        "CQ:Q14",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "departure_time",
+      "basis": [
+        "CQ:Q08",
+        "CQ:Q10",
+        "CQ:Q14",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "drop_off_type",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "pickup_type",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "shape_dist_traveled",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "stop_headsign",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "stop_id",
+      "basis": [
+        "CQ:Q07",
+        "CQ:Q08",
+        "CQ:Q12",
+        "CQ:Q14",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "stop_sequence",
+      "basis": [
+        "CQ:Q08",
+        "CQ:Q10",
+        "CQ:Q14",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stop_times.csv",
+      "column": "trip_id",
+      "basis": [
+        "CQ:Q07",
+        "CQ:Q08",
+        "CQ:Q10",
+        "CQ:Q12",
+        "CQ:Q14",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "location_type",
+      "basis": [
+        "CQ:Q03",
+        "CQ:Q13",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "parent_station",
+      "basis": [
+        "CQ:Q13",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "stop_code",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "stop_desc",
+      "basis": [
+        "CQ:Q03",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "stop_id",
+      "basis": [
+        "CQ:Q02",
+        "CQ:Q03",
+        "CQ:Q07",
+        "CQ:Q08",
+        "CQ:Q12",
+        "CQ:Q13",
+        "CQ:Q14",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "stop_lat",
+      "basis": [
+        "CQ:Q02",
+        "CQ:Q03",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "stop_lon",
+      "basis": [
+        "CQ:Q02",
+        "CQ:Q03",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "stop_name",
+      "basis": [
+        "CQ:Q03",
+        "CQ:Q13",
+        "CQ:Q14",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "stop_timezone",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "stop_url",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "stops.csv",
+      "column": "wheelchair_boarding",
+      "basis": [
+        "CQ:Q03",
+        "CQ:Q07",
+        "CQ:Q12",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "trips.csv",
+      "column": "direction_id",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "trips.csv",
+      "column": "route_id",
+      "basis": [
+        "CQ:Q07",
+        "CQ:Q08",
+        "CQ:Q12",
+        "CQ:Q14",
+        "CQ:Q16",
+        "CQ:Q17",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "trips.csv",
+      "column": "service_id",
+      "basis": [
+        "CQ:Q08",
+        "CQ:Q11",
+        "CQ:Q16",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "trips.csv",
+      "column": "shape_id",
+      "basis": [
+        "CQ:Q09"
+      ]
+    },
+    {
+      "source": "trips.csv",
+      "column": "trip_headsign",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "trips.csv",
+      "column": "trip_id",
+      "basis": [
+        "CQ:Q07",
+        "CQ:Q08",
+        "CQ:Q09",
+        "CQ:Q11",
+        "CQ:Q12",
+        "CQ:Q14",
+        "CQ:Q16",
+        "CQ:Q17",
+        "CQ:Q18",
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "trips.csv",
+      "column": "trip_short_name",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    },
+    {
+      "source": "trips.csv",
+      "column": "wheelchair_accessible",
+      "basis": [
+        "executable_reference",
+        "upstream_reference"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "id": "Q09",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "Which distinct Trip-Shape pairs are linked by the source data where the shape has at least one point with latitude greater than 40.45? Return the Trip and Shape identities; do not use average latitude.",
+  "parameters": {
+    "latitude_threshold": "40.45"
+  },
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "trip",
+      "shape"
+    ],
+    "distinct": true
+  },
+  "row_count": 11,
+  "rows": [
+    [
+      [
+        "4_I12-001_2016I12_1_1_4__1___"
+      ],
+      [
+        "4__1____1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I12-001_2016I12_2_1_4__1___"
+      ],
+      [
+        "4__1____2__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I12-004_2016I12_1_1_4__4___"
+      ],
+      [
+        "4__4____1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I12-005_2016I12_1_1_4__5___"
+      ],
+      [
+        "4__5____1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I12-008_2016I12_1_1_4__8___"
+      ],
+      [
+        "4__8____1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I12-071_2016I12_1_1_4__7_A__"
+      ],
+      [
+        "4__7_A___1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I12-091_2016I12_1_1_4__9_A__"
+      ],
+      [
+        "4__9_A___1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I12-101_2016I12_1_1_4__10_A__"
+      ],
+      [
+        "4__10_A___1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I13-001_2016I13_1_1_4__1___"
+      ],
+      [
+        "4__1____1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I14-001_2016I14_1_1_4__1___"
+      ],
+      [
+        "4__1____1__IT_1"
+      ]
+    ],
+    [
+      [
+        "4_I15-001_2016I15_1_1_4__1___"
+      ],
+      [
+        "4__1____1__IT_1"
+      ]
+    ]
+  ]
+}

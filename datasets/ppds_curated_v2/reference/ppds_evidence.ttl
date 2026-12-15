@@ -1,0 +1,41 @@
+@prefix epo: <http://data.europa.eu/a4g/ontology#> .
+@prefix ppds: <https://example.org/kgc/ppds/evidence/> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix locn: <http://www.w3.org/ns/locn#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/kgc/ppds/evidence> a owl:Ontology ;
+    rdfs:label "PPDS source-evidence extension (review)"@en ;
+    rdfs:comment "Local source-semantics terms for distinctions not represented unambiguously by ePO 5.2.0. Not an official ePO module."@en .
+ppds:ReportedPayableValue a owl:Class ; rdfs:subClassOf epo:MonetaryValue ;
+    rdfs:label "Reported payable value"@en ;
+    skos:definition "A monetary value recorded as PayableAmount in the CODICE AwardedTenderedProject LegalMonetaryTotal; not necessarily an amount paid, contract total or comparable award price."@en .
+ppds:ReportedTaxExclusiveValue a owl:Class ; rdfs:subClassOf epo:MonetaryValue ;
+    rdfs:label "Reported tax-exclusive value"@en ;
+    skos:definition "A monetary value recorded as TaxExclusiveAmount in the CODICE AwardedTenderedProject LegalMonetaryTotal, at the result's recorded scope."@en .
+ppds:reportedPayableValue a owl:ObjectProperty ; rdfs:domain epo:LotAwardOutcome ;
+    rdfs:range ppds:ReportedPayableValue ; rdfs:label "reported payable value"@en .
+ppds:reportedTaxExclusiveValue a owl:ObjectProperty ; rdfs:domain epo:LotAwardOutcome ;
+    rdfs:range ppds:ReportedTaxExclusiveValue ; rdfs:label "reported tax-exclusive value"@en .
+ppds:reportedSMEAward a owl:DatatypeProperty ; rdfs:domain epo:LotAwardOutcome ;
+    rdfs:range xsd:boolean ; rdfs:label "reported SME award"@en ;
+    skos:definition "The explicit SMEAwardedIndicator of the reported tender result, not a timeless assertion of the winning party's business size."@en .
+ppds:reportedContract a owl:ObjectProperty ; rdfs:domain epo:LotAwardOutcome ;
+    rdfs:range epo:Contract ; rdfs:label "reported contract"@en ;
+    skos:definition "Relates a result to the contract identified in the corresponding CODICE result; does not determine the contract subtype or signature status."@en .
+ppds:reportedContractingSystem a owl:ObjectProperty ; rdfs:domain epo:Procedure ;
+    rdfs:range skos:Concept ; rdfs:label "reported contracting system"@en ;
+    skos:definition "The national ContractingSystemTypeCode, distinguishing establishment, use of a previously established system, and non-applicability."@en .
+ppds:reportedNumericWeight a owl:DatatypeProperty ; rdfs:domain epo:AwardCriterion ;
+    rdfs:range xsd:decimal ; rdfs:label "reported numeric weight"@en ;
+    skos:definition "The unnormalized CODICE WeightNumeric value; no percentage, points or fraction unit is asserted."@en .
+ppds:reportedCPVClassification a owl:ObjectProperty ; rdfs:domain epo:Purpose ;
+    rdfs:range skos:Concept ; rdfs:label "reported CPV classification"@en ;
+    skos:definition "A directly recorded CPV classification of the procurement purpose, without asserting main/additional status or inferred ancestors."@en .

@@ -1,0 +1,26 @@
+{
+  "id": "Q10",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "How many distinct trips last strictly more than 30 minutes, measured from their first departure to their last arrival? Interpret GTFS times beyond 24:00 as elapsed time after midnight.",
+  "parameters": {},
+  "answer_specification": {
+    "kind": "scalar",
+    "select": [
+      "trip_count"
+    ],
+    "aggregate": [
+      {
+        "name": "trip_count",
+        "function": "count_distinct",
+        "of": "trip"
+      }
+    ]
+  },
+  "row_count": 1,
+  "rows": [
+    [
+      "14"
+    ]
+  ]
+}

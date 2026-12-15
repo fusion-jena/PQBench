@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "notes": [
+    "Explicit local document aliases based on the frozen PPDS baseline inventory. No network resolution, no inferred namespace matching, no edits to ontology axioms. Git blob hashes accept only raw bytes or CRLF-to-LF checkout normalization. DCTERMS has no owl:Ontology declaration in the supplied document. These aliases establish resolution to the supplied snapshot, not completeness of external vocabularies."
+  ],
+  "aliases": [
+    {
+      "import_iri": "http://data.europa.eu/m8g/",
+      "git_blob_sha1": "11db77c7abc6402bb84b770e4f0bd4f74a39459c",
+      "document": "cccev.ttl"
+    },
+    {
+      "import_iri": "http://purl.org/dc/terms/",
+      "git_blob_sha1": "55eeff4ad91da42e4d656b9d93002d870251c277",
+      "document": "dcterms.ttl"
+    },
+    {
+      "import_iri": "http://www.w3.org/2004/02/skos/core#",
+      "git_blob_sha1": "6f402991f8b5a0dbfce34f7c6542a9d2ff529e74",
+      "document": "skos.ttl"
+    }
+  ]
+}

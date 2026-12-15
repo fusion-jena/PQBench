@@ -1,0 +1,138 @@
+{
+  "release": "gtfs-madrid-compact-rc1",
+  "annotation_file": "datasets/gtfs_compact/gtfs_cq_annotations_v0_2.yaml",
+  "source_root": "datasets/gtfs_compact/InputData",
+  "source_preparation_manifest": "datasets/gtfs_compact/source_preparation.json",
+  "included_source_groundable_count": 17,
+  "excluded": [
+    "Q15"
+  ],
+  "released": false,
+  "reason": "Q12 and Q14 changed semantics; complete reference revalidation pending",
+  "questions": [
+    {
+      "id": "Q01",
+      "gold": "Q01.json",
+      "row_count": 74,
+      "sha256": "573897bb00f28183c5a8d0e46e04b32014f61093bdb1b275c310dda2c3f33236",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q02",
+      "gold": "Q02.json",
+      "row_count": 49,
+      "sha256": "a3af976828705460463b69c8be1b3bf6dec7967a83b1724d0af0478f947154a8",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q03",
+      "gold": "Q03.json",
+      "row_count": 46,
+      "sha256": "4634cc1d5e099a66f5d577306de8a52da87f65df6bb8bc824e984c6e28a17554",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q04",
+      "gold": "Q04.json",
+      "row_count": 13,
+      "sha256": "6029e2fc72a091cb2080fabb28acb666aec4952f4ecd6814e780c0fab0e572b2",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q05",
+      "gold": "Q05.json",
+      "row_count": 3,
+      "sha256": "f2bb5f80c9e44c6e26f93602395949ce2ec264554109a15246c73586f132cad1",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q06",
+      "gold": "Q06.json",
+      "row_count": 1,
+      "sha256": "837c7dad6f4d3e00cb04745d7c6971e3aac5e9280e8395f5e38e158df243d0ee",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q07",
+      "gold": "Q07.json",
+      "row_count": 1,
+      "sha256": "adcec2cc826608def7cd7830a10ddbb3a203e6ec800a3941cd5198de384886bb",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q08",
+      "gold": "Q08.json",
+      "row_count": 407,
+      "sha256": "cef371ec192f12d7728b3133c5112ea84442c8569e93df1372a9afa403cd2fe7",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q09",
+      "gold": "Q09.json",
+      "row_count": 11,
+      "sha256": "08d9fd23481bf6daabb162ab253a07b32df8b003a46e61e9de4bae582289b5a9",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q10",
+      "gold": "Q10.json",
+      "row_count": 1,
+      "sha256": "3c4ce0f92f0cfadd5192087eba8195701f1a69b9bfdec38809ecd77c2a9fcb8a",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q11",
+      "gold": "Q11.json",
+      "row_count": 16,
+      "sha256": "03004e6cecaae987f16d4ae055b9c61b0dbcebec1fa18d6b6d9c5d41a6c1c6e2",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q12",
+      "gold": "Q12.json",
+      "row_count": 13,
+      "sha256": "a4101a27812bcab8b72a15261c3d79b8a1daa1f3d3c93551326fd3250ddde1a4",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q13",
+      "gold": "Q13.json",
+      "row_count": 4,
+      "sha256": "aa8c7b4df42f63387e597b58e107b4707f0e46b32275491b3e05515570d2b552",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q14",
+      "gold": "Q14.json",
+      "row_count": 407,
+      "sha256": "94478dfe43a3e2658e0406c0bdb9673aee38ba0e45aea9a1b2362ebf27ccd930",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q15",
+      "gold": null,
+      "status": "excluded_representation_dependent"
+    },
+    {
+      "id": "Q16",
+      "gold": "Q16.json",
+      "row_count": 17,
+      "sha256": "8b316a947d72727b9eeacfc4daed6107afc2f90f352f8ad6913ff7f7c457c426",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q17",
+      "gold": "Q17.json",
+      "row_count": 116,
+      "sha256": "9b1286dbc22979c80a18671cff48a812c201cc7a9649ab41491711265245da9b",
+      "status": "generated_pending_reference_revalidation"
+    },
+    {
+      "id": "Q18",
+      "gold": "Q18.json",
+      "row_count": 1,
+      "sha256": "5ec473e05385f0220292b48f8d050e7bfaa149257f89080bd4567f08f2a43eb9",
+      "status": "generated_pending_reference_revalidation"
+    }
+  ]
+}

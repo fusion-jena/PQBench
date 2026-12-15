@@ -1,0 +1,78 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "epo_ppds_curated",
+  "dataset_version": "v2",
+  "status": "provisional_privacy_projection",
+  "scope": "The v2 snapshot was relocated. Evaluator pins for the source reference inventory and annotation file were updated to reflect the new paths.",
+  "candidate_git_blobs": {
+    "datasets/ppds_curated_v2/InputData/awarding_criteria.csv": "50422f57986cbb7d2a3604096c8893e90c4cbb79",
+    "datasets/ppds_curated_v2/InputData/awards.csv": "a2e48892f288039ee62e6dafff182d74862b96e9",
+    "datasets/ppds_curated_v2/InputData/buyer_addresses.csv": "f7494b6917bfef86bc0491fbafdddc93a69e91bd",
+    "datasets/ppds_curated_v2/InputData/buyer_identifiers.csv": "c157427a82d9d014dab324f59755c40c9610a0e9",
+    "datasets/ppds_curated_v2/InputData/buyers.csv": "dfba01369600faae5ffb048253e798d67e7f4920",
+    "datasets/ppds_curated_v2/InputData/lot_cpvs.csv": "8813444a63f0bf3324ad2b16f46cda6147a90c38",
+    "datasets/ppds_curated_v2/InputData/lots.csv": "d691a1ef6b9629e77d52b5dcdaeda40eda3a3dd3",
+    "datasets/ppds_curated_v2/InputData/procedures.csv": "23c798a38d683ae8ee2134e70c58aaeb5b1e13aa",
+    "datasets/ppds_curated_v2/InputData/winners.csv": "fb61d8f4e6de577c0cc1502c8f09e6599cb2baf8",
+    "datasets/ppds_curated_v2/epo/official/ePO_core.ttl": "4f98db9bcef6b583a6f0d014db47949b9e54926d",
+    "datasets/ppds_curated_v2/epo/official/ePO_core_restrictions.ttl": "3c74bff0f5c50d0bd1e88acf96d82ffa370f2f86",
+    "datasets/ppds_curated_v2/epo/ontologies/cccev.ttl": "11db77c7abc6402bb84b770e4f0bd4f74a39459c",
+    "datasets/ppds_curated_v2/epo/ontologies/person.ttl": "e5a36bb69a2d2e5a63e4c87b367cfcc4e68b32e0",
+    "datasets/ppds_curated_v2/epo/ontologies/locn.ttl": "c231699c443f70718fa3d33140eb474cc78f5b8c",
+    "datasets/ppds_curated_v2/epo/ontologies/org.ttl": "1d72362cf2a7ae784da62d85629779cb293279a5",
+    "datasets/ppds_curated_v2/epo/ontologies/time.ttl": "4e21df979a803a939edbcc46526bbba966236160",
+    "datasets/ppds_curated_v2/epo/ontologies/adms.ttl": "86932ef438d4e5447bcf9a0efc5322f6c8a209bb",
+    "datasets/ppds_curated_v2/epo/ontologies/eli.ttl": "fc760d98f818d84bf3be1fd5705f55eb8878ea13",
+    "datasets/ppds_curated_v2/epo/ontologies/dcterms.ttl": "55eeff4ad91da42e4d656b9d93002d870251c277",
+    "datasets/ppds_curated_v2/epo/ontologies/skos.ttl": "6f402991f8b5a0dbfce34f7c6542a9d2ff529e74",
+    "datasets/ppds_curated_v2/epo/ontologies/foaf.ttl": "9433b635836d0aae43e855c61265dd4384c49041",
+    "datasets/ppds_curated_v2/reference/ppds_evidence.ttl": "d27a5e1eeb686600ca303f37737d97ef6d81ffdc",
+    "datasets/ppds_curated_v2/reference/code_lists.ttl": "c74260b36c0e5806d8b7fa7baa22b128130c00c0",
+    "docs/BLINKG_MAPPING_FORMAT.md": "3676e6d5452a20f1a6589cc2347cc81b523ac90a"
+  },
+  "evaluator_git_blobs": {
+    "datasets/ppds_curated_v2/reference/reference_mapping.csv": "fd34b0ac3aa312d38ebafb768c614a4ec2f39780",
+    "datasets/ppds_curated_v2/reference/prefixes.ttl": "347935d15ed0753503b05278d2a7685bb67d018e",
+    "datasets/ppds_curated_v2/reference/codebooks.json": "7edfee3f9f7c3cae4fbe1c5abb531360dc5037d2",
+    "datasets/ppds_curated_v2/reference/privacy_v2/identity_roles.json": "4b7aac92e7f66d511457d94f6584e1be91f0fac8",
+    "datasets/ppds_curated_v2/reference/privacy_v2/required_source_references.json": "5ef748e60b8d98e0d61b5248643306edacd70adc",
+    "datasets/ppds_curated_v2/reference/privacy_v2/reference_correspondence_spec.json": "e241dbe0112ee7f473dd51d9e5ea3aa2b3e2490d",
+    "datasets/ppds_curated_v2/reference/materialized.ttl": "6222bb706f49ba36b8390121353eb0a413979eac",
+    "datasets/ppds_curated_v2/annotations.yaml": "759b8a1d7f8e44afb7ba05634ef3fa78a0507a0d",
+    "datasets/ppds_curated_v2/contract.json": "9ff6111b59e19805e3ccf4502c21e897937bd811",
+    "datasets/ppds_curated_v2/instances.json": "3211f09efbb8ed3963c6791362fd7ed5ecbb79f3",
+    "datasets/ppds_curated_v2/source_gold/Q01.json": "58b6c66309e8592d9cdc1b8c93d5e37540077760",
+    "datasets/ppds_curated_v2/source_gold/Q02.json": "039ed90215e8433ba122ba0aa97521ca95abab1c",
+    "datasets/ppds_curated_v2/source_gold/Q03.json": "f82084dc6f3febf18d7dd54c423bedff54603391",
+    "datasets/ppds_curated_v2/source_gold/Q04.json": "bb012dd427999355b0d02900981c0e75d643b832",
+    "datasets/ppds_curated_v2/source_gold/Q05.json": "47617fac7cd4bd0346d7e811552d98340a757da7",
+    "datasets/ppds_curated_v2/source_gold/Q06.json": "5fc9fee0878b39365176767b798ccb59e208f017",
+    "datasets/ppds_curated_v2/source_gold/Q07.json": "fec0b195dff9de7cd9048ac59c5d339813a84d64",
+    "datasets/ppds_curated_v2/source_gold/Q08.json": "707a7a638ea5c9334135b3ad8b972e852f0a67a2",
+    "datasets/ppds_curated_v2/source_gold/Q09.json": "5d4fd05473801437f63a9da2c1bf930a32a70018",
+    "datasets/ppds_curated_v2/source_gold/Q10.json": "780d1be68d00dc214ec694fda22437bcab634fe5",
+    "datasets/ppds_curated_v2/source_gold/manifest.json": "cb9e710f802370f14472dd272c211bf2cae7b378"
+  },
+  "expected": {
+    "identity": {
+      "required_references": 38,
+      "source_entities": 192,
+      "primary_subjects": 192,
+      "supporting_subjects": 326,
+      "reference_subjects": 518,
+      "triples": 1776
+    },
+    "cm1": {
+      "score": 1,
+      "numerator": 38,
+      "denominator": 38
+    },
+    "pq": {
+      "eligible": 10,
+      "exact": 10,
+      "matched": 228
+    }
+  },
+  "ontology_policy": "Use all 14 exact reviewed documents, including local source-evidence extension and source-code lookup projection; no reference mapping, codebook JSON, candidate answer, or gold in task. This is augmented ePO, not an official-ePO-only condition. The extension was designed during reference preparation and thus supplies modelling affordances; compare only under the same resources.",
+  "privacy": "Buyer IDs are synthetic. Buyer names, address data and source keys are retained. Distribution review is pending."
+}

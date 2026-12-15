@@ -1,0 +1,28 @@
+{
+  "id": "Q06",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "How many distinct routes are assigned to agency CRTM? Return one count, including zero if there are no matching routes.",
+  "parameters": {
+    "agency_id": "CRTM"
+  },
+  "answer_specification": {
+    "kind": "scalar",
+    "select": [
+      "route_count"
+    ],
+    "aggregate": [
+      {
+        "name": "route_count",
+        "function": "count_distinct",
+        "of": "route"
+      }
+    ]
+  },
+  "row_count": 1,
+  "rows": [
+    [
+      13
+    ]
+  ]
+}

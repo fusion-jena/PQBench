@@ -1,0 +1,574 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "epo_ppds_curated",
+  "dataset_version": "v2",
+  "notes": [
+    "Provisional evaluator-only source-role evidence; primary entities are defined by the independent inventory. Supporting nodes require an observed same-identity join path.",
+    "Source fields and join signatures only; no ontology terms or reference IRIs. Developed against the pilot and requires unseen-mapping validation.",
+    "Contract projection retains many-to-many identity correspondence.",
+    "Join-only award bridges require no mapped source attributes, exact award identity projection, incoming and outgoing full-key source joins, and the existing observed connection to an isolated primary award. This is an operational classification, not a proof of semantic equivalence or unique ontology pattern."
+  ],
+  "rules": [
+    {
+      "id": "award",
+      "source": "awards.csv",
+      "kind": "primary",
+      "role": "award",
+      "fields": [
+        "award_key"
+      ],
+      "any_attributes": [
+        "result_code",
+        "sme_awarded"
+      ]
+    },
+    {
+      "id": "contract",
+      "source": "awards.csv",
+      "kind": "primary",
+      "role": "contract",
+      "fields": [
+        "procedure_fk",
+        "contract_id"
+      ],
+      "any_attributes": [
+        "contract_id"
+      ]
+    },
+    {
+      "id": "procedure",
+      "source": "procedures.csv",
+      "kind": "primary",
+      "role": "procedure",
+      "fields": [
+        "procedure_key"
+      ],
+      "any_attributes": [
+        "procedure_type",
+        "contracting_system"
+      ]
+    },
+    {
+      "id": "procedure-carrier-lot",
+      "source": "lots.csv",
+      "kind": "primary",
+      "role": "procedure",
+      "fields": [
+        "procedure_fk"
+      ],
+      "exact_key": [
+        "procedure_fk"
+      ],
+      "all_joins": [
+        [
+          "out",
+          [
+            "lots.csv",
+            "lot_key"
+          ],
+          [
+            "lots.csv",
+            "lot_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "procedure-carrier-criterion",
+      "source": "awarding_criteria.csv",
+      "kind": "primary",
+      "role": "procedure",
+      "fields": [
+        "procedure_fk"
+      ],
+      "exact_key": [
+        "procedure_fk"
+      ],
+      "all_joins": [
+        [
+          "out",
+          [
+            "awarding_criteria.csv",
+            "criterion_key"
+          ],
+          [
+            "awarding_criteria.csv",
+            "criterion_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "lot",
+      "source": "lots.csv",
+      "kind": "primary",
+      "role": "lot",
+      "fields": [
+        "lot_key"
+      ],
+      "any_joins": [
+        [
+          "in",
+          [
+            "lots.csv",
+            "lot_key"
+          ],
+          [
+            "awards.csv",
+            "lot_key"
+          ]
+        ],
+        [
+          "out",
+          [
+            "lots.csv",
+            "lot_key"
+          ],
+          [
+            "lot_cpvs.csv",
+            "lot_fk"
+          ]
+        ],
+        [
+          "in",
+          [
+            "lots.csv",
+            "procedure_fk"
+          ],
+          [
+            "procedures.csv",
+            "procedure_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "buyer",
+      "source": "buyers.csv",
+      "kind": "primary",
+      "role": "buyer",
+      "fields": [
+        "buyer_key"
+      ],
+      "any_attributes": [
+        "buyer_name"
+      ]
+    },
+    {
+      "id": "buyer-address-link",
+      "source": "buyers.csv",
+      "kind": "primary",
+      "role": "buyer",
+      "fields": [
+        "buyer_key"
+      ],
+      "all_joins": [
+        [
+          "out",
+          [
+            "buyers.csv",
+            "address_fk"
+          ],
+          [
+            "buyer_addresses.csv",
+            "address_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "buyer-identifier-carrier",
+      "source": "buyer_identifiers.csv",
+      "kind": "primary",
+      "role": "buyer",
+      "fields": [
+        "buyer_fk"
+      ],
+      "exact_key": [
+        "buyer_fk"
+      ],
+      "all_joins": [
+        [
+          "out",
+          [
+            "buyer_identifiers.csv",
+            "identifier_key"
+          ],
+          [
+            "buyer_identifiers.csv",
+            "identifier_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "address",
+      "source": "buyer_addresses.csv",
+      "kind": "primary",
+      "role": "address",
+      "fields": [
+        "address_key"
+      ],
+      "any_attributes": [
+        "country"
+      ]
+    },
+    {
+      "id": "identifier",
+      "source": "buyer_identifiers.csv",
+      "kind": "primary",
+      "role": "buyer_identifier",
+      "fields": [
+        "identifier_key"
+      ],
+      "any_attributes": [
+        "scheme",
+        "identifier_value"
+      ]
+    },
+    {
+      "id": "winner",
+      "source": "winners.csv",
+      "kind": "primary",
+      "role": "winner",
+      "fields": [
+        "winner_key"
+      ],
+      "exact_key": [
+        "winner_key"
+      ]
+    },
+    {
+      "id": "criterion",
+      "source": "awarding_criteria.csv",
+      "kind": "primary",
+      "role": "criterion",
+      "fields": [
+        "criterion_key"
+      ],
+      "any_attributes": [
+        "description",
+        "weight"
+      ]
+    },
+    {
+      "id": "decision",
+      "source": "awards.csv",
+      "kind": "supporting",
+      "role": "award",
+      "fields": [
+        "award_key"
+      ],
+      "exact_key": [
+        "award_key"
+      ],
+      "any_attributes": [
+        "award_date"
+      ]
+    },
+    {
+      "id": "statistics",
+      "source": "awards.csv",
+      "kind": "supporting",
+      "role": "award",
+      "fields": [
+        "award_key"
+      ],
+      "exact_key": [
+        "award_key"
+      ],
+      "any_attributes": [
+        "received_tenders"
+      ]
+    },
+    {
+      "id": "payable",
+      "source": "awards.csv",
+      "kind": "supporting",
+      "role": "award",
+      "fields": [
+        "award_key"
+      ],
+      "exact_key": [
+        "award_key"
+      ],
+      "any_attributes": [
+        "payable_amount",
+        "currency"
+      ]
+    },
+    {
+      "id": "tax-exclusive",
+      "source": "awards.csv",
+      "kind": "supporting",
+      "role": "award",
+      "fields": [
+        "award_key"
+      ],
+      "exact_key": [
+        "award_key"
+      ],
+      "any_attributes": [
+        "tax_exclusive_amount",
+        "tax_exclusive_currency"
+      ]
+    },
+    {
+      "id": "award-winner-relationship",
+      "source": "awards.csv",
+      "kind": "supporting",
+      "role": "award",
+      "fields": [
+        "award_key"
+      ],
+      "exact_key": [
+        "award_key"
+      ],
+      "all_joins": [
+        [
+          "out",
+          [
+            "awards.csv",
+            "winner_fk"
+          ],
+          [
+            "winners.csv",
+            "winner_key"
+          ]
+        ],
+        [
+          "in",
+          [
+            "awards.csv",
+            "award_key"
+          ],
+          [
+            "awards.csv",
+            "award_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "buyer-role",
+      "source": "buyers.csv",
+      "kind": "supporting",
+      "role": "buyer",
+      "fields": [
+        "buyer_key"
+      ],
+      "exact_key": [
+        "buyer_key"
+      ],
+      "all_joins": [
+        [
+          "in",
+          [
+            "buyers.csv",
+            "buyer_key"
+          ],
+          [
+            "procedures.csv",
+            "buyer_fk"
+          ]
+        ],
+        [
+          "out",
+          [
+            "buyers.csv",
+            "buyer_key"
+          ],
+          [
+            "buyers.csv",
+            "buyer_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "procedure-buyer-role",
+      "source": "procedures.csv",
+      "kind": "supporting",
+      "role": "procedure",
+      "fields": [
+        "procedure_key"
+      ],
+      "exact_key": [
+        "procedure_key"
+      ],
+      "all_joins": [
+        [
+          "in",
+          [
+            "procedures.csv",
+            "procedure_key"
+          ],
+          [
+            "procedures.csv",
+            "procedure_key"
+          ]
+        ],
+        [
+          "out",
+          [
+            "procedures.csv",
+            "buyer_fk"
+          ],
+          [
+            "buyers.csv",
+            "buyer_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "procedure-identifier",
+      "source": "procedures.csv",
+      "kind": "supporting",
+      "role": "procedure",
+      "fields": [
+        "procedure_key"
+      ],
+      "exact_key": [
+        "procedure_key"
+      ],
+      "any_attributes": [
+        "procedure_id"
+      ],
+      "all_joins": [
+        [
+          "in",
+          [
+            "procedures.csv",
+            "procedure_key"
+          ],
+          [
+            "procedures.csv",
+            "procedure_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "procedure-nature",
+      "source": "procedures.csv",
+      "kind": "supporting",
+      "role": "procedure",
+      "fields": [
+        "procedure_key"
+      ],
+      "exact_key": [
+        "procedure_key"
+      ],
+      "any_attributes": [
+        "nature"
+      ],
+      "all_joins": [
+        [
+          "in",
+          [
+            "procedures.csv",
+            "procedure_key"
+          ],
+          [
+            "procedures.csv",
+            "procedure_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "lot-identifier",
+      "source": "lots.csv",
+      "kind": "supporting",
+      "role": "lot",
+      "fields": [
+        "lot_key"
+      ],
+      "exact_key": [
+        "lot_key"
+      ],
+      "any_attributes": [
+        "lot_id"
+      ],
+      "all_joins": [
+        [
+          "in",
+          [
+            "lots.csv",
+            "lot_key"
+          ],
+          [
+            "lots.csv",
+            "lot_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "lot-classification",
+      "source": "lot_cpvs.csv",
+      "kind": "supporting",
+      "role": "lot",
+      "fields": [
+        "lot_fk"
+      ],
+      "exact_key": [
+        "lot_fk"
+      ],
+      "any_attributes": [
+        "cpv"
+      ],
+      "all_joins": [
+        [
+          "in",
+          [
+            "lot_cpvs.csv",
+            "lot_fk"
+          ],
+          [
+            "lots.csv",
+            "lot_key"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "award-join-only-bridge",
+      "source": "awards.csv",
+      "kind": "supporting",
+      "role": "award",
+      "fields": [
+        "award_key"
+      ],
+      "exact_key": [
+        "award_key"
+      ],
+      "no_attributes": true,
+      "all_joins": [
+        [
+          "in",
+          [
+            "awards.csv",
+            "award_key"
+          ],
+          [
+            "awards.csv",
+            "award_key"
+          ]
+        ],
+        [
+          "out",
+          [
+            "awards.csv",
+            "award_key"
+          ],
+          [
+            "awards.csv",
+            "award_key"
+          ]
+        ]
+      ]
+    }
+  ]
+}

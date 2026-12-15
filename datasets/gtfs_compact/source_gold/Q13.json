@@ -1,0 +1,50 @@
+{
+  "id": "Q13",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "Return the identities of all access points (GTFS location type 2) and their existing parent stations (location type 1), joined using the parent_station source field. Exclude accesses without a valid parent station.",
+  "parameters": {},
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "access",
+      "station"
+    ],
+    "distinct": true
+  },
+  "row_count": 4,
+  "rows": [
+    [
+      [
+        "acc_4_1_1"
+      ],
+      [
+        "est_90_21"
+      ]
+    ],
+    [
+      [
+        "acc_4_1_1040"
+      ],
+      [
+        "est_90_21"
+      ]
+    ],
+    [
+      [
+        "acc_4_1_1043"
+      ],
+      [
+        "est_90_21"
+      ]
+    ],
+    [
+      [
+        "acc_4_1_1044"
+      ],
+      [
+        "est_90_21"
+      ]
+    ]
+  ]
+}

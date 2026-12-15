@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "description": "Compact fixture; original reviewed sequence policy applied only to selected complete trips.",
+  "operations": [
+    {
+      "operation": "normalize_integer",
+      "input": "InputData/shapes.csv",
+      "output": "shapes.csv",
+      "column": "shape_pt_sequence",
+      "integer_column": "normalized_shape_pt_sequence",
+      "unique_key": [
+        "shape_id",
+        "shape_pt_sequence"
+      ]
+    },
+    {
+      "operation": "normalize_integer",
+      "input": "InputData/stop_times.csv",
+      "output": "stop_times.csv",
+      "column": "stop_sequence",
+      "integer_column": "normalized_stop_sequence",
+      "iri_column": "iri_stop_sequence",
+      "unique_key": [
+        "trip_id",
+        "stop_sequence"
+      ],
+      "missing_policy": {
+        "kind": "unique_earliest_before_contiguous",
+        "group": "trip_id",
+        "order_column": "arrival_time",
+        "fill": "0.0",
+        "approval": "TENTATIVELY_ACCEPTED_REVERSIBLE",
+        "approval_date": "2026-10-14",
+        "review_before_final_freeze": true,
+        "approval_note": "Tentative acceptance of 130 strictly checked initial sequence imputations; reversible on later review. Original CSV untouched. Does not approve the complete reference."
+      }
+    },
+    {
+      "operation": "distinct_sorted",
+      "input": "InputData/shapes.csv",
+      "output": "shape_index.csv",
+      "column": "shape_id"
+    },
+    {
+      "operation": "union_distinct_sorted",
+      "inputs": [
+        "InputData/calendar.csv",
+        "InputData/calendar_dates.csv"
+      ],
+      "output": "services.csv",
+      "column": "service_id"
+    },
+    {
+      "operation": "filter_equals",
+      "input": "InputData/stops.csv",
+      "output": "stops_stop.csv",
+      "column": "location_type",
+      "value": "0"
+    },
+    {
+      "operation": "filter_equals",
+      "input": "InputData/stops.csv",
+      "output": "stops_station.csv",
+      "column": "location_type",
+      "value": "1"
+    },
+    {
+      "operation": "filter_equals",
+      "input": "InputData/stops.csv",
+      "output": "stops_entrance.csv",
+      "column": "location_type",
+      "value": "2"
+    }
+  ]
+}

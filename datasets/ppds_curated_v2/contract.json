@@ -1,0 +1,99 @@
+{
+  "protocol": "pq-rc1-provisional",
+  "gold_release": "ppds-curated-v2-privacy",
+  "path_base": ".",
+  "source": {
+    "root": "InputData",
+    "format": "csv"
+  },
+  "annotation_file": "annotations.yaml",
+  "instance_file": "instances.json",
+  "gold_root": "source_gold",
+  "eligible_cqs": [
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10"
+  ],
+  "field_semantics": {
+    "Q01": {
+      "award": "identity",
+      "award_date": "lexical"
+    },
+    "Q02": {
+      "lot": "identity",
+      "received_tenders": "numeric"
+    },
+    "Q03": {
+      "award": "identity",
+      "lot": "identity"
+    },
+    "Q04": {
+      "procedure_id": "lexical",
+      "lot_id": "lexical"
+    },
+    "Q05": {
+      "buyer": "identity",
+      "buyer_name": "lexical",
+      "scheme": "lexical",
+      "identifier_value": "lexical",
+      "country": "lexical"
+    },
+    "Q06": {
+      "winning_smes": "numeric"
+    },
+    "Q07": {
+      "award": "identity",
+      "payable_amount": "numeric",
+      "currency": "lexical"
+    },
+    "Q08": {
+      "procedure_id": "lexical",
+      "contract_id": "lexical",
+      "nature": "lexical",
+      "description": "lexical",
+      "weight": "numeric"
+    },
+    "Q09": {
+      "procedure_id": "lexical",
+      "procedure_type": "lexical",
+      "contracting_system": "lexical"
+    },
+    "Q10": {
+      "award": "identity",
+      "lot": "identity",
+      "payable_amount": "numeric",
+      "currency": "lexical"
+    }
+  },
+  "pq6": {
+    "status": "not_applicable",
+    "reason": "Answers contain source identities, literal values and a scalar count."
+  },
+  "candidate_evaluation": {
+    "default_planner": {
+      "engine": "provenance",
+      "backend": "sparql"
+    },
+    "planners": {
+      "Q05": {
+        "backend": "indexed"
+      },
+      "Q06": {
+        "backend": "indexed"
+      },
+      "Q08": {
+        "backend": "indexed"
+      },
+      "Q09": {
+        "backend": "indexed"
+      }
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "release": "ppds-curated-v2-privacy",
+  "questions": [
+    {
+      "id": "Q01",
+      "question": "What award decision date is recorded for each tender result?",
+      "primary_parameters": {}
+    },
+    {
+      "id": "Q02",
+      "question": "How many tenders were recorded as received for each explicitly linked lot?",
+      "primary_parameters": {}
+    },
+    {
+      "id": "Q03",
+      "question": "Which recorded tender results explicitly refer to which declared lots?",
+      "primary_parameters": {}
+    },
+    {
+      "id": "Q04",
+      "question": "Which procedures have explicitly declared lots, and which lot identifiers do they contain?",
+      "primary_parameters": {}
+    },
+    {
+      "id": "Q05",
+      "question": "Which identifier schemes, identifier values, and countries are recorded for each buyer in this snapshot?",
+      "primary_parameters": {}
+    },
+    {
+      "id": "Q06",
+      "question": "How many distinct winning parties are explicitly marked as SMEs in the December 2020 award results in this snapshot?",
+      "primary_parameters": {
+        "start_date": "2020-12-01T00:00:00",
+        "end_date_exclusive": "2021-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "Q07",
+      "question": "What payable amount and currency are recorded for each December 2020 award result in this snapshot?",
+      "primary_parameters": {
+        "start_date": "2020-12-01T00:00:00",
+        "end_date_exclusive": "2021-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "Q08",
+      "question": "Which procedure-level awarding criteria and weights are recorded for procedures with December 2020 award results, alongside the reported contract identifier and contract nature code?",
+      "primary_parameters": {
+        "start_date": "2020-12-01T00:00:00",
+        "end_date_exclusive": "2021-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "Q09",
+      "question": "What procedure type and contracting system codes are recorded for folders with a tender result in this snapshot?",
+      "primary_parameters": {}
+    },
+    {
+      "id": "Q10",
+      "question": "Which award results explicitly link to a lot directly classified under CPV 34136000, and what are their recorded payable amounts and currencies?",
+      "primary_parameters": {}
+    }
+  ]
+}

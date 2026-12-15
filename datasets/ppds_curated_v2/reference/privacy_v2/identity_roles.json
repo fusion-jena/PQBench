@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "epo_ppds_curated",
+  "dataset_version": "v2",
+  "roles": [
+    {
+      "id": "award",
+      "tables": [
+        "awards.csv"
+      ],
+      "key": [
+        "award_key"
+      ],
+      "cardinality": "record",
+      "reference": [],
+      "context_columns": [
+        "award_date",
+        "received_tenders",
+        "lot_key",
+        "winner_fk",
+        "sme_awarded",
+        "payable_amount",
+        "currency",
+        "tax_exclusive_amount",
+        "tax_exclusive_currency",
+        "result_code"
+      ]
+    },
+    {
+      "id": "lot",
+      "tables": [
+        "lots.csv"
+      ],
+      "key": [
+        "lot_key"
+      ],
+      "cardinality": "record",
+      "reference": [],
+      "context_columns": [
+        "lot_id",
+        "procedure_fk"
+      ]
+    },
+    {
+      "id": "procedure",
+      "tables": [
+        "procedures.csv"
+      ],
+      "key": [
+        "procedure_key"
+      ],
+      "cardinality": "record",
+      "reference": [],
+      "context_columns": [
+        "procedure_id",
+        "nature",
+        "procedure_type",
+        "contracting_system",
+        "buyer_fk"
+      ]
+    },
+    {
+      "id": "buyer",
+      "tables": [
+        "buyers.csv"
+      ],
+      "key": [
+        "buyer_key"
+      ],
+      "cardinality": "record",
+      "reference": [],
+      "context_columns": [
+        "buyer_name",
+        "address_fk"
+      ]
+    },
+    {
+      "id": "address",
+      "tables": [
+        "buyer_addresses.csv"
+      ],
+      "key": [
+        "address_key"
+      ],
+      "cardinality": "record",
+      "reference": [],
+      "context_columns": [
+        "country"
+      ]
+    },
+    {
+      "id": "buyer_identifier",
+      "tables": [
+        "buyer_identifiers.csv"
+      ],
+      "key": [
+        "identifier_key"
+      ],
+      "cardinality": "record",
+      "reference": [],
+      "context_columns": [
+        "scheme",
+        "identifier_value",
+        "buyer_fk"
+      ]
+    },
+    {
+      "id": "winner",
+      "tables": [
+        "winners.csv"
+      ],
+      "key": [
+        "winner_key"
+      ],
+      "cardinality": "record",
+      "reference": [],
+      "context_columns": []
+    },
+    {
+      "id": "criterion",
+      "tables": [
+        "awarding_criteria.csv"
+      ],
+      "key": [
+        "criterion_key"
+      ],
+      "cardinality": "record",
+      "reference": [],
+      "context_columns": [
+        "description",
+        "weight",
+        "procedure_fk"
+      ]
+    },
+    {
+      "id": "contract",
+      "tables": [
+        "awards.csv"
+      ],
+      "key": [
+        "procedure_fk",
+        "contract_id"
+      ],
+      "cardinality": "group",
+      "reference": [],
+      "context_columns": []
+    }
+  ],
+  "notes": [
+    "Provisional independent source-entity population, not a required ontology pattern. Contract identity is scoped by procedure and reported contract ID, not award row; winner identity uses opaque source keys. Buyer and address records are folder-scoped; no external deduplication.",
+    "Award decision date, received-tender count, winner/SME role, monetary values, procedure nature, lot purpose and technical identifier representations are source information or reference components, not additional independently required population identities. This revises the earlier pilot treatment of submission statistics and classification; classification_key identifies a source assertion only.",
+    "Reference selectors intentionally empty: the generic selector API cannot distinguish equal-key reference components or resolve carrier FK aliases. Use reference_correspondence_spec.json for this frozen reference audit only; candidate alignment and metric integration remain unverified.",
+    "Buyer identifier records are included as source-scoped records; inline representations in alternative graphs require separate correspondence evidence, not automatic absence."
+  ]
+}

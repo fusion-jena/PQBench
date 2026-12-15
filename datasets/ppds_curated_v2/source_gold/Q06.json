@@ -1,0 +1,28 @@
+{
+  "id": "Q06",
+  "gold_release": "ppds-curated-v2-privacy",
+  "question": "How many distinct winning parties are explicitly marked as SMEs in the December 2020 award results in this snapshot?",
+  "parameters": {
+    "start_date": "2020-12-01T00:00:00",
+    "end_date_exclusive": "2021-01-01T00:00:00"
+  },
+  "answer_specification": {
+    "kind": "scalar",
+    "select": [
+      "winning_smes"
+    ],
+    "aggregate": [
+      {
+        "name": "winning_smes",
+        "function": "count_distinct",
+        "of": "winner"
+      }
+    ]
+  },
+  "row_count": 1,
+  "rows": [
+    [
+      7
+    ]
+  ]
+}

@@ -1,0 +1,308 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "epo_ppds_curated",
+  "dataset_version": "v2",
+  "scope": "Frozen reference-only subject correspondence; supporting components are not population entities or duplicate identifiers.",
+  "selectors": [
+    {
+      "source": "awarding_criteria.csv",
+      "template": "https://example.org/kgc/ppds/resource/criterion/{criterion_key}",
+      "classes": [
+        "epo:AwardCriterion"
+      ],
+      "kind": "primary",
+      "component": "criterion",
+      "anchor_role": "criterion",
+      "anchor_fields": [
+        "criterion_key"
+      ]
+    },
+    {
+      "source": "awarding_criteria.csv",
+      "template": "https://example.org/kgc/ppds/resource/procedure/{procedure_fk}",
+      "classes": [
+        "epo:Procedure"
+      ],
+      "kind": "primary",
+      "component": "procedure",
+      "anchor_role": "procedure",
+      "anchor_fields": [
+        "procedure_fk"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "template": "https://example.org/kgc/ppds/resource/award/{award_key}",
+      "classes": [
+        "epo:LotAwardOutcome"
+      ],
+      "kind": "primary",
+      "component": "award",
+      "anchor_role": "award",
+      "anchor_fields": [
+        "award_key"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "template": "https://example.org/kgc/ppds/resource/contract/{procedure_fk}/{contract_id}",
+      "classes": [
+        "epo:Contract"
+      ],
+      "kind": "primary",
+      "component": "contract",
+      "anchor_role": "contract",
+      "anchor_fields": [
+        "procedure_fk",
+        "contract_id"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "template": "https://example.org/kgc/ppds/resource/decision/{award_key}",
+      "classes": [
+        "epo:AwardDecision"
+      ],
+      "kind": "supporting",
+      "component": "decision",
+      "anchor_role": "award",
+      "anchor_fields": [
+        "award_key"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "template": "https://example.org/kgc/ppds/resource/payable/{award_key}",
+      "classes": [
+        "ppds:ReportedPayableValue"
+      ],
+      "kind": "supporting",
+      "component": "payable",
+      "anchor_role": "award",
+      "anchor_fields": [
+        "award_key"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "template": "https://example.org/kgc/ppds/resource/statistics/{award_key}",
+      "classes": [
+        "epo:SubmissionStatisticalInformation"
+      ],
+      "kind": "supporting",
+      "component": "statistics",
+      "anchor_role": "award",
+      "anchor_fields": [
+        "award_key"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "template": "https://example.org/kgc/ppds/resource/tax-exclusive/{award_key}",
+      "classes": [
+        "ppds:ReportedTaxExclusiveValue"
+      ],
+      "kind": "supporting",
+      "component": "tax-exclusive",
+      "anchor_role": "award",
+      "anchor_fields": [
+        "award_key"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "template": "https://example.org/kgc/ppds/resource/tender-outcome/{award_key}",
+      "classes": [
+        "epo:TenderAwardOutcome"
+      ],
+      "kind": "supporting",
+      "component": "tender-outcome",
+      "anchor_role": "award",
+      "anchor_fields": [
+        "award_key"
+      ]
+    },
+    {
+      "source": "awards.csv",
+      "template": "https://example.org/kgc/ppds/resource/winner-role/{award_key}",
+      "classes": [
+        "epo:Winner"
+      ],
+      "kind": "supporting",
+      "component": "winner-role",
+      "anchor_role": "award",
+      "anchor_fields": [
+        "award_key"
+      ]
+    },
+    {
+      "source": "buyer_addresses.csv",
+      "template": "https://example.org/kgc/ppds/resource/address/{address_key}",
+      "classes": [
+        "locn:Address"
+      ],
+      "kind": "primary",
+      "component": "address",
+      "anchor_role": "address",
+      "anchor_fields": [
+        "address_key"
+      ]
+    },
+    {
+      "source": "buyer_identifiers.csv",
+      "template": "https://example.org/kgc/ppds/resource/buyer-identifier/{identifier_key}",
+      "classes": [
+        "adms:Identifier"
+      ],
+      "kind": "primary",
+      "component": "buyer-identifier",
+      "anchor_role": "buyer_identifier",
+      "anchor_fields": [
+        "identifier_key"
+      ]
+    },
+    {
+      "source": "buyer_identifiers.csv",
+      "template": "https://example.org/kgc/ppds/resource/buyer/{buyer_fk}",
+      "classes": [
+        "org:Organization"
+      ],
+      "kind": "primary",
+      "component": "buyer",
+      "anchor_role": "buyer",
+      "anchor_fields": [
+        "buyer_fk"
+      ]
+    },
+    {
+      "source": "buyers.csv",
+      "template": "https://example.org/kgc/ppds/resource/buyer/{buyer_key}",
+      "classes": [
+        "org:Organization"
+      ],
+      "kind": "primary",
+      "component": "buyer",
+      "anchor_role": "buyer",
+      "anchor_fields": [
+        "buyer_key"
+      ]
+    },
+    {
+      "source": "lot_cpvs.csv",
+      "template": "https://example.org/kgc/ppds/resource/purpose/{lot_fk}",
+      "classes": [
+        "epo:Purpose"
+      ],
+      "kind": "supporting",
+      "component": "purpose",
+      "anchor_role": "lot",
+      "anchor_fields": [
+        "lot_fk"
+      ]
+    },
+    {
+      "source": "lots.csv",
+      "template": "https://example.org/kgc/ppds/resource/lot-identifier/{lot_key}",
+      "classes": [
+        "adms:Identifier"
+      ],
+      "kind": "supporting",
+      "component": "lot-identifier",
+      "anchor_role": "lot",
+      "anchor_fields": [
+        "lot_key"
+      ]
+    },
+    {
+      "source": "lots.csv",
+      "template": "https://example.org/kgc/ppds/resource/lot/{lot_key}",
+      "classes": [
+        "epo:Lot"
+      ],
+      "kind": "primary",
+      "component": "lot",
+      "anchor_role": "lot",
+      "anchor_fields": [
+        "lot_key"
+      ]
+    },
+    {
+      "source": "lots.csv",
+      "template": "https://example.org/kgc/ppds/resource/procedure/{procedure_fk}",
+      "classes": [
+        "epo:Procedure"
+      ],
+      "kind": "primary",
+      "component": "procedure",
+      "anchor_role": "procedure",
+      "anchor_fields": [
+        "procedure_fk"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "template": "https://example.org/kgc/ppds/resource/buyer-role/{procedure_key}",
+      "classes": [
+        "epo:Buyer"
+      ],
+      "kind": "supporting",
+      "component": "buyer-role",
+      "anchor_role": "procedure",
+      "anchor_fields": [
+        "procedure_key"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "template": "https://example.org/kgc/ppds/resource/contract-term/{procedure_key}",
+      "classes": [
+        "epo:ContractTerm"
+      ],
+      "kind": "supporting",
+      "component": "contract-term",
+      "anchor_role": "procedure",
+      "anchor_fields": [
+        "procedure_key"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "template": "https://example.org/kgc/ppds/resource/procedure-identifier/{procedure_key}",
+      "classes": [
+        "adms:Identifier"
+      ],
+      "kind": "supporting",
+      "component": "procedure-identifier",
+      "anchor_role": "procedure",
+      "anchor_fields": [
+        "procedure_key"
+      ]
+    },
+    {
+      "source": "procedures.csv",
+      "template": "https://example.org/kgc/ppds/resource/procedure/{procedure_key}",
+      "classes": [
+        "epo:Procedure"
+      ],
+      "kind": "primary",
+      "component": "procedure",
+      "anchor_role": "procedure",
+      "anchor_fields": [
+        "procedure_key"
+      ]
+    },
+    {
+      "source": "winners.csv",
+      "template": "https://example.org/kgc/ppds/resource/winner/{winner_key}",
+      "classes": [
+        "foaf:Agent"
+      ],
+      "kind": "primary",
+      "component": "winner",
+      "anchor_role": "winner",
+      "anchor_fields": [
+        "winner_key"
+      ]
+    }
+  ]
+}

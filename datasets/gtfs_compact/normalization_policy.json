@@ -1,0 +1,67 @@
+{
+  "release_candidate": "gtfs-madrid-compact-rc1",
+  "decision_basis": "user-approved source-grounded information needs",
+  "approved_for_source_answer_interpretation": true,
+  "original_source_data_must_remain_unchanged": true,
+  "policies": {
+    "wheelchair_boarding_0": {
+      "status": "approved",
+      "meaning": "preserve source GTFS code 0 as unknown; no inferred inheritance",
+      "applicable_questions": [
+        "Q03"
+      ]
+    },
+    "gtfs_time_over_24h": {
+      "status": "approved",
+      "meaning": "parse as elapsed clock time after original service-day midnight, not modulo 24",
+      "applicable_questions": [
+        "Q08",
+        "Q10",
+        "Q14",
+        "Q17"
+      ]
+    },
+    "missing_initial_stop_sequence": {
+      "status": "approved_for_this_source_fixture",
+      "source_column": "stop_times.csv stop_sequence",
+      "original_missing_value": "",
+      "prepared_numeric_order_value": "0.0",
+      "documented_source_operation": "unique_earliest_before_contiguous",
+      "asserted_missing_rows": 18,
+      "reversibility": "retain original empty source field and verify candidate normalized value by row identity",
+      "preparation_manifest": "source_preparation.json",
+      "note": "The source-preparation v1 manifest remains historically marked TENTATIVELY_ACCEPTED_REVERSIBLE. This reviewed RC1 decision supersedes its tentative interpretation for RC1 without rewriting the historical preparation record."
+    },
+    "q14_global_sort": {
+      "status": "approved",
+      "order_by": [
+        {
+          "by": "sequence",
+          "direction": "asc"
+        }
+      ],
+      "ties_unordered": true,
+      "meaning": "only numeric stop_sequence ascending globally; do not impose Trip-ID secondary order"
+    },
+    "q12_all_route_domain": {
+      "status": "approved",
+      "source_relation": "routes.csv",
+      "include_zero_count": true,
+      "meaning": "all distinct source Route identities; distinct qualifying Stops per Route"
+    },
+    "q13_parent": {
+      "status": "approved",
+      "require_existing_parent": true,
+      "require_location_type": 1,
+      "unmatched_access_policy": "exclude"
+    }
+  },
+  "evaluation_protocol": {
+    "status": "provisional_pending_scoring_design",
+    "coverage_definition": "proportion of source-grounded CQs for which the candidate KG preserves sufficient information",
+    "answer_accuracy_definition": "source-aligned answer agreement, conditional on demonstrable answerability",
+    "evaluator_limitation_handling": "unresolved or unsupported query planner must not automatically be counted as missing KG information",
+    "q15": "representation-dependent diagnostic, excluded from source-grounded score",
+    "notes": "Thresholds and partial-credit scoring are not frozen by this document."
+  }
+}

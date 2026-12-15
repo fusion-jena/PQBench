@@ -1,0 +1,24 @@
+{
+  "id": "Q07",
+  "gold_release": "gtfs-madrid-compact-rc1",
+  "status": "generated_reviewed_source_gold_pending_release_validation",
+  "question": "Which distinct stops served by trips on route 4__1___ have wheelchair-boarding code 1 (accessible)? Return each matching stop identity once.",
+  "parameters": {
+    "route_id": "4__1___"
+  },
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "stop"
+    ],
+    "distinct": true
+  },
+  "row_count": 1,
+  "rows": [
+    [
+      [
+        "par_4_12"
+      ]
+    ]
+  ]
+}

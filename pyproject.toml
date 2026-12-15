@@ -1,0 +1,49 @@
+[project]
+name = "kgc-eval-pipeline"
+version = "0.1.0"
+description = "Evaluation pipeline for KG construction from semi-structured data"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.1",
+    "scipy>=1.9",
+    "rdflib",
+    "openpyxl",
+    "pydantic>=2.7,<3",
+    "typer>=0.16",
+    "pyyaml",
+    "numpy",
+    "jinja2",
+    "morph-kgc==2.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[project.scripts]
+kgc-bench = "kgc_eval.benchmark_cli:app"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+kgc_eval = ["RiotValidator.java", "EntailmentProbe.java", "rml_compiler/templates/*.j2"]
+
+[tool.pytest.ini_options]
+addopts = "-m 'not integration and not external'"
+testpaths = ["tests"]
+pythonpath = ["src"]
+markers = [
+    "integration: local compilation, materialization, task or graph checks",
+    "external: requires external tools or saved runs",
+]
+filterwarnings = [
+    "ignore::pyparsing.exceptions.PyparsingDeprecationWarning:rdflib.plugins.sparql.parser",
+    "ignore::pyparsing.exceptions.PyparsingDeprecationWarning:pyparsing.util",
+]

@@ -1,0 +1,68 @@
+{
+  "id": "Q09",
+  "gold_release": "ppds-curated-v2-privacy",
+  "question": "What procedure type and contracting system codes are recorded for folders with a tender result in this snapshot?",
+  "parameters": {},
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "procedure_id",
+      "procedure_type",
+      "contracting_system"
+    ],
+    "distinct": true
+  },
+  "row_count": 10,
+  "rows": [
+    [
+      "30/19",
+      "2",
+      "0"
+    ],
+    [
+      "DEA-544/2019",
+      "4",
+      "0"
+    ],
+    [
+      "5000008427",
+      "100",
+      "3"
+    ],
+    [
+      "300/2020/00209",
+      "1",
+      "1"
+    ],
+    [
+      "SP13820000219",
+      "1",
+      "0"
+    ],
+    [
+      "Conpat1/2020",
+      "1",
+      "0"
+    ],
+    [
+      "DUMMY-BUYER-ID-013-2020/000158-PAA",
+      "9",
+      "4"
+    ],
+    [
+      "2020CON00276",
+      "1",
+      "0"
+    ],
+    [
+      "561770M",
+      "9",
+      "0"
+    ],
+    [
+      "449/20",
+      "3",
+      "0"
+    ]
+  ]
+}

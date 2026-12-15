@@ -1,0 +1,49 @@
+{
+  "id": "Q10",
+  "gold_release": "ppds-curated-v2-privacy",
+  "question": "Which award results explicitly link to a lot directly classified under CPV 34136000, and what are their recorded payable amounts and currencies?",
+  "parameters": {},
+  "answer_specification": {
+    "kind": "rows",
+    "select": [
+      "award",
+      "lot",
+      "payable_amount",
+      "currency"
+    ],
+    "distinct": true
+  },
+  "row_count": 3,
+  "rows": [
+    [
+      [
+        "6565138-1"
+      ],
+      [
+        "6565138-1"
+      ],
+      "7390",
+      "EUR"
+    ],
+    [
+      [
+        "6565138-2"
+      ],
+      [
+        "6565138-2"
+      ],
+      "13990",
+      "EUR"
+    ],
+    [
+      [
+        "6565138-3"
+      ],
+      [
+        "6565138-3"
+      ],
+      "15125",
+      "EUR"
+    ]
+  ]
+}

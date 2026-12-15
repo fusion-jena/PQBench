@@ -1,0 +1,70 @@
+schema_version: '1.0'
+id: epo_ppds_curated
+version: v2
+status: provisional
+sources:
+- datasets/ppds_curated_v2/InputData/awarding_criteria.csv
+- datasets/ppds_curated_v2/InputData/awards.csv
+- datasets/ppds_curated_v2/InputData/buyer_addresses.csv
+- datasets/ppds_curated_v2/InputData/buyer_identifiers.csv
+- datasets/ppds_curated_v2/InputData/buyers.csv
+- datasets/ppds_curated_v2/InputData/lot_cpvs.csv
+- datasets/ppds_curated_v2/InputData/lots.csv
+- datasets/ppds_curated_v2/InputData/procedures.csv
+- datasets/ppds_curated_v2/InputData/winners.csv
+mapping_specification: docs/BLINKG_MAPPING_FORMAT.md
+context:
+  metadata: []
+  publications: []
+ontology_sets:
+  epo:
+    ontologies:
+    - datasets/ppds_curated_v2/epo/official/ePO_core.ttl
+    - datasets/ppds_curated_v2/epo/official/ePO_core_restrictions.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/cccev.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/person.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/locn.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/org.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/time.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/adms.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/eli.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/dcterms.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/skos.ttl
+    - datasets/ppds_curated_v2/epo/ontologies/foaf.ttl
+    - datasets/ppds_curated_v2/reference/ppds_evidence.ttl
+    - datasets/ppds_curated_v2/reference/code_lists.ttl
+    documentation: []
+    reference:
+      mapping: datasets/ppds_curated_v2/reference/reference_mapping.csv
+      executable_mapping: datasets/ppds_curated_v2/reference/reference_mapping.csv
+      graph: datasets/ppds_curated_v2/reference/materialized.ttl
+      provenance: datasets/ppds_curated_v2/reference/privacy_v2/registration_provenance.json
+      status: provisional
+      note: Curated CSV projection with augmented ePO 5.2.0; source-evidence extension
+        and code-list projection supplied to all target candidates. Synthetic buyer
+        identifiers; v2 audits pending. Strict CS2 undefined.
+    task_line_endings:
+      questions.json: crlf
+      mapping_format.md: crlf
+      data/awarding_criteria.csv: crlf
+      data/awards.csv: crlf
+      data/buyer_addresses.csv: crlf
+      data/buyer_identifiers.csv: crlf
+      data/buyers.csv: crlf
+      data/lot_cpvs.csv: crlf
+      data/lots.csv: crlf
+      data/procedures.csv: crlf
+      data/winners.csv: crlf
+      ontologies/ppds_evidence.ttl: crlf
+      ontologies/code_lists.ttl: crlf
+evaluation:
+  cq_contract: datasets/ppds_curated_v2/contract.json
+  source_reference_spec: datasets/ppds_curated_v2/reference/privacy_v2/required_source_references.json
+  identity_spec: datasets/ppds_curated_v2/reference/privacy_v2/identity_roles.json
+  population_policy: datasets/ppds_curated_v2/reference/privacy_v2/population_component_policy.json
+  relationship_policy: datasets/ppds_curated_v2/reference/privacy_v2/relationship_policy.json
+  import_registry: datasets/ppds_curated_v2/epo/reasoning_import_registry.json
+  reference_dependencies:
+  - datasets/ppds_curated_v2/reference/prefixes.ttl
+  - datasets/ppds_curated_v2/reference/codebooks.json
+  - datasets/ppds_curated_v2/reference/privacy_v2/reference_correspondence_spec.json

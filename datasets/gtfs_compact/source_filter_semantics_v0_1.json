@@ -1,0 +1,26 @@
+{
+  "version": "0.1",
+  "dataset_id": "BLINKG-GTFS-Madrid-Scenario2",
+  "status": "provisional_source_semantics_not_frozen_gold",
+  "description": "Explicit source-only comparison types and reproducible parameter scenarios. These are not RDF datatype commitments; candidate RDF types come from each BLINKG mapping.",
+  "source_types": {
+    "stops.csv stop_lat": "decimal",
+    "stops.csv stop_lon": "decimal",
+    "calendar_dates.csv date": "iso_date",
+    "calendar_dates.csv exception_type": "source_code"
+  },
+  "scenarios": {
+    "Q02": [
+      {"latitude_threshold": "40.45", "longitude_threshold": "-3.70"},
+      {"latitude_threshold": "99", "longitude_threshold": "99"}
+    ],
+    "Q05": [
+      {"after_date": "2017-07-01"},
+      {"after_date": "2018-01-01"}
+    ]
+  },
+  "unresolved_review_decisions": {
+    "Q02": "Provisional interpretation requires BOTH stop_lat > latitude_threshold AND stop_lon > longitude_threshold. Upstream SPARQL filtered latitude alone.",
+    "Q05": "Provisional interpretation uses calendar_dates.csv exception_type=1 and strictly date > after_date, rather than a calendar.start_date notion of service creation."
+  }
+}

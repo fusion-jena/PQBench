@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "id": "gtfs_madrid_compact",
+  "version": "rc1",
+  "status": "provisional",
+  "sources": [
+    "datasets/gtfs_compact/InputData/agency.csv",
+    "datasets/gtfs_compact/InputData/routes.csv",
+    "datasets/gtfs_compact/InputData/calendar.csv",
+    "datasets/gtfs_compact/InputData/calendar_dates.csv",
+    "datasets/gtfs_compact/InputData/feed_info.csv",
+    "datasets/gtfs_compact/InputData/trips.csv",
+    "datasets/gtfs_compact/InputData/stop_times.csv",
+    "datasets/gtfs_compact/InputData/stops.csv",
+    "datasets/gtfs_compact/InputData/shapes.csv",
+    "datasets/gtfs_compact/InputData/frequencies.csv"
+  ],
+  "mapping_specification": "docs/BLINKG_MAPPING_FORMAT.md",
+  "context": {
+    "metadata": [
+      "datasets/gtfs_compact/context/01_publisher.md",
+      "datasets/gtfs_compact/context/02_source_documentation.md"
+    ],
+    "publications": [
+      "datasets/gtfs_compact/context/03_applied_publication.md"
+    ]
+  },
+  "ontology_sets": {
+    "gtfs": {
+      "ontologies": [
+        "datasets/gtfs_compact/Ontologies/ontology_complete.ttl",
+        "datasets/gtfs_compact/Ontologies/skos_complete.ttl"
+      ],
+      "documentation": [
+        "datasets/gtfs_compact/context/04_ontology_documentation.md"
+      ],
+      "reference": {
+        "mapping": "datasets/gtfs_compact/MappingTable/gold.csv",
+        "graph": "datasets/gtfs_compact/reference_build/materialized.ttl",
+        "executable_mapping": "datasets/gtfs_compact/reference_mapping.csv",
+        "provenance": "datasets/gtfs_compact/reference_provenance.json",
+        "status": "provisional",
+        "note": "Operational BLINKG-derived reference, known omissions retained; compact review pending."
+      },
+      "task_line_endings": {
+        "questions.json": "crlf",
+        "mapping_format.md": "crlf",
+        "ontologies/ontology_complete.ttl": "crlf",
+        "ontologies/skos_complete.ttl": "crlf"
+      }
+    },
+    "transmodel": {
+      "task_line_endings": {
+        "questions.json": "crlf",
+        "mapping_format.md": "crlf"
+      },
+      "ontologies": [
+        "datasets/gtfs_compact/transmodel/tm-commons.ttl",
+        "datasets/gtfs_compact/transmodel/tm-facilities.ttl",
+        "datasets/gtfs_compact/transmodel/tm-fares.ttl",
+        "datasets/gtfs_compact/transmodel/tm-journeys.ttl",
+        "datasets/gtfs_compact/transmodel/tm-organisations.ttl"
+      ],
+      "documentation": []
+    }
+  },
+  "evaluation": {
+    "cq_contract": "datasets/gtfs_compact/cq_contract.json",
+    "normalization_policy": "datasets/gtfs_compact/normalization_policy.json",
+    "source_preparation": "datasets/gtfs_compact/source_preparation.json",
+    "identity_spec": "datasets/gtfs_compact/identity_roles.json",
+    "source_reference_spec": "datasets/gtfs_compact/required_source_references.json",
+    "relationship_policy": "datasets/gtfs_compact/relationship_policy.json",
+    "reference_dependencies": [
+      "datasets/gtfs_compact/sampling_report.json",
+      "datasets/gtfs_compact/source_filter_semantics_v0_1.json"
+    ]
+  }
+}

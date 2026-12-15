@@ -1,0 +1,276 @@
+{
+  "schema_version": "1.0",
+  "dataset_id": "gtfs_madrid_compact",
+  "dataset_version": "rc1",
+  "roles": [
+    {
+      "id": "agency",
+      "tables": [
+        "agency.csv"
+      ],
+      "key": [
+        "agency_id"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "agency.csv",
+          "fields": [
+            "agency_id"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "tables": [
+        "routes.csv"
+      ],
+      "key": [
+        "route_id"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "routes.csv",
+          "fields": [
+            "route_id"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trip",
+      "tables": [
+        "trips.csv"
+      ],
+      "key": [
+        "trip_id"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "trips.csv",
+          "fields": [
+            "trip_id"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "location",
+      "tables": [
+        "stops.csv"
+      ],
+      "key": [
+        "stop_id"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "stops.csv",
+          "fields": [
+            "stop_id"
+          ]
+        },
+        {
+          "source": "stops_stop.csv",
+          "fields": [
+            "stop_id"
+          ]
+        },
+        {
+          "source": "stops_station.csv",
+          "fields": [
+            "stop_id"
+          ]
+        },
+        {
+          "source": "stops_entrance.csv",
+          "fields": [
+            "stop_id"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shape",
+      "tables": [
+        "shapes.csv"
+      ],
+      "key": [
+        "shape_id"
+      ],
+      "cardinality": "group",
+      "reference": [
+        {
+          "source": "shape_index.csv",
+          "fields": [
+            "shape_id"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shape_point",
+      "tables": [
+        "shapes.csv"
+      ],
+      "key": [
+        "shape_id",
+        "shape_pt_sequence"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "shapes.csv",
+          "fields": [
+            "shape_id",
+            "shape_pt_sequence"
+          ]
+        }
+      ],
+      "context_columns": [
+        "shape_pt_sequence",
+        "shape_pt_lat",
+        "shape_pt_lon",
+        "shape_dist_traveled"
+      ]
+    },
+    {
+      "id": "service",
+      "tables": [
+        "calendar.csv",
+        "calendar_dates.csv"
+      ],
+      "key": [
+        "service_id"
+      ],
+      "cardinality": "group",
+      "reference": [
+        {
+          "source": "services.csv",
+          "fields": [
+            "service_id"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "calendar_rule",
+      "tables": [
+        "calendar.csv"
+      ],
+      "key": [
+        "service_id"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "calendar.csv",
+          "fields": [
+            "service_id"
+          ]
+        }
+      ],
+      "context_columns": [
+        "monday",
+        "tuesday",
+        "wednesday",
+        "thursday",
+        "friday",
+        "saturday",
+        "sunday",
+        "start_date",
+        "end_date"
+      ]
+    },
+    {
+      "id": "calendar_date_rule",
+      "tables": [
+        "calendar_dates.csv"
+      ],
+      "key": [
+        "service_id",
+        "date"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "calendar_dates.csv",
+          "fields": [
+            "service_id",
+            "date"
+          ]
+        }
+      ],
+      "context_columns": [
+        "date",
+        "exception_type"
+      ]
+    },
+    {
+      "id": "frequency",
+      "tables": [
+        "frequencies.csv"
+      ],
+      "key": [
+        "trip_id",
+        "start_time"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "frequencies.csv",
+          "fields": [
+            "trip_id",
+            "start_time"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "stop_time",
+      "tables": [
+        "stop_times.csv"
+      ],
+      "key": [
+        "trip_id",
+        "stop_sequence"
+      ],
+      "allow_blank": [
+        "stop_sequence"
+      ],
+      "cardinality": "record",
+      "reference": [
+        {
+          "source": "stop_times.csv",
+          "fields": [
+            "trip_id",
+            "iri_stop_sequence"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "feed",
+      "tables": [
+        "feed_info.csv"
+      ],
+      "key": [
+        "feed_publisher_url",
+        "feed_version"
+      ],
+      "cardinality": "record",
+      "reference": []
+    }
+  ],
+  "notes": [
+    "Source entity identifiers are fixture-relative role plus original lexical key, not source row numbers or RDF classes.",
+    "Calendar rule and service are distinct roles; shape and shape point are distinct roles. Location covers stop/station/entrance views of the same record.",
+    "Blank initial stop sequence is retained in the source identity. The reference uses its documented derived IRI sequence; no global numeric normalization of identity keys.",
+    "Feed identity is a fixture-specific choice; the single record is not mapped by the retained reference.",
+    "Reference selectors describe only the maintained reference mapping and its verified preparation. They must not be used as automatic class or role assignments for arbitrary candidate mappings.",
+    "Context columns are source-defined distinguishing attributes, independent of reference ontology terms. For CN2/CN3/CM3 they can identify a row role even when a predicted IRI omits part of its identity key; unique table roles can expose such collisions directly."
+  ]
+}
