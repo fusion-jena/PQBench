@@ -8,18 +8,50 @@ BeyondReferences evaluates knowledge graph construction from semi-structured dat
 
 Origen de los datos: Ministerio de Hacienda. The [Spanish procurement sample](PPDS_SOURCE_NOTICE.md) retains references that can link records to public notices.
 
-## Try one archived prediction
+## Start here
 
-Run the following commands at the repository root in an activated Python 3.12 virtual environment. The constraints pin the direct dependencies used for validation. Installation makes the package available to worker processes.
+| To check | Start with | Requirements |
+|---|---|---|
+| The paper’s three results panels | [Reviewer guide](docs/REVIEWER_GUIDE.md) and `python docs/examples/paper_table.py` | Python 3.12 standard library |
+| One answer from source records to RDF to SPARQL | [Worked example](docs/SUBMISSIONS.md) | Python installation below |
+| Your own mapping | [Submission instructions](docs/SUBMISSIONS.md#submit-your-own-mapping) | Same installation, optional Java tools |
+| Metric definitions, denominators and missing scores | [Metric reference](docs/METRICS.md) | No installation |
+| Re-evaluation of the 22 saved predictions | [Tests and replay](docs/REPRODUCTION.md) | Java tools and one local context file for the full run |
+
+## Install
+
+Use a complete checkout of the revision accompanying the paper. Keep the directory structure and file bytes intact. Run commands from the repository root, where `pyproject.toml` lives. Use a short local path on Windows to leave room for nested evaluation outputs.
+
+Create and activate a Python 3.12 virtual environment. In Windows PowerShell use
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\Activate.ps1
+```
+
+In a POSIX shell use
+
+```sh
+python3.12 -m venv .venv
+. .venv/bin/activate
+```
+
+Then run these commands in the activated environment. The constraints pin the direct dependencies used for validation. The editable install makes the package available to worker processes.
 
 ```sh
 python -m pip install -c constraints.txt -e ".[dev]"
+python -m pip check
 kgc-bench datasets --verify
+```
+
+## Try one archived prediction
+
+```sh
 kgc-bench prepare gtfs_madrid_compact --scenario target --ontology-set gtfs --task-id exp1-gtfs_madrid_compact-cqs --out out/gtfs
 kgc-bench validate --task out/gtfs --submission replay/submissions/exp1-gtfs_madrid_compact-cqs/glm52
 ```
 
-A `valid` result confirms the submission belongs to this task and its files match their fingerprints. To compute scores, follow the [reproduction guide](docs/REPRODUCTION.md). Choose a fresh output directory for each run.
+A `valid` result confirms the submission structure and task binding. Scoring happens separately. Keep `out/gtfs` for the [route-count example](docs/SUBMISSIONS.md) or [score this archived prediction](docs/REPRODUCTION.md#score-saved-mappings). Choose a fresh output directory for each new task or run.
 
 ## Choose a task
 
@@ -54,7 +86,7 @@ Use [CITATION.cff](CITATION.cff) for the software citation. Record the commit an
 
 ## License and reuse
 
-The [MIT License](LICENSE) covers original BeyondReferences software in `src/`, test code in `tests/`, the helper in `scripts/` and the replay runner in `replay/run.py`.
+The [MIT License](LICENSE) covers original BeyondReferences software in `src/`, test code in `tests/`, Python examples in `docs/examples/`, the helper in `scripts/` and the replay runner in `replay/run.py`.
 
 The original benchmark content for both datasets, including documentation, competency questions, annotations and task definitions, is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [data licensing and attribution](DATA_LICENSE.md) for an example credit and a guide to mixed-source files.
 
