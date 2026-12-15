@@ -30,7 +30,7 @@ A `valid` result confirms the submission belongs to this task and its files matc
 
 Experiment 1 uses GTFS and augmented ePO 5.2.0. Experiment 2 changes the target to five [Transmodel modules](datasets/gtfs_compact/transmodel/README.md) on the same transport records. Experiment 3 adds publisher, data, publication and ontology context. Its Madrid task needs [one locally reconstructed file](docs/REPRODUCTION.md#linked-gtfs-context). The other four tasks work directly from a clean checkout.
 
-Give candidate systems only the prepared task directory. Keep an evaluator copy. The repository includes reference mappings, expected answers and other systems’ predictions. When sharing a task separately, accompany it with the relevant [source notices](THIRD_PARTY_NOTICES.md) outside the hashed task directory.
+Give candidate systems only the prepared task directory. Keep an evaluator copy. The repository includes reference mappings, expected answers and other systems’ predictions. When sharing a task separately, include the [benchmark license](DATA_LICENSE.md) and relevant [source notices](THIRD_PARTY_NOTICES.md) outside the hashed task directory.
 
 ## Repository layout
 
@@ -56,4 +56,6 @@ Use [CITATION.cff](CITATION.cff) for the software citation. Record the commit an
 
 The [MIT License](LICENSE) covers original BeyondReferences software in `src/`, test code in `tests/`, the helper in `scripts/` and the replay runner in `replay/run.py`.
 
-This grant excludes datasets, ontologies, documentation, annotations, task definitions, reference outputs and archived predictions. The [third-party notices](THIRD_PARTY_NOTICES.md) and [PPDS source notice](PPDS_SOURCE_NOTICE.md) identify sources and their respective terms. Retain the applicable credits and notices when redistributing materials.
+The original benchmark content for both datasets, including documentation, competency questions, annotations and task definitions, is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [data licensing and attribution](DATA_LICENSE.md) for an example credit and a guide to mixed-source files.
+
+Third-party records, ontologies and excerpts retain their [source terms](THIRD_PARTY_NOTICES.md).

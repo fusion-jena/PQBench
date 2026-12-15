@@ -12,4 +12,6 @@ The authors converted BLINKG’s expected Markdown table into [gold.csv](Mapping
 
 ## Reuse
 
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the original benchmark questions, annotations, documentation and curation for this dataset. See [how to give credit](../../DATA_LICENSE.md#how-to-give-credit).
+
 Retain the linked credit, processed status, original update metadata and applicable [CRTM static data terms](https://www.crtm.es/licencia-de-uso) with this sample. Share original data on the same type of terms. The transport data, BLINKG contributions and vocabularies have separate [source notices](../../THIRD_PARTY_NOTICES.md). When displaying this sample, identify the historical version and point users to the current source.

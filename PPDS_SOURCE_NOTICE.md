@@ -36,4 +36,6 @@ The preparation snapshot recorded these SHA-256 digests.
 | `licitacionesPerfilesContratanteCompleto3_2020.zip` | `d046552784468bb9a0db9bca00ba48229551bfed320c4ce66c8246604b7e6b46` |
 | `licitacionesPerfilesContratanteCompleto3_2021.zip` | `1a77ca3f9a40d76f42e2ab883ca73d8e71c85410f9da10807a748a55a6de0287` |
 
-This notice covers the Spanish procurement records. Separate attribution and terms apply to third-party ontologies, documentation and other benchmark resources.
+## Reuse of the benchmark
+
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) covers the project's original PPDS questions, annotations, documentation and curation. See the [attribution example](DATA_LICENSE.md#how-to-give-credit). The Ministry's terms above apply to procurement records. [Separate source terms](THIRD_PARTY_NOTICES.md#spanish-procurement-data) apply to imported ontologies, documentation and other benchmark resources.
