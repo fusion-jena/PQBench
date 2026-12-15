@@ -44,4 +44,16 @@ Give candidate systems only the prepared task directory. Keep an evaluator copy.
 | `scripts/` | Local reconstruction of the Linked GTFS context |
 | `docs/` | [Mapping table format](docs/BLINKG_MAPPING_FORMAT.md) and [tests and replay](docs/REPRODUCTION.md) |
 
-Dataset registrations and operational references remain provisional. See [third-party notices](THIRD_PARTY_NOTICES.md) for individual terms. No project-wide software license has been assigned.
+Dataset registrations and operational references remain provisional.
+
+## Cite the software
+
+Al Mustafa, Tarek (2026). *BeyondReferences* (version 0.1.0) [Computer software]. [Source repository](https://github.com/TarekAlMustafa/BeyondReferences).
+
+Use [CITATION.cff](CITATION.cff) for the software citation. Record the commit and task IDs you used to reproduce an experiment. Credit the relevant dataset and ontology sources separately.
+
+## License and reuse
+
+The [MIT License](LICENSE) covers original BeyondReferences software in `src/`, test code in `tests/`, the helper in `scripts/` and the replay runner in `replay/run.py`.
+
+This grant excludes datasets, ontologies, documentation, annotations, task definitions, reference outputs and archived predictions. The [third-party notices](THIRD_PARTY_NOTICES.md) and [PPDS source notice](PPDS_SOURCE_NOTICE.md) identify sources and their respective terms. Retain the applicable credits and notices when redistributing materials.

@@ -3,6 +3,9 @@ name = "kgc-eval-pipeline"
 version = "0.1.0"
 description = "Evaluation pipeline for KG construction from semi-structured data"
 readme = "README.md"
+authors = [{name = "Tarek Al Mustafa"}]
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "pandas>=2.1",
@@ -26,7 +29,7 @@ dev = [
 kgc-bench = "kgc_eval.benchmark_cli:app"
 
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]
