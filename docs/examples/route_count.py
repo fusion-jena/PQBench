@@ -10,7 +10,8 @@ from kgc_eval.benchmark_contracts import TaskManifest, load_manifest
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("task", type=Path, help="Prepared task directory")
-    parser.add_argument("output", type=Path, help="New submission directory")
+    parser.add_argument("output", type=Path, help="New submission directory or --json response file")
+    parser.add_argument("--json", action="store_true", help="Write an example model response instead of a submission")
     args = parser.parse_args()
     task = load_manifest(args.task / "task.json", TaskManifest)
     task.verify_files(args.task)
@@ -29,6 +30,13 @@ def main():
         ["routes.csv agency_id", ns+"agency", ns+"Route", ns+"Agency", route,
          "routes.csv agency_id = agency.csv agency_id", "", "", "", ""],
     ]
+    if args.json:
+        args.output.parent.mkdir(parents=True, exist_ok=True)
+        objects = [dict(zip(header, row)) | {"Object Term Type": ""} for row in rows]
+        with args.output.open("x", encoding="utf-8", newline="\n") as stream:
+            json.dump(objects, stream, indent=2)
+            stream.write("\n")
+        return
     args.output.mkdir(parents=True, exist_ok=False)
     with (args.output / "mapping.csv").open("w", encoding="utf-8", newline="") as stream:
         writer = csv.writer(stream, lineterminator="\n")

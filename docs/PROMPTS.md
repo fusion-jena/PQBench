@@ -4,6 +4,8 @@
 
 Section 4 of the paper reports **22 selected mappings from five distinct user messages**. Systems in the same task received the same message. The client sent a single user message with no separate system message or prior dialogue. A provider could still apply its own chat template. The hashes identify the UTF-8 message before provider formatting.
 
+For a new experiment, [choose a scenario](SUBMISSIONS.md#choose-a-scenario) and use `kgc-bench prompt` to save a message together with its matching evaluation setup. The commands below reproduce just the paper messages.
+
 ## Reconstruct a prompt
 
 After [installation](../README.md#install), run one of these commands from the repository root. Omit `--out` to check the hash without saving the message. Each command verifies the task and the complete message against the hashes recorded at generation time. The renderer makes no model calls. Use a new filename for each output.
@@ -42,7 +44,7 @@ The [template](prompts/template.txt) retains the original wording, construction 
 5. The CQ instructions and question text expose 17 Madrid or ten procurement requirements. Source annotations, answer files and other predictions are withheld.
 6. The final instructions require one JSON array. This overrides the file-format guidance for the model response. The evaluator receives the converted mapping table.
 
-Resource sections have `=== BEGIN KIND "path" ===` and matching end delimiters. Non-ontology files retain their UTF-8 contents and line endings. The [ontology renderer](examples/prompt_ontology.py) applies the English-oriented annotation policy across the target set. It can remove redundant translations, historical notes, selected header metadata and duplicated comments. It protects predicates with logical uses, canonicalizes blank nodes and verifies the retained RDF after serialization. The two generated namespace labels in `tm-organisations.ttl` are fixed to their archived spellings for byte reproducibility. The evaluator uses the full registered ontologies.
+Resource sections have `=== BEGIN KIND "path" ===` and matching end delimiters. Non-ontology files retain their UTF-8 contents and line endings. The [ontology renderer](../src/kgc_eval/prompt_ontology.py) applies the English-oriented annotation policy across the target set. It can remove redundant translations, historical notes, selected header metadata and duplicated comments. It protects predicates with logical uses, canonicalizes blank nodes and verifies the retained RDF after serialization. The two generated namespace labels in `tm-organisations.ttl` are fixed to their archived spellings for byte reproducibility. The evaluator uses the full registered ontologies.
 
 ## Generation and extraction
 

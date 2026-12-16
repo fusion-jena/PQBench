@@ -22,7 +22,8 @@ PQBench accompanies *Beyond Gold Standards: The Case for Benchmarking Pragmatic 
 | To check | Start with | Requirements |
 |---|---|---|
 | The paper’s three results panels | [Reviewer guide](docs/REVIEWER_GUIDE.md) and `python docs/examples/paper_table.py` | Python 3.12 standard library |
-| One answer from source records to RDF to SPARQL | [Worked example](docs/SUBMISSIONS.md) | Python installation below |
+| A new experiment, from dataset to model response to score | [Scenario catalogue](docs/SUBMISSIONS.md#choose-a-scenario) and [offline demo](docs/SUBMISSIONS.md#try-it-without-a-model) | Python installation below |
+| One answer from source records to RDF to SPARQL | [Worked example](docs/SUBMISSIONS.md#count-routes-for-agency-crtm) | Python installation below |
 | Your own mapping | [Submission instructions](docs/SUBMISSIONS.md#submit-your-own-mapping) | Same installation, optional Java tools |
 | Metric definitions, denominators and missing scores | [Metric reference](docs/METRICS.md) | No installation |
 | Re-evaluation of the 22 saved predictions | [Tests and replay](docs/REPRODUCTION.md) | Java tools and one local context file for the full run |
@@ -53,6 +54,15 @@ python -m pip check
 kgc-bench datasets --verify
 ```
 
+## Generate a user prompt
+
+```sh
+kgc-bench scenarios
+kgc-bench prompt gtfs_madrid_compact --ontology-set gtfs --context 01_publisher.md --out out/study
+```
+
+Open `out/study/prompt.txt` for the user message. Keep `out/study/evaluator/` private. The [submission guide](docs/SUBMISSIONS.md) shows how to select paper presets, vary context and vocabularies, and use `kgc-bench submit` to score a JSON answer or mapping table. No model account is required for the worked example.
+
 ## Try one archived prediction
 
 ```sh
@@ -60,7 +70,7 @@ kgc-bench prepare gtfs_madrid_compact --scenario target --ontology-set gtfs --ta
 kgc-bench validate --task out/gtfs --submission replay/submissions/exp1-gtfs_madrid_compact-cqs/glm52
 ```
 
-A `valid` result confirms the submission structure and task binding. Scoring happens separately. Keep `out/gtfs` for the [route-count example](docs/SUBMISSIONS.md) or [score this archived prediction](docs/REPRODUCTION.md#score-saved-mappings). Choose a fresh output directory for each new task or run.
+A `valid` result confirms the submission structure and task binding. Scoring happens separately. Keep `out/gtfs` for the [route-count example](docs/SUBMISSIONS.md#count-routes-for-agency-crtm) or [score this archived prediction](docs/REPRODUCTION.md#score-saved-mappings). Choose a fresh output directory for each new task or run.
 
 ## Choose a task
 

@@ -1,7 +1,8 @@
-"""Public local interface for the mapping-only benchmark."""
+"""Prepare PQBench experiments and evaluate local predictions."""
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 from typing import Annotated
 
@@ -178,6 +179,101 @@ def evaluate(
         emit({"status": "reported", "profile": report.evaluation_profile,
               "modules": {stage: result.status for stage, result in report.modules.items()},
               "report": str((out / "report.json").resolve())})
+    except (ValueError, OSError, yaml.YAMLError) as exc:
+        fail(exc)
+
+
+@app.command("scenarios")
+def list_scenarios(root: RootOption = Path(".")) -> None:
+    """List supported scenarios, ontology and context filenames, and paper presets."""
+    from kgc_eval.benchmark_experiment import scenarios
+    try:
+        emit(scenarios(root, registry(root)))
+    except (ValueError, OSError, yaml.YAMLError) as exc:
+        fail(exc)
+
+
+@app.command("prompt")
+def make_prompt(
+    selection: Annotated[str, typer.Argument(help="Dataset ID or exact paper task ID. See scenarios.")],
+    out: Annotated[Path, typer.Option(help="New experiment directory. Share only prompt.txt or task/.")],
+    ontology_set: Annotated[str | None, typer.Option(help="Named target set.")] = None,
+    ontology: Annotated[list[Path] | None, typer.Option(help="Local .ttl target, repeat for dependencies.")] = None,
+    arbitrary: Annotated[bool, typer.Option(help="Let the submitting system choose the vocabulary.")] = False,
+    only_ontology: Annotated[list[str] | None, typer.Option(help="Retain named target files by basename. Repeatable.")] = None,
+    context: Annotated[list[str] | None, typer.Option(help="all, metadata, publications, ontology_documentation or basename. Repeatable.")] = None,
+    extra_context: Annotated[list[Path] | None, typer.Option(help="Local .txt or .md background file. Repeatable.")] = None,
+    no_cqs: Annotated[bool, typer.Option("--no-cqs", help="Hide question text from the candidate.")] = False,
+    task_id: Annotated[str | None, typer.Option(help="Optional task ID. Defaults to a label derived from the inputs.")] = None,
+    root: RootOption = Path("."),
+) -> None:
+    """Create one offline prompt, candidate task and local evaluation resources."""
+    from kgc_eval.benchmark_experiment import build_experiment
+    try:
+        info = build_experiment(root=root, registry=registry(root), selection=selection,
+                                out=out, ontology_set=ontology_set, arbitrary=arbitrary,
+                                ontologies=ontology or [], only=only_ontology or [],
+                                context=context or [], extra=extra_context or [],
+                                no_cqs=no_cqs, task_id=task_id)
+        emit({**info, "prompt": str(out / "prompt.txt"), "task": str(out / "task"),
+              "private_evaluator": str(out / "evaluator")})
+    except (ValueError, OSError, yaml.YAMLError, SyntaxError) as exc:
+        fail(exc)
+
+
+@app.command("submit")
+def submit(
+    experiment: Annotated[Path, typer.Argument(help="Local prompt workspace, or prepare task with --out.")],
+    answer: Annotated[Path, typer.Option("--input", help="Model JSON array or mapping table.")],
+    system_id: Annotated[str, typer.Option(help="System identifier for this prediction.")],
+    ontology: Annotated[list[Path] | None, typer.Option(help="Required for arbitrary tasks. Repeat for dependencies.")] = None,
+    used: Annotated[list[str] | None, typer.Option(help="Declared target basename. Repeatable. Default all.")] = None,
+    prefixes: Annotated[Path | None, typer.Option(help="Prefix registry in YAML or JSON.")] = None,
+    out: Annotated[Path | None, typer.Option(help="New submission directory. Default submissions/SYSTEM.")] = None,
+    score: Annotated[bool, typer.Option("--evaluate", help="Also evaluate in a locally created prompt workspace.")] = False,
+    cq_id: Annotated[list[str] | None, typer.Option("--cq-id", help="Optional question subset for --evaluate.")] = None,
+    robot: Annotated[str | None, typer.Option(help="ROBOT executable or JAR for --evaluate.")] = None,
+    jena_home: Annotated[str | None, typer.Option(help="Jena installation for --evaluate.")] = None,
+) -> None:
+    """Package one prediction and optionally run the existing strict evaluator."""
+    from kgc_eval.benchmark_contracts import portable_path
+    from kgc_eval.benchmark_submission import package, verify_experiment
+    try:
+        if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", system_id):
+            raise ContractError("Invalid system ID")
+        portable_path(system_id)
+        workspace = (experiment / "experiment.json").is_file()
+        if not workspace and (out is None or score):
+            raise ContractError("For a standalone prepared task specify --out and use evaluate separately")
+        if (cq_id or robot or jena_home) and not score:
+            raise ContractError("Scoring options require --evaluate")
+        task = experiment / "task" if workspace else experiment
+        if workspace:
+            model = load_manifest(checked_file(task, "task.json"), TaskManifest)
+            verify_experiment(experiment, model)
+            if cq_id:
+                from kgc_eval import cq_dataset
+                resources = (experiment / "evaluator").resolve()
+                _, dataset = registry(resources)[model.dataset_id]
+                contract = cq_dataset.load(checked_file(resources, dataset.evaluation.cq_contract),
+                                           root=resources)
+                if len(set(cq_id)) != len(cq_id) or not set(cq_id) <= set(contract.eligible):
+                    raise ContractError("Invalid or repeated --cq-id")
+        dest = out or experiment / "submissions" / system_id
+        run = experiment / "runs" / system_id
+        if workspace and dest.resolve().is_relative_to((experiment / "evaluator").resolve()):
+            raise ContractError("Keep submissions outside the evaluator directory")
+        if score and (run.resolve().is_relative_to(dest.resolve()) or dest.resolve().is_relative_to(run.resolve())):
+            raise ContractError("Keep the submission separate from its run")
+        if score and run.exists():
+            raise ContractError("Run already exists. Choose a new --system-id.")
+        result = package(task_dir=task, answer=answer, system_id=system_id, out=dest,
+                         ontologies=ontology or [], prefixes=prefixes, used=used or [])
+        if score:
+            evaluate(task=task, submission=dest, out=run, run_id=system_id,
+                     root=experiment / "evaluator", cq_id=cq_id, robot=robot, jena_home=jena_home)
+        else:
+            emit(result)
     except (ValueError, OSError, yaml.YAMLError) as exc:
         fail(exc)
 

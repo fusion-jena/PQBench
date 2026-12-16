@@ -5,63 +5,12 @@ import json
 from pathlib import Path
 import tempfile
 
-from kgc_eval.benchmark_contracts import TaskManifest, checked_file, load_manifest
+from kgc_eval.benchmark_contracts import TaskManifest, load_manifest
 from kgc_eval.benchmark_resources import prepare_task
-from prompt_ontology import annotation_protection_v2, compact_v2, parse_turtle
+from kgc_eval.benchmark_prompt import render
 
 ROOT = Path(__file__).resolve().parents[2]
 PROMPTS = ROOT / "docs" / "prompts"
-# Original Turtle labels for the only file with two auto-generated prefixes.
-PREFIXES = {
-    "ontologies/tm-organisations.ttl": {
-        "ns1": "http://creativecommons.org/ns#",
-        "ns2": "https://w3id.org/transmodel/organisations#",
-    }
-}
-
-
-def render(task, directory, version):
-    template = (PROMPTS / "template.txt").read_text(encoding="utf-8")
-    if version == "target-json-pilot-v5-compact":
-        start = template.index("=== BEGIN ADDITIONAL_CONTEXT_INSTRUCTIONS")
-        end = template.index("=== BEGIN CQ_INSTRUCTIONS")
-        template = template[:start] + template[end:]
-    elif version != "target-json-pilot-v6-context":
-        raise ValueError(f"Unknown prompt version {version}")
-
-    inputs = task.inputs
-    groups = {
-        "MAPPING_SPECIFICATION": [task.mapping_specification],
-        "SOURCE_DATA": inputs.data,
-        "TARGET_ONTOLOGY": inputs.ontologies,
-        "METADATA": inputs.metadata,
-        "PUBLICATION": inputs.publications,
-        "ONTOLOGY_DOCUMENTATION": inputs.ontology_documentation,
-        "COMPETENCY_QUESTIONS": [inputs.competency_questions],
-    }
-    files = {f.path: checked_file(directory, f.path).read_bytes()
-             for group in groups.values() for f in group}
-    graphs = {f.path: parse_turtle(files[f.path], "urn:kgc:ontology:" + f.path)
-              for f in inputs.ontologies}
-    annotations, protection = annotation_protection_v2(graphs.values())
-    pieces = []
-    for line in template.splitlines(keepends=True):
-        if not line.startswith("{{"):
-            pieces.append(line)
-            continue
-        kind = line.strip()[2:-2]
-        sections = []
-        for item in groups[kind]:
-            raw = files[item.path]
-            if kind == "TARGET_ONTOLOGY":
-                body, _ = compact_v2(raw, graphs[item.path], annotations, protection,
-                                     prefixes=PREFIXES.get(item.path))
-            else:
-                body = raw.decode("utf-8")
-            label = kind + " " + json.dumps(item.path, ensure_ascii=False)
-            sections.append(f"=== BEGIN {label} ===\n{body}\n=== END {label} ===\n")
-        pieces.append("\n".join(sections))
-    return "".join(pieces).encode("utf-8")
 
 
 def main():
@@ -83,7 +32,7 @@ def main():
                                context=task.context, out_dir=directory)
         if rebuilt != task:
             parser.error("Reconstructed resources differ from the archived task")
-        prompt = render(task, directory, record["prompt_version"])
+        prompt = render(task, directory, record["prompt_version"], PROMPTS / "template.txt")
     digest = hashlib.sha256(prompt).hexdigest()
     if digest != record["prompt_sha256"]:
         parser.error(f"Prompt SHA-256 mismatch ({digest}). Check constraints and input bytes.")

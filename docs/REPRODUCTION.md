@@ -35,7 +35,7 @@ The reconstructed file has SHA-256 `56cf19126c88da358c9b5f53a7acf55c727f19a5de9f
 
 A fresh checkout supports the fast and local profiles. Without the Linked GTFS document, pytest reports two skips for the enriched Madrid task. It still checks the mapping hashes and task bindings of all 22 submissions and rebuilds the four available tasks. An incorrect document fails verification.
 
-For a complete release check, [restore the context](#linked-gtfs-context), run `python replay/run.py` and then run the full local profile. Expect 22 verified bundles and 883 local tests with zero skips. The full local profile includes the fast tests.
+For a complete release check, [restore the context](#linked-gtfs-context), run `python replay/run.py` and then run the full local profile. Expect 22 verified bundles and 896 local tests with zero skips. The full local profile includes the fast tests.
 
 | Command | Coverage |
 |---|---|
