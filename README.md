@@ -14,7 +14,7 @@ PQBench accompanies *Beyond Gold Standards: The Case for Benchmarking Pragmatic 
 
 - [Prompt template, experimental controls and input token counts](docs/PROMPTS.md)
 - [Mapping compilation, source annotations and query execution](docs/METHODS.md)
-- [Metric definitions and implementation coverage for Table 1](docs/METRICS.md)
+- [Mathematical definitions](docs/METRICS.md#mathematical-definitions) and [implementation coverage for Table 1](docs/METRICS.md#implementation-coverage)
 - [Table 2 calculations and reproduction instructions](docs/REVIEWER_GUIDE.md#reconstruct-table-2)
 
 ## Start here
@@ -74,6 +74,8 @@ A `valid` result confirms the submission structure and task binding. Scoring hap
 
 ## Choose a task
 
+The [resource guide](docs/RESOURCE.md) shows how the tables join and how a task connects to a scored submission. The [DCAT catalog](docs/catalog.ttl) describes both datasets in RDF.
+
 | Dataset ID | Target set | Source files | Eligible questions |
 |---|---|---:|---:|
 | `gtfs_madrid_compact` | `gtfs` or `transmodel` | 10 | 17 |
@@ -95,7 +97,7 @@ Give candidate systems only the prepared task directory. Keep an evaluator copy.
 | `scripts/` | Local reconstruction of the Linked GTFS context |
 | `docs/` | Paper supplement, prompt template, worked examples, [mapping format](docs/BLINKG_MAPPING_FORMAT.md) and [replay guide](docs/REPRODUCTION.md) |
 
-Dataset registrations and operational references remain provisional.
+Dataset registrations and operational references remain provisional. See the [maintenance plan](docs/RESOURCE.md#maintenance-plan) for reporting problems and tracking changes across versions.
 
 ## Cite the software
 

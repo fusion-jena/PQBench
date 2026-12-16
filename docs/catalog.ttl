@@ -1,0 +1,80 @@
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct:  <http://purl.org/dc/terms/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+# Resolve relative IRIs against this file in the chosen checkout.
+# The catalog license covers the original metadata. Each dataset has its own notices.
+<> a dcat:Catalog ;
+    dct:title "PQBench dataset catalog"@en ;
+    dct:description "Source tables and evaluation contracts for two knowledge graph construction datasets. Each dataset supports multiple experimental conditions."@en ;
+    dcat:version "0.1.0" ;
+    dct:license <https://creativecommons.org/licenses/by/4.0/> ;
+    foaf:homepage <../README.md> ;
+    dct:relation <../CITATION.cff>, <../replay/expected.json> ;
+    dcat:dataset <#gtfs_madrid_compact>, <#epo_ppds_curated> .
+
+<#gtfs_madrid_compact> a dcat:Dataset ;
+    dct:identifier "gtfs_madrid_compact" ;
+    dcat:version "rc1" ;
+    dct:title "Madrid Metro Compact"@en ;
+    dct:description "Historical sample of Madrid Metro GTFS feed 20170629 via BLINKG Scenario 2. Ten linked CSV tables support 17 eligible competency questions. Powered by CRTM. Processed data from the Consorcio Regional de Transportes de Madrid."@en ;
+    dcat:keyword "GTFS"@en, "Transmodel"@en, "public transport"@en ;
+    dct:spatial [ a dct:Location ; rdfs:label "Madrid, Spain"@en ] ;
+    dct:source <https://datos.comunidad.madrid/dataset/red_de_metro_oferta_planificada_horarios_topologia>,
+        <https://github.com/citiususc/blinkg/tree/3ba9b5c3f1d01337cf975ee1b9efd988385125ff/src/blinkg/scenarios/scenario2/complete> ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+        rdfs:label "PQBench selects a linked subset of the Madrid feed distributed with BLINKG Scenario 2."@en ] ;
+    dct:rights <../DATA_LICENSE.md>, <../THIRD_PARTY_NOTICES.md>, <../datasets/gtfs_compact/README.md> ;
+    dcat:landingPage <RESOURCE.md#madrid-metro-compact> ;
+    dct:relation <../benchmark_datasets/gtfs_madrid_compact.yaml>, <../datasets/gtfs_compact/cq_contract.json>,
+        <../datasets/gtfs_compact/sampling_report.json> ;
+    dcat:distribution <#madrid-tables> .
+
+<#madrid-tables> a dcat:Distribution ;
+    dct:title "Madrid Metro Compact source tables"@en ;
+    dct:format "CSV" ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dcat:accessURL <RESOURCE.md#madrid-metro-compact> ;
+    dct:rights <../datasets/gtfs_compact/README.md>, <../THIRD_PARTY_NOTICES.md> ;
+    dct:hasPart <../datasets/gtfs_compact/InputData/agency.csv>,
+        <../datasets/gtfs_compact/InputData/routes.csv>,
+        <../datasets/gtfs_compact/InputData/calendar.csv>,
+        <../datasets/gtfs_compact/InputData/calendar_dates.csv>,
+        <../datasets/gtfs_compact/InputData/feed_info.csv>,
+        <../datasets/gtfs_compact/InputData/trips.csv>,
+        <../datasets/gtfs_compact/InputData/stop_times.csv>,
+        <../datasets/gtfs_compact/InputData/stops.csv>,
+        <../datasets/gtfs_compact/InputData/shapes.csv>,
+        <../datasets/gtfs_compact/InputData/frequencies.csv> .
+
+<#epo_ppds_curated> a dcat:Dataset ;
+    dct:identifier "epo_ppds_curated" ;
+    dcat:version "v2" ;
+    dct:title "PPDS Curated"@en ;
+    dct:description "Spanish public procurement sample of ten procedures, 37 lots and 37 awards. Nine CSV tables support ten eligible competency questions. Records remain linkable to public notices. Origen de los datos: Ministerio de Hacienda."@en ;
+    dcat:keyword "public procurement"@en, "eProcurement Ontology"@en, "PLACSP"@en ;
+    dct:spatial [ a dct:Location ; rdfs:label "Spain"@en ] ;
+    dct:source <https://datos.gob.es/es/catalogo/e05250001-licitaciones-publicadas-en-los-perfiles-del-contratante-ubicados-en-la-plataforma-de-contratacion-del-sector-publico-excluyendo-los-contratos-menores> ;
+    dct:provenance [ a dct:ProvenanceStatement ;
+        rdfs:label "PQBench projects selected PLACSP notices into CSV and replaces buyer identifiers and winner identities."@en ] ;
+    dct:rights <../DATA_LICENSE.md>, <../THIRD_PARTY_NOTICES.md>, <../PPDS_SOURCE_NOTICE.md> ;
+    dcat:landingPage <RESOURCE.md#ppds-curated> ;
+    dct:relation <../benchmark_datasets/epo_ppds_curated.yaml>, <../datasets/ppds_curated_v2/contract.json> ;
+    dcat:distribution <#procurement-tables> .
+
+<#procurement-tables> a dcat:Distribution ;
+    dct:title "PPDS Curated source tables"@en ;
+    dct:format "CSV" ;
+    dcat:mediaType <https://www.iana.org/assignments/media-types/text/csv> ;
+    dcat:accessURL <RESOURCE.md#ppds-curated> ;
+    dct:rights <../PPDS_SOURCE_NOTICE.md>, <../THIRD_PARTY_NOTICES.md> ;
+    dct:hasPart <../datasets/ppds_curated_v2/InputData/awarding_criteria.csv>,
+        <../datasets/ppds_curated_v2/InputData/awards.csv>,
+        <../datasets/ppds_curated_v2/InputData/buyer_addresses.csv>,
+        <../datasets/ppds_curated_v2/InputData/buyer_identifiers.csv>,
+        <../datasets/ppds_curated_v2/InputData/buyers.csv>,
+        <../datasets/ppds_curated_v2/InputData/lot_cpvs.csv>,
+        <../datasets/ppds_curated_v2/InputData/lots.csv>,
+        <../datasets/ppds_curated_v2/InputData/procedures.csv>,
+        <../datasets/ppds_curated_v2/InputData/winners.csv> .

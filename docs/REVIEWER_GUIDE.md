@@ -7,8 +7,8 @@ Companion to *Beyond Gold Standards: The Case for Benchmarking Pragmatic Quality
 | Paper location | Supplement |
 |---|---|
 | Sections 3.1–3.4, Figures 2–4 | [Task boundary, M1, annotations and M2](METHODS.md) and [runnable example](SUBMISSIONS.md) |
-| Section 3.5, Table 1 | [Definitions and implementation coverage](METRICS.md) |
-| Section 3.6 | [Dataset registrations, questions and reference answers](#locate-the-evidence) |
+| Section 3.5, Table 1 | [Mathematical definitions](METRICS.md#mathematical-definitions) and [implementation coverage](METRICS.md#implementation-coverage) |
+| Section 3.6 | [Dataset schemas](RESOURCE.md), [DCAT metadata](catalog.ttl), [registrations, questions and reference answers](#locate-the-evidence) |
 | Section 4 | [Original instructions and prompt reconstruction](PROMPTS.md) |
 | Sections 4.1–4.3, Table 2 | [Calculation by column](#read-the-columns), [token changes](PROMPTS.md#input-token-counts) and [evaluation commands](REPRODUCTION.md#score-saved-mappings) |
 | Section 5.2 | [Scope of the evidence](#scope-of-reproduction) |

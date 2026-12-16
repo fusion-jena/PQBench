@@ -1,5 +1,13 @@
 # Metric reference for Table 1
 
+## Mathematical definitions
+
+Tarek Al Mustafa and Birgitta König-Ries developed the metric framework in [*Benchmarking Automated Knowledge Graph Construction from Semi-Structured Data* (2026, arXiv:2609.26985)](https://arxiv.org/abs/2609.26985). The preprint gives the rationale and mathematical definitions for all 22 proposed metrics across six quality dimensions. Use its Table 1 to look up a metric by ID. Its stages B1, B2 and B3 correspond to E1 (mapping), E2 (graph) and E3 (answers) here.
+
+For a result from PQBench 0.1.0, check the [implementation coverage](#implementation-coverage) and the variant definitions below. For example, the preprint defines hierarchy-aware answer scoring (PQ6). Neither released dataset has eligible hierarchy-annotated questions, so a missing PQ6 value conveys no evidence about a system's performance.
+
+## What the task supports
+
 Use this page with the [Table 2 extraction rules](REVIEWER_GUIDE.md#read-the-columns). A task specifies what the candidate sees. A separate evaluator registration specifies the available references and source evidence. A supplied ontology alone does not imply a reference mapping. GTFS and ePO have provisional references. Transmodel lacks one, so the semantic accuracy family is inapplicable there. The evaluator can still check answers against source data.
 
 ## Read a report
