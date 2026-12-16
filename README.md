@@ -1,53 +1,79 @@
-# PQBench
+# ![PQBench — A benchmark for knowledge graph construction](docs/assets/pqbench.svg)
 
-PQBench evaluates knowledge graph construction from semi-structured data. Given a mapping table, the evaluator checks the mapping, materializes RDF and tests which competency questions the graph can answer. The six dimensions are syntactic validity, semantic accuracy, consistency, conciseness, completeness and pragmatic quality. Metric applicability depends on the task and available reference material.
+<p align="center">
+  <a href="#install"><strong>Get started</strong></a> &nbsp; · &nbsp;
+  <a href="docs/SUBMISSIONS.md">Evaluate a system</a> &nbsp; · &nbsp;
+  <a href="docs/RESULTS.md">Explore results</a> &nbsp; · &nbsp;
+  <a href="docs/METRICS.md">Metrics</a> &nbsp; · &nbsp;
+  <a href="#cite-the-software">Cite</a>
+</p>
 
-**Paper artifact for version 0.1.0.** This checkout contains the evaluator, benchmark resources, tests and 22 archived predictions. Reproduction runs offline after setup. Live model generation, credentials, raw responses and development history stay outside this release.
+**Which questions can your knowledge graph answer correctly?**
 
-[Powered by CRTM](https://www.crtm.es/) · Processed Madrid Metro data (*datos explotados*) from the Consorcio Regional de Transportes de Madrid (CRTM), historical feed `20170629`. Use the [current catalogue](https://datos.comunidad.madrid/dataset/red_de_metro_oferta_planificada_horarios_topologia) for updated data. [Madrid source and terms](datasets/gtfs_compact/README.md)
+PQBench evaluates how well a mapping turns source tables into an RDF knowledge graph. It builds the graph, asks it questions and checks the answers against the original records. You can compare systems even when they use different ontologies.
 
-Origen de los datos: Ministerio de Hacienda. The [Spanish procurement sample](PPDS_SOURCE_NOTICE.md) retains references that can link records to public notices.
+Browse **27 questions** and **22 archived predictions**, or [try the Madrid example](#run-the-madrid-example) without a model account.
 
-## Paper and supplementary material
+## Why count both questions and answers?
 
-PQBench accompanies *Beyond Gold Standards: The Case for Benchmarking Pragmatic Quality in Knowledge Graph Construction* by Tarek Al Mustafa and Birgitta König-Ries. The [paper guide](docs/REVIEWER_GUIDE.md) connects the experiments to the archived evidence.
+In the Madrid Transmodel experiment, two systems answered **14 of 17 questions** exactly. Look at how much information each recovered.
 
-- [Prompt template, experimental controls and input token counts](docs/PROMPTS.md)
-- [Mapping compilation, source annotations and query execution](docs/METHODS.md)
-- [Mathematical definitions](docs/METRICS.md#mathematical-definitions) and [implementation coverage for Table 1](docs/METRICS.md#implementation-coverage)
-- [Table 2 calculations and reproduction instructions](docs/REVIEWER_GUIDE.md#reconstruct-table-2)
-- [Expanded metric tables for all three experiments](docs/RESULTS.md) and [CSV export](docs/RESULTS.md#export-all-variants)
+| System | Questions answered exactly | Matching answer rows | Micro-F1 |
+|---|---:|---:|---:|
+| GLM-5.2 | 14 / 17 | 365 / 1,180 | **47.2%** |
+| DeepSeek-V4.1-Flash | 14 / 17 | 1,143 / 1,180 | **98.4%** |
 
-## Start here
+One question asks for a single route count. Another asks for every point along every route shape. Counting exact answers gives each question equal weight. Micro-F1 pools the returned and expected rows across questions, so a large missing result matters more.
 
-| To check | Start with | Requirements |
-|---|---|---|
-| The paper’s three results panels | [Reviewer guide](docs/REVIEWER_GUIDE.md) and `python docs/examples/paper_table.py` | Python 3.12 standard library |
-| A new experiment, from dataset to model response to score | [Scenario catalogue](docs/SUBMISSIONS.md#choose-a-scenario) and [offline demo](docs/SUBMISSIONS.md#try-it-without-a-model) | Python installation below |
-| One answer from source records to RDF to SPARQL | [Worked example](docs/SUBMISSIONS.md#count-routes-for-agency-crtm) | Python installation below |
-| Your own mapping | [Submission instructions](docs/SUBMISSIONS.md#submit-your-own-mapping) | Same installation, optional Java tools |
-| Metric definitions, denominators and missing scores | [Metric reference](docs/METRICS.md) | No installation |
-| Re-evaluation of the 22 saved predictions | [Tests and replay](docs/REPRODUCTION.md) | Java tools and one local context file for the full run |
+[Compare the runs](docs/RESULTS.md#experiment-2) · [How answer scoring works](docs/METRICS.md#pragmatic-quality)
+
+## Explore the datasets
+
+| Dataset | Try asking | Target ontologies | Questions |
+|---|---|---|---:|
+| [Madrid Metro](docs/RESOURCE.md#madrid-metro-compact) | How many distinct routes are assigned to agency CRTM? | GTFS or Transmodel | 17 |
+| [Spanish procurement](docs/RESOURCE.md#ppds-curated) | How many tenders were received for each lot? | Augmented ePO 5.2.0 | 10 |
+
+Use a supplied vocabulary, bring your own ontology files or let your system choose. [Compare scenarios](docs/SUBMISSIONS.md#choose-a-scenario) to see which support reference-based metrics.
+
+[Powered by CRTM](https://www.crtm.es/) · Madrid uses [processed historical data](datasets/gtfs_compact/README.md) from feed `20170629`. See the [current catalogue](https://datos.comunidad.madrid/dataset/red_de_metro_oferta_planificada_horarios_topologia) for travel data.
+
+Origen de los datos: Ministerio de Hacienda. The [procurement sample](PPDS_SOURCE_NOTICE.md) remains linkable to public notices.
 
 ## Install
 
-Use a complete checkout of the revision accompanying the paper. PQBench uses the Python distribution name `kgc-eval-pipeline`, the import name `kgc_eval` and the command `kgc-bench`. Keep the directory structure and file bytes intact. Run commands from the repository root, where `pyproject.toml` lives. Use a short local path on Windows to leave room for nested evaluation outputs.
+Use Python 3.12 and Git. The example runs offline after installation, without Java or a model account.
 
-Create and activate a Python 3.12 virtual environment. In Windows PowerShell use
+```sh
+git clone https://github.com/fusion-jena/PQBench.git
+cd PQBench
+```
+
+Create and activate a virtual environment using the commands for your platform.
+
+<details>
+<summary><strong>Windows · PowerShell</strong></summary>
+
+Use a short checkout path to leave room for nested evaluation outputs.
 
 ```powershell
 py -3.12 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-In a POSIX shell use
+</details>
+
+<details>
+<summary><strong>Linux and macOS</strong></summary>
 
 ```sh
 python3.12 -m venv .venv
 . .venv/bin/activate
 ```
 
-Then run these commands in the activated environment. The constraints pin the direct dependencies used for validation. The editable install makes the package available to worker processes.
+</details>
+
+From the repository root, install PQBench and verify the datasets.
 
 ```sh
 python -m pip install -c constraints.txt -e ".[dev]"
@@ -55,61 +81,88 @@ python -m pip check
 kgc-bench datasets --verify
 ```
 
-## Generate a user prompt
+## Run the Madrid example
+
+> **Q06** · How many distinct routes are assigned to agency CRTM?
+
+The first command prepares a task and a prompt. The second supplies a small example mapping. The third builds the graph and scores one answer.
 
 ```sh
-kgc-bench scenarios
-kgc-bench prompt gtfs_madrid_compact --ontology-set gtfs --context 01_publisher.md --out out/study
+kgc-bench prompt gtfs_madrid_compact --ontology-set gtfs --out out/madrid
+python docs/examples/route_count.py out/madrid/task out/routes.json --json
+kgc-bench submit out/madrid --input out/routes.json --system-id demo --evaluate --cq-id Q06
 ```
 
-Open `out/study/prompt.txt` for the user message. Keep `out/study/evaluator/` private. The [submission guide](docs/SUBMISSIONS.md) shows how to select paper presets, vary context and vocabularies, and use `kgc-bench submit` to score a JSON answer or mapping table. No model account is required for the worked example.
+**You should get an exact match of 13 routes.** The three mapping rows produce 41 RDF triples. The answer scores are marked `partial` because you requested one question.
 
-## Try one archived prediction
+| Open this file | What you will find |
+|---|---|
+| `out/madrid/prompt.txt` | The complete user prompt |
+| `out/madrid/runs/demo/report.json` | Scores and execution status |
+| `out/madrid/runs/demo/processing/M2/cqs/Q06/06_comparison.json` | Expected and observed counts |
+
+[Walk through the mapping and query](docs/SUBMISSIONS.md#count-routes-for-agency-crtm) · [Trace a question about accessible stops](docs/METHODS.md#annotation-and-source-answers)
+
+## Evaluate your own system
+
+Reuse the Madrid task above or run `kgc-bench scenarios` to explore other configurations.
+
+1. Give a model `out/madrid/prompt.txt` or give a file-based system `out/madrid/task/`. Keep `evaluator/` private because it contains reference evidence.
+2. Save the response as a JSON array or provide a [mapping table](docs/BLINKG_MAPPING_FORMAT.md) in CSV, TSV or XLSX.
+3. Choose a new system ID. Omit `--cq-id` to evaluate all eligible questions.
+
+```sh
+kgc-bench submit out/madrid --input out/my-mapping.csv --system-id my-system --evaluate
+```
+
+Run your model or mapping tool separately. The [submission guide](docs/SUBMISSIONS.md) shows how to change the ontology, add context or withhold the questions. Use a fresh output directory for each task.
+
+## Understand the results
+
+PQBench measures syntactic validity, semantic accuracy, consistency, conciseness, completeness and pragmatic quality. Some scores need a compatible reference mapping or graph. The [metric guide](docs/METRICS.md) explains what each score measures and when it applies.
+
+| Explore | What you can compare |
+|---|---|
+| [Experiment 1 · Baselines](docs/RESULTS.md#experiment-1) | Mapping agreement, graph quality and answer quality on both datasets |
+| [Experiment 2 · Ontology swap](docs/RESULTS.md#experiment-2) | GTFS and Transmodel on the same Madrid records and questions |
+| [Experiment 3 · Added context](docs/RESULTS.md#experiment-3) | What changes when systems also receive documentation and publication summaries |
+
+[Export all metric variants](docs/RESULTS.md#export-all-variants) · [Browse dataset schemas](docs/RESOURCE.md) · [View the DCAT catalog](docs/catalog.ttl)
+
+<details>
+<summary><strong>Validate an archived prediction</strong></summary>
 
 ```sh
 kgc-bench prepare gtfs_madrid_compact --scenario target --ontology-set gtfs --task-id exp1-gtfs_madrid_compact-cqs --out out/gtfs
 kgc-bench validate --task out/gtfs --submission replay/submissions/exp1-gtfs_madrid_compact-cqs/glm52
 ```
 
-A `valid` result confirms the submission structure and task binding. Scoring happens separately. Keep `out/gtfs` for the [route-count example](docs/SUBMISSIONS.md#count-routes-for-agency-crtm) or [score this archived prediction](docs/REPRODUCTION.md#score-saved-mappings). Choose a fresh output directory for each new task or run.
+A `valid` result confirms the submission structure and task binding. To compute scores, follow the [replay instructions](docs/REPRODUCTION.md#score-saved-mappings).
 
-## Choose a task
+</details>
 
-The [resource guide](docs/RESOURCE.md) shows how the tables join and how a task connects to a scored submission. The [DCAT catalog](docs/catalog.ttl) describes both datasets in RDF.
+## Paper and reproducibility
 
-| Dataset ID | Target set | Source files | Eligible questions |
-|---|---|---:|---:|
-| `gtfs_madrid_compact` | `gtfs` or `transmodel` | 10 | 17 |
-| `epo_ppds_curated` | `epo` | 9 | 10 |
+PQBench accompanies *Beyond Gold Standards: The Case for Benchmarking Pragmatic Quality in Knowledge Graph Construction* by Tarek Al Mustafa and Birgitta König-Ries.
 
-Experiment 1 uses GTFS and augmented ePO 5.2.0. Experiment 2 changes the target to five [Transmodel modules](datasets/gtfs_compact/transmodel/README.md) on the same transport records. Experiment 3 adds publisher, data, publication and ontology context. Its Madrid task needs [one locally reconstructed file](docs/REPRODUCTION.md#linked-gtfs-context). The other four tasks work directly from a clean checkout.
+The [paper guide](docs/REVIEWER_GUIDE.md) connects each experiment to its evidence. Rebuild Table 2 with the Python 3.12 standard library alone.
 
-Give candidate systems only the prepared task directory. Keep an evaluator copy. The repository includes reference mappings, expected answers and other systems’ predictions. When sharing a task separately, include the [benchmark license](DATA_LICENSE.md) and relevant [source notices](THIRD_PARTY_NOTICES.md) outside the hashed task directory.
+```sh
+python docs/examples/paper_table.py --out out/table2.csv
+```
 
-## Repository layout
+A full [evaluation replay](docs/REPRODUCTION.md) requires Java tools and [one locally reconstructed document](docs/REPRODUCTION.md#linked-gtfs-context) for the enriched Madrid task.
 
-| Directory | Contents |
-|---|---|
-| `benchmark_datasets/` | Baseline dataset registrations and target sets |
-| `datasets/` | Source tables, ontologies, context, questions and evaluator resources |
-| `src/kgc_eval/` | CLI, validation, compilation, materialization, question answering and scoring |
-| `replay/` | Frozen tasks, enriched registrations, predictions and archived metric expectations |
-| `tests/` | Unit, integration and external regression tests |
-| `scripts/` | Local reconstruction of the Linked GTFS context |
-| `docs/` | Paper supplement, prompt template, worked examples, [mapping format](docs/BLINKG_MAPPING_FORMAT.md) and [replay guide](docs/REPRODUCTION.md) |
-
-Dataset registrations and operational references remain provisional. See the [maintenance plan](docs/RESOURCE.md#maintenance-plan) for reporting problems and tracking changes across versions.
+[Prompts and settings](docs/PROMPTS.md) · [Methods](docs/METHODS.md) · [Mathematical definitions](docs/METRICS.md#mathematical-definitions) · [Implementation coverage](docs/METRICS.md#implementation-coverage)
 
 ## Cite the software
 
 Al Mustafa, Tarek (2026). *PQBench* (version 0.1.0) [Computer software]. [Source repository](https://github.com/fusion-jena/PQBench).
 
-Use [CITATION.cff](CITATION.cff) for the software citation. Record the commit and task IDs you used to reproduce an experiment. Credit the relevant dataset and ontology sources separately.
+Use [CITATION.cff](CITATION.cff) for citation metadata. Record the commit and task IDs you used and credit the relevant dataset and ontology sources.
 
 ## License and reuse
 
-The [MIT License](LICENSE) covers original PQBench software in `src/`, test code in `tests/`, Python examples in `docs/examples/`, the helper in `scripts/` and the replay runner in `replay/run.py`.
+[MIT](LICENSE) covers original software. [CC BY 4.0](DATA_LICENSE.md) covers original benchmark content, including documentation, questions and annotations. Third-party materials retain their [source terms](THIRD_PARTY_NOTICES.md). When sharing a task, include the applicable notices outside the hashed task directory.
 
-The original benchmark content for both datasets, including documentation, competency questions, annotations and task definitions, is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [data licensing and attribution](DATA_LICENSE.md) for an example credit and a guide to mixed-source files.
-
-Third-party records, ontologies and excerpts retain their [source terms](THIRD_PARTY_NOTICES.md).
+Dataset registrations and operational references remain provisional. See the [maintenance plan](docs/RESOURCE.md#maintenance-plan) to report an issue or propose a new dataset.

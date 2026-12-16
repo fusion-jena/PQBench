@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="252" viewBox="0 0 1200 252" role="img" aria-labelledby="title description">
+  <title id="title">PQBench</title>
+  <desc id="description">A benchmark for knowledge graph construction. A schematic transit network forms a question mark.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2=".3">
+      <stop stop-color="#0b1930"/>
+      <stop offset="1" stop-color="#132f4d"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.25" fill="#caeaff" opacity=".22"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".46" stop-color="white"/>
+    </linearGradient>
+    <mask id="east"><rect x="510" y="0" width="690" height="252" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1200" height="252" rx="18"/></clipPath>
+    <circle id="stop" r="7" stroke-width="4" stroke="#102640" fill="#f3f9ff"/>
+    <circle id="hub" r="12" stroke-width="5" stroke="#102640" fill="#f3f9ff"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="252" fill="url(#night)"/>
+    <g mask="url(#east)">
+      <rect x="510" width="690" height="252" fill="url(#grid)"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <g stroke="#517492" stroke-width="3" opacity=".6">
+          <path d="M564 156H708L804 60V-12M588 84H780L876 180H1092L1188 276"/>
+          <path d="M876-12V60L732 204H564M1020-12L1092 60H1236"/>
+          <path d="M1068 276V204L1164 108V-12M636 276L732 180V60L804-12"/>
+        </g>
+        <path stroke="#839dff" stroke-width="9" d="M540 60H696Q712 60 724 72L844 192Q856 204 872 204H1032Q1048 204 1060 192L1156 96Q1168 84 1184 84H1212"/>
+        <path stroke="#ffb571" stroke-width="9" d="M588 228H720Q736 228 748 216L844 120Q856 108 872 108H1032Q1048 108 1060 120L1132 192Q1144 204 1160 204H1212"/>
+        <path stroke="#60e6cf" stroke-width="16" d="M900 78V72Q900 60 910 50L920 40Q930 30 944 30H992Q1006 30 1016 40L1026 50Q1036 60 1036 74V88Q1036 102 1026 112L1012 126Q1002 136 988 136H980Q964 136 964 152V164"/>
+      </g>
+      <g xmlns:xlink="http://www.w3.org/1999/xlink">
+        <use xlink:href="#stop" x="684" y="60"/>
+        <use xlink:href="#stop" x="756" y="104"/>
+        <use xlink:href="#stop" x="708" y="228"/>
+        <use xlink:href="#hub" x="804" y="152"/>
+        <use xlink:href="#stop" x="876" y="108"/>
+        <use xlink:href="#stop" x="900" y="78"/>
+        <use xlink:href="#stop" x="964" y="30"/>
+        <use xlink:href="#hub" x="1030" y="108"/>
+        <use xlink:href="#stop" x="964" y="164"/>
+        <use xlink:href="#stop" x="876" y="204"/>
+        <use xlink:href="#hub" x="1092" y="160"/>
+        <use xlink:href="#stop" x="1164" y="204"/>
+        <use xlink:href="#stop" x="1140" y="112"/>
+      </g>
+      <circle cx="964" cy="204" r="20" fill="#60e6cf" stroke="#102640" stroke-width="6"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="54" y="139" font-size="108" font-weight="700" letter-spacing="-5" fill="#f5faff">PQ<tspan fill="#60e6cf">Bench</tspan></text>
+      <text x="60" y="195" font-size="29" fill="#d7e7fa">A benchmark for knowledge graph construction</text>
+    </g>
+  </g>
+</svg>
