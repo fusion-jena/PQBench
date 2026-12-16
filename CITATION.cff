@@ -10,6 +10,8 @@ authors:
     given-names: "Tarek"
     orcid: "https://orcid.org/0000-0001-7793-4483"
 version: "0.1.0"
+date-released: "2026-12-16"
+doi: "10.5281/zenodo.25295837"
 license: MIT
 repository-code: "https://github.com/fusion-jena/PQBench"
 abstract: >-

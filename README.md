@@ -5,7 +5,8 @@
   <a href="docs/SUBMISSIONS.md">Evaluate a system</a> &nbsp; · &nbsp;
   <a href="docs/RESULTS.md">Explore results</a> &nbsp; · &nbsp;
   <a href="docs/METRICS.md">Metrics</a> &nbsp; · &nbsp;
-  <a href="#cite-the-software">Cite</a>
+  <a href="#cite-the-software">Cite</a> &nbsp; · &nbsp;
+  <a href="https://doi.org/10.5281/zenodo.25295837"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25295837.svg" alt="PQBench v0.1.0 on Zenodo, DOI 10.5281/zenodo.25295837" align="middle"></a>
 </p>
 
 **Which questions can your knowledge graph answer correctly?**
@@ -157,9 +158,13 @@ A full [evaluation replay](docs/REPRODUCTION.md) requires Java tools and [one lo
 
 ## Cite the software
 
-Al Mustafa, Tarek (2026). *PQBench* (version 0.1.0) [Computer software]. [Source repository](https://github.com/fusion-jena/PQBench).
+For the experiments reported in the paper, cite [v0.1.0](https://github.com/fusion-jena/PQBench/releases/tag/v0.1.0).
 
-Use [CITATION.cff](CITATION.cff) for citation metadata. Record the commit and task IDs you used and credit the relevant dataset and ontology sources.
+> Al Mustafa, T. (2026). *PQBench* (Version v0.1.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25295837](https://doi.org/10.5281/zenodo.25295837)
+
+For your own experiments, cite the version you used and report the commit and task IDs. See [CITATION.cff](CITATION.cff) for citation metadata and [third-party notices](THIRD_PARTY_NOTICES.md) for source credits.
+
+The [all-versions DOI](https://doi.org/10.5281/zenodo.25295836) always points to the latest release on Zenodo.
 
 ## License and reuse
 
