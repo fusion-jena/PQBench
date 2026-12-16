@@ -105,6 +105,20 @@ def test_arbitrary_and_custom_are_different(tmp_path):
     run(*args, "--ontology", ONTOLOGY, error="fresh output")
 
 
+def test_local_ontology_requires_stable_iris(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    source = Path("example.ttl")
+    statement = "<#Route> a <http://www.w3.org/2002/07/owl#Class> .\n"
+    source.write_text(statement, encoding="utf-8")
+    folder = Path("study")
+    prompt(folder, GTFS, "--ontology", source, error="absolute @base")
+    assert not folder.exists()
+    source.write_text("@base <https://example.org/transit> .\n" + statement, encoding="utf-8")
+    info = prompt(folder, GTFS, "--ontology", source)
+    assert Path(info["prompt"]) == tmp_path / "study/prompt.txt"
+    assert "https://example.org/transit#Route" in Path(info["prompt"]).read_text(encoding="utf-8")
+
+
 def test_response_validation_and_binding(tmp_path):
     folder = tmp_path / "trial"
     prompt(folder, GTFS, "--ontology-set", "gtfs")

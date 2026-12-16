@@ -215,6 +215,7 @@ def make_prompt(
                                 ontologies=ontology or [], only=only_ontology or [],
                                 context=context or [], extra=extra_context or [],
                                 no_cqs=no_cqs, task_id=task_id)
+        out = out.resolve()
         emit({**info, "prompt": str(out / "prompt.txt"), "task": str(out / "task"),
               "private_evaluator": str(out / "evaluator")})
     except (ValueError, OSError, yaml.YAMLError, SyntaxError) as exc:

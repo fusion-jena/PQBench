@@ -78,6 +78,7 @@ kgc-bench prompt epo_ppds_curated --ontology my.ttl --ontology imports.ttl --ext
 - `--no-cqs` withholds the question file and instructions. The evaluator still has the full question set.
 - Repeat `--only-ontology` to select files from a registered target. A reduced set loses the reference. Check that the selected files contain the terms and dependencies you need.
 - Repeat `--ontology` for local Turtle targets and `--extra-context` for UTF-8 Markdown or text. Extra files appear as metadata. Check them for answers and private material. PQBench does not fetch imports.
+- Use absolute IRIs in local Turtle files or declare the vocabulary's absolute base, for example `@base <https://example.org/transit> .` before using `<#Route>`. Without a base, the same term can change identity when the file moves between the prompt and evaluation directories.
 - The [ontology renderer](PROMPTS.md) compacts target annotations in the message. The local evaluator keeps the selected source ontology files.
 
 ## Submit your own mapping

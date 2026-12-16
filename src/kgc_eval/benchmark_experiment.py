@@ -95,6 +95,35 @@ def select_context(resources, requested):
                    or Path(p).name in requested] for kind, paths in resources.items()}
 
 
+def check_turtle_base(path: Path):
+    """A local ontology must identify the same terms wherever it is copied."""
+    from rdflib import Literal, URIRef
+    from kgc_eval.prompt_ontology import parse_turtle
+
+    raw = path.read_bytes()
+
+    def identifiers(base):
+        graph = parse_turtle(raw, base)
+        iris = {ns for _, ns in graph.namespaces()}
+        for triple in graph:
+            for term in triple:
+                if isinstance(term, URIRef):
+                    iris.add(term)
+                elif isinstance(term, Literal) and term.datatype:
+                    iris.add(term.datatype)
+        return iris
+
+    # Compare resolved IRIs only. Blank node identifiers may change between parses.
+    try:
+        first = identifiers("https://first.invalid/a/one.ttl")
+        second = identifiers("http://second.invalid/b/two.ttl")
+    except (ValueError, SyntaxError) as exc:
+        raise ContractError(f"Invalid Turtle in {path.name}: {exc}") from exc
+    if first != second:
+        raise ContractError(f"{path.name} contains location-dependent IRIs. "
+                            "Use absolute IRIs or declare an absolute @base in the Turtle file.")
+
+
 def local_files(files, suffixes, folder, resources, forbidden):
     paths = []
     for file in files:
@@ -107,6 +136,8 @@ def local_files(files, suffixes, folder, resources, forbidden):
             raise ContractError(f"Duplicate local filename: {file.name}")
         dest.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, dest)
+        if dest.suffix.lower() == ".ttl":
+            check_turtle_base(dest)
         paths.append(relative)
     return paths
 
