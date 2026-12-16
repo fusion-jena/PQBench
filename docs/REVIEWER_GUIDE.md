@@ -1,6 +1,17 @@
-# Reviewing BeyondReferences
+# Reviewing PQBench
 
-Companion to *Beyond Gold Standards: The Case for Pragmatic Quality in Benchmarking Knowledge Graph Construction*.
+Companion to *Beyond Gold Standards: The Case for Benchmarking Pragmatic Quality in Knowledge Graph Construction*.
+
+## Paper references
+
+| Paper location | Supplement |
+|---|---|
+| Sections 3.1–3.4, Figures 2–4 | [Task boundary, M1, annotations and M2](METHODS.md) and [runnable example](SUBMISSIONS.md) |
+| Section 3.5, Table 1 | [Definitions and implementation coverage](METRICS.md) |
+| Section 3.6 | [Dataset registrations, questions and reference answers](#locate-the-evidence) |
+| Section 4 | [Original instructions and prompt reconstruction](PROMPTS.md) |
+| Sections 4.1–4.3, Table 2 | [Calculation by column](#read-the-columns), [token changes](PROMPTS.md#input-token-counts) and [evaluation commands](REPRODUCTION.md#score-saved-mappings) |
+| Section 5.2 | [Scope of the evidence](#scope-of-reproduction) |
 
 ## Reconstruct Table 2
 
@@ -87,4 +98,4 @@ The archived tasks expose question text and withhold annotations and source answ
 | DeepSeek | `deepseek-v41-flash` | DeepSeek-V4.1-Flash | 65,536 |
 | Apertus | `apertus70b` | Apertus-v1.5-70B | 49,152 |
 
-Replay starts with the selected mapping tables. Live generation, provider logs and raw responses are outside this release. Provider token usage and extraction decisions cannot be independently regenerated from these mappings. The two curated datasets and provisional references support inspection of the evaluation procedure. They do not establish performance on unseen datasets. For a new evaluation, give systems only the prepared task and keep the evaluator checkout separate.
+The [offline prompt renderer](PROMPTS.md) reconstructs the five user messages. Replay starts with the selected mapping tables. Live generation, provider logs and raw responses are outside this release. The [recorded input counts](prompts/input_tokens.csv) allow verification of the percentage changes. The mappings alone cannot reproduce provider tokenization or the original extraction decisions. The authors used predictions during evaluator development to identify limitations in provenance matching and query generation. The two curated datasets and provisional references support inspection of the evaluation procedure. They do not establish performance on unseen datasets. For a new evaluation, give systems only the prepared task and keep the evaluator checkout separate.

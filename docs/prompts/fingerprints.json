@@ -1,0 +1,27 @@
+{
+  "exp1-epo_ppds_curated-cqs": {
+    "prompt_sha256": "39f66a3632edf8af4bc92028c82586b1b4e080374ea68e9e5d099dac1411969b",
+    "prompt_version": "target-json-pilot-v5-compact",
+    "task_sha256": "ebfd0f547f5194ae838efb47323256ab25ee75e3e7420d7c133cf4c28e2d7a2f"
+  },
+  "exp1-gtfs_madrid_compact-cqs": {
+    "prompt_sha256": "4992a6d8ca08753277b57658ad787f804f33e1b45562d20a6950ee341fba318d",
+    "prompt_version": "target-json-pilot-v5-compact",
+    "task_sha256": "0b712a843676233733763a92bfd2f548084cf3ec986a259be95a4b22e20ec457"
+  },
+  "exp2-gtfs_madrid_compact-transmodel-cqs": {
+    "prompt_sha256": "390eb7d7df1facd4966dabb8667fdb79d9bd1b5cd870f57e7e2fe3f156661ad1",
+    "prompt_version": "target-json-pilot-v5-compact",
+    "task_sha256": "bbde5d4b1df2c2772155dfeb357f5c658ae8728a90b8e80cdb5bfc4a42c644cb"
+  },
+  "exp3-epo_ppds_curated-context": {
+    "prompt_sha256": "cb263fc0a8d105200e5b4120936861128528192ef1f1ad93162fbf2dfa4f2aad",
+    "prompt_version": "target-json-pilot-v6-context",
+    "task_sha256": "9d787e176f215ec3a6de2d06459d57d5f84ea8b539112ebb1fb97f4b4de101f6"
+  },
+  "exp3-gtfs_madrid_compact-context": {
+    "prompt_sha256": "15920dcfed8f048a70db7a764a54193ff2a7d5d3d3df2e55291b95f2abfec8d6",
+    "prompt_version": "target-json-pilot-v6-context",
+    "task_sha256": "2d7bf7d6ea9bc8a47a1cacc30ba797af8dc924383c5ae5f8ee27f366b8aed984"
+  }
+}

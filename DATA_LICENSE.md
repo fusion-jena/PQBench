@@ -1,4 +1,4 @@
-# Reusing BeyondReferences data and documentation
+# Reusing PQBench data and documentation
 
 The original benchmark content for **Madrid Metro Compact** and **PPDS Curated** is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt that content for any purpose, including commercial use. Give appropriate credit, link to the license, retain applicable notices and indicate changes. The [full license text](LICENSES/CC-BY-4.0.txt) is included.
 
@@ -16,7 +16,7 @@ For material combining several sources, the grant covers the project's contribut
 
 For example, someone adapting the competency questions could use the following credit, changing the version and description as appropriate.
 
-> Adapted from [BeyondReferences](https://github.com/TarekAlMustafa/BeyondReferences), version 0.1.0, by Tarek Al Mustafa, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We translated the questions and selected a subset.
+> Adapted from [PQBench](https://github.com/TarekAlMustafa/PQBench), version 0.1.0, by Tarek Al Mustafa, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We translated the questions and selected a subset.
 
 When sharing a dataset or prepared task, include the relevant source credits below. Keep notices alongside the task directory so its input hashes stay reproducible.
 

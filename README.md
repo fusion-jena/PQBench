@@ -1,12 +1,21 @@
-# BeyondReferences
+# PQBench
 
-BeyondReferences evaluates knowledge graph construction from semi-structured data. Given a mapping table, the evaluator checks the mapping, materializes RDF and tests which competency questions the graph can answer. The six dimensions are syntactic validity, semantic accuracy, consistency, conciseness, completeness and pragmatic quality. Metric applicability depends on the task and available reference material.
+PQBench evaluates knowledge graph construction from semi-structured data. Given a mapping table, the evaluator checks the mapping, materializes RDF and tests which competency questions the graph can answer. The six dimensions are syntactic validity, semantic accuracy, consistency, conciseness, completeness and pragmatic quality. Metric applicability depends on the task and available reference material.
 
-**Private release candidate.** This checkout contains the evaluator, benchmark resources, tests and 22 archived predictions. Reproduction runs offline after setup. Live model generation, credentials, raw responses and development history stay outside this release.
+**Paper artifact for version 0.1.0.** This checkout contains the evaluator, benchmark resources, tests and 22 archived predictions. Reproduction runs offline after setup. Live model generation, credentials, raw responses and development history stay outside this release.
 
 [Powered by CRTM](https://www.crtm.es/) · Processed Madrid Metro data (*datos explotados*) from the Consorcio Regional de Transportes de Madrid (CRTM), historical feed `20170629`. Use the [current catalogue](https://datos.comunidad.madrid/dataset/red_de_metro_oferta_planificada_horarios_topologia) for updated data. [Madrid source and terms](datasets/gtfs_compact/README.md)
 
 Origen de los datos: Ministerio de Hacienda. The [Spanish procurement sample](PPDS_SOURCE_NOTICE.md) retains references that can link records to public notices.
+
+## Paper and supplementary material
+
+PQBench accompanies *Beyond Gold Standards: The Case for Benchmarking Pragmatic Quality in Knowledge Graph Construction* by Tarek Al Mustafa and Birgitta König-Ries. The [paper guide](docs/REVIEWER_GUIDE.md) connects the experiments to the archived evidence.
+
+- [Prompt template, experimental controls and input token counts](docs/PROMPTS.md)
+- [Mapping compilation, source annotations and query execution](docs/METHODS.md)
+- [Metric definitions and implementation coverage for Table 1](docs/METRICS.md)
+- [Table 2 calculations and reproduction instructions](docs/REVIEWER_GUIDE.md#reconstruct-table-2)
 
 ## Start here
 
@@ -20,7 +29,7 @@ Origen de los datos: Ministerio de Hacienda. The [Spanish procurement sample](PP
 
 ## Install
 
-Use a complete checkout of the revision accompanying the paper. Keep the directory structure and file bytes intact. Run commands from the repository root, where `pyproject.toml` lives. Use a short local path on Windows to leave room for nested evaluation outputs.
+Use a complete checkout of the revision accompanying the paper. PQBench uses the Python distribution name `kgc-eval-pipeline`, the import name `kgc_eval` and the command `kgc-bench`. Keep the directory structure and file bytes intact. Run commands from the repository root, where `pyproject.toml` lives. Use a short local path on Windows to leave room for nested evaluation outputs.
 
 Create and activate a Python 3.12 virtual environment. In Windows PowerShell use
 
@@ -74,19 +83,19 @@ Give candidate systems only the prepared task directory. Keep an evaluator copy.
 | `replay/` | Frozen tasks, enriched registrations, predictions and archived metric expectations |
 | `tests/` | Unit, integration and external regression tests |
 | `scripts/` | Local reconstruction of the Linked GTFS context |
-| `docs/` | [Mapping table format](docs/BLINKG_MAPPING_FORMAT.md) and [tests and replay](docs/REPRODUCTION.md) |
+| `docs/` | Paper supplement, prompt template, worked examples, [mapping format](docs/BLINKG_MAPPING_FORMAT.md) and [replay guide](docs/REPRODUCTION.md) |
 
 Dataset registrations and operational references remain provisional.
 
 ## Cite the software
 
-Al Mustafa, Tarek (2026). *BeyondReferences* (version 0.1.0) [Computer software]. [Source repository](https://github.com/TarekAlMustafa/BeyondReferences).
+Al Mustafa, Tarek (2026). *PQBench* (version 0.1.0) [Computer software]. [Source repository](https://github.com/TarekAlMustafa/PQBench).
 
 Use [CITATION.cff](CITATION.cff) for the software citation. Record the commit and task IDs you used to reproduce an experiment. Credit the relevant dataset and ontology sources separately.
 
 ## License and reuse
 
-The [MIT License](LICENSE) covers original BeyondReferences software in `src/`, test code in `tests/`, Python examples in `docs/examples/`, the helper in `scripts/` and the replay runner in `replay/run.py`.
+The [MIT License](LICENSE) covers original PQBench software in `src/`, test code in `tests/`, Python examples in `docs/examples/`, the helper in `scripts/` and the replay runner in `replay/run.py`.
 
 The original benchmark content for both datasets, including documentation, competency questions, annotations and task definitions, is available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [data licensing and attribution](DATA_LICENSE.md) for an example credit and a guide to mixed-source files.
 

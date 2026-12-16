@@ -1,19 +1,19 @@
 cff-version: 1.2.0
 message: >-
-  Please cite the version of BeyondReferences you used. If you also used
+  Please cite the version of PQBench you used. If you also used
   benchmark data, ontologies or archived predictions, credit their sources
   as described in THIRD_PARTY_NOTICES.md.
 type: software
-title: BeyondReferences
+title: PQBench
 authors:
   - family-names: "Al Mustafa"
     given-names: "Tarek"
     orcid: "https://orcid.org/0000-0001-7793-4483"
 version: "0.1.0"
 license: MIT
-repository-code: "https://github.com/TarekAlMustafa/BeyondReferences"
+repository-code: "https://github.com/TarekAlMustafa/PQBench"
 abstract: >-
-  BeyondReferences evaluates knowledge graph construction from semi-structured
+  PQBench evaluates knowledge graph construction from semi-structured
   data. It checks mapping tables, materializes RDF graphs and measures how
   well the graphs answer competency questions. It supports offline evaluation
   of archived predictions for public transport and public procurement tasks.

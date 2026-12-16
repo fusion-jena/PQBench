@@ -28,6 +28,36 @@ M1 and M2 are processing steps. Strict M1 leaves automatic repair off. An M1 fai
 
 Keep missing values distinct from measured zeroes. For matching scores, precision divides matched items by predicted items, recall divides by expected items and F1 is their harmonic mean. Micro scores pool evidence before calculating the score. Macro scores average the specified units. Ratios in JSON are on a 0–1 scale.
 
+## Implementation coverage
+
+Table 1 describes the proposed measures and the reference evidence they need. The table below reports what the paper artifact actually produced. Each line counts statuses for one named variant in the [22 archived evaluations](../replay/expected.json). A grouped row gives the counts **for each** listed metric. “Other” includes missing keys, blocked or undefined results, inapplicable cases and unavailable implementations. These counts describe the archived runs, so a replay with additional diagnostics can produce different counts.
+
+| Stage | Metric | Variant | Computed | Partial | Other |
+|---|---|---|---:|---:|---:|
+| E1 | SV1 | `micro` | 0 | 22 | 0 |
+| E2 | SV2 | `default` | 14 | 0 | 8 |
+| E1 | SA1 | `raw_micro` | 0 | 17 | 5 |
+| E2 | SA2 | `evidence_full_raw_micro` | 1 | 5 | 16 |
+| E2 | SA3 | `evidence_full_restricted` | 0 | 6 | 16 |
+| E2 | SA3 | `evidence_full_owl` | 0 | 0 | 22 |
+| E2 | SA4 | `evidence_full_raw` | 1 | 5 | 16 |
+| E1 | CS1 | `criteria` | 0 | 22 | 0 |
+| E2 | CS2 | `reasoning` | 0 | 11 | 11 |
+| E1 | CN1 | `micro` | 0 | 22 | 0 |
+| E2 | CN1 | `micro` | 0 | 14 | 8 |
+| E1 | CN2, CN3 | `default` | 13 | 0 | 9 |
+| E2 | CN2, CN3 | `default` | 13 | 0 | 9 |
+| E1 | CN4 | `default` | 14 | 0 | 8 |
+| E1 | CN5 | `equivalent_micro` | 10 | 4 | 8 |
+| E2 | CN5 | `equivalent_micro` | 10 | 4 | 8 |
+| E1 | CM1 | `micro` | 19 | 3 | 0 |
+| E2 | CM2 | `anchored_micro` | 13 | 1 | 8 |
+| E2 | CM3 | `default` | 13 | 0 | 9 |
+| E3 | PQ1, PQ2, PQ3, PQ4, PQ5 | `default` | 14 | 0 | 8 |
+| E3 | PQ6 | `default` | 0 | 0 | 22 |
+
+Only six baseline graphs have archived full-scope SA2–SA4 entries. The separate OWL variant of SA3 was blocked in those six cases. The restricted variant returned partial results. The 14 materialized runs support per-question evidence and full-scope PQ1–PQ5. PQ6 has no eligible hierarchy-annotated question. General CQ difficulty stratification is unimplemented. Use the [Table 2 column guide](REVIEWER_GUIDE.md#read-the-columns) to distinguish reported scores from diagnostics.
+
 ## Syntactic validity and consistency
 
 | Metric | Definition and limits |
@@ -71,7 +101,7 @@ See [term equivalence](../src/kgc_eval/evaluation/conciseness.py), [population](
 
 ## Pragmatic quality
 
-M2 uses the annotations to identify source requirements, follows mapping evidence to RDF terms and relationships, generates SPARQL and normalizes results to comparable answer tuples. Compare sets within each CQ. Identical tuples on different questions count separately. A failed attempted query contributes no matches and retains its expected tuples. This measures the whole pipeline. A missing query can reflect a limitation in the query generator.
+[M2](METHODS.md#m2-query-planning-and-execution) uses the annotations to identify source requirements, follows mapping evidence to RDF terms and relationships, renders SPARQL, evaluates the graph via the configured SPARQL or indexed backend and normalizes results to comparable answer tuples. Compare sets within each CQ. Identical tuples on different questions count separately. A failed attempted query contributes no matches and retains its expected tuples. This measures the whole pipeline. A missing query can reflect a limitation in the query generator.
 
 | E3 metric | Definition |
 |---|---|
