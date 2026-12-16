@@ -16,7 +16,7 @@ For material combining several sources, the grant covers the project's contribut
 
 For example, someone adapting the competency questions could use the following credit, changing the version and description as appropriate.
 
-> Adapted from [PQBench](https://github.com/TarekAlMustafa/PQBench), version 0.1.0, by Tarek Al Mustafa, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We translated the questions and selected a subset.
+> Adapted from [PQBench](https://github.com/fusion-jena/PQBench), version 0.1.0, by Tarek Al Mustafa, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We translated the questions and selected a subset.
 
 When sharing a dataset or prepared task, include the relevant source credits below. Keep notices alongside the task directory so its input hashes stay reproducible.
 

@@ -13,6 +13,10 @@ Companion to *Beyond Gold Standards: The Case for Benchmarking Pragmatic Quality
 | Sections 4.1–4.3, Table 2 | [Calculation by column](#read-the-columns), [token changes](PROMPTS.md#input-token-counts) and [evaluation commands](REPRODUCTION.md#score-saved-mappings) |
 | Section 5.2 | [Scope of the evidence](#scope-of-reproduction) |
 
+## Expanded results
+
+Compare [baseline scores](RESULTS.md#experiment-1), [Transmodel](RESULTS.md#experiment-2) and [absolute enriched scores](RESULTS.md#experiment-3). The [CSV export](RESULTS.md#export-all-variants) includes all 1,509 archived metric entries, including partial and unavailable results.
+
 ## Reconstruct Table 2
 
 Run this from the checkout root with Python 3.12. On Windows, `py -3.12` also works in place of `python`. No packages, Java tools, model access or extra context files are needed for this step.

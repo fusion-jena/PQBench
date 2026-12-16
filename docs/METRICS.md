@@ -38,6 +38,8 @@ Keep missing values distinct from measured zeroes. For matching scores, precisio
 
 ## Implementation coverage
 
+See the [expanded tables](RESULTS.md) for scores by system and experiment. The counts below summarize how often each selected variant produced a result.
+
 Table 1 describes the proposed measures and the reference evidence they need. The table below reports what the paper artifact actually produced. Each line counts statuses for one named variant in the [22 archived evaluations](../replay/expected.json). A grouped row gives the counts **for each** listed metric. “Other” includes missing keys, blocked or undefined results, inapplicable cases and unavailable implementations. These counts describe the archived runs, so a replay with additional diagnostics can produce different counts.
 
 | Stage | Metric | Variant | Computed | Partial | Other |

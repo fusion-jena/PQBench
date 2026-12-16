@@ -16,6 +16,7 @@ PQBench accompanies *Beyond Gold Standards: The Case for Benchmarking Pragmatic 
 - [Mapping compilation, source annotations and query execution](docs/METHODS.md)
 - [Mathematical definitions](docs/METRICS.md#mathematical-definitions) and [implementation coverage for Table 1](docs/METRICS.md#implementation-coverage)
 - [Table 2 calculations and reproduction instructions](docs/REVIEWER_GUIDE.md#reconstruct-table-2)
+- [Expanded metric tables for all three experiments](docs/RESULTS.md) and [CSV export](docs/RESULTS.md#export-all-variants)
 
 ## Start here
 
@@ -101,7 +102,7 @@ Dataset registrations and operational references remain provisional. See the [ma
 
 ## Cite the software
 
-Al Mustafa, Tarek (2026). *PQBench* (version 0.1.0) [Computer software]. [Source repository](https://github.com/TarekAlMustafa/PQBench).
+Al Mustafa, Tarek (2026). *PQBench* (version 0.1.0) [Computer software]. [Source repository](https://github.com/fusion-jena/PQBench).
 
 Use [CITATION.cff](CITATION.cff) for the software citation. Record the commit and task IDs you used to reproduce an experiment. Credit the relevant dataset and ontology sources separately.
 

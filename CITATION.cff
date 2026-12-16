@@ -11,12 +11,14 @@ authors:
     orcid: "https://orcid.org/0000-0001-7793-4483"
 version: "0.1.0"
 license: MIT
-repository-code: "https://github.com/TarekAlMustafa/PQBench"
+repository-code: "https://github.com/fusion-jena/PQBench"
 abstract: >-
   PQBench evaluates knowledge graph construction from semi-structured
   data. It checks mapping tables, materializes RDF graphs and measures how
   well the graphs answer competency questions. It supports offline evaluation
   of archived predictions for public transport and public procurement tasks.
+  MIT covers the original software. Original benchmark content is available
+  under CC BY 4.0. Third-party materials retain their respective terms.
 keywords:
   - knowledge graph construction
   - semantic web
